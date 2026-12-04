@@ -1,91 +1,86 @@
 # SoulDiaryConnect-CATE
 
-Code, data and results of the bachelor's thesis *From Patient Diaries to Emotional Dynamics: Learning Causal
-Relationships from Longitudinal Data* (Alessio Del Sorbo, supervisor Prof. Rocco Zaccagnino, BSc in Computer Science,
-University of Salerno, academic year 2025-2026), developed in the context of
+Un ambiente di valutazione a verità nota per capire se ciò che si ricava dal diario di un paziente basta a
+raccomandare al terapeuta, ogni settimana, la tecnica che lo aiuterà di più. Il progetto nasce nel contesto di
 [SoulDiaryConnect](https://github.com/FLaTNNBio/SoulDiaryConnect2.0).
 
-The thesis asks whether what can be extracted from a patient's diary is enough to recommend to the therapist, every
-week, the technique that will help them most. To answer, it builds an evaluation environment with known ground truth:
+Come funziona:
 
-- a simulator generates virtual patients and their response to each technique;
-- a generator LLM writes the diaries of 48 of these patients, and an extractor LLM reads them blind;
-- an extraction-error model reproduces the errors measured on these diaries in thousands of simulated patients, in
-  three extraction-quality scenarios (ideal, realistic, unfavourable);
-- nine CATE estimators learn from datasets of patients already treated, and their recommendations are compared with the
-  best technique, which in the simulated world is always known.
+- un simulatore genera pazienti virtuali e la loro risposta a ogni tecnica;
+- un LLM generatore scrive i diari di 48 di questi pazienti e un LLM estrattore li legge alla cieca;
+- un modello dell'errore di estrazione riproduce gli errori misurati su questi diari in migliaia di pazienti simulati,
+  in tre scenari di qualità dell'estrazione (ideale, realistica, sfavorevole);
+- nove stimatori del CATE imparano da dataset di pazienti già seguiti, e le loro raccomandazioni si confrontano con la
+  tecnica migliore, che nel mondo simulato è sempre nota.
 
-The thesis, the code and the data are in Italian.
-
-## Contents
+## Contenuto
 
 ```text
-codice/           the Python code (package codice)
+codice/           il codice Python (pacchetto codice)
 dati/
-├── taratura/     strength of the techniques in the two worlds
-├── istruzioni/   the instructions given to the two LLMs, word for word
-└── diari/        the 48 synthetic diaries: generation traces, texts, extraction batches and readings
-risultati/        the results reported in the thesis
+├── taratura/     forze delle tecniche nei due mondi
+├── istruzioni/   le istruzioni date ai due LLM, parola per parola
+└── diari/        i 48 diari sintetici: tracce di generazione, testi, lotti di estrazione e letture
+risultati/        i risultati
 requirements.txt
 ```
 
-## Reproducing the results
+## Rifare i risultati
 
-You need Python 3.12 and the libraries in `requirements.txt` (`pip install -r requirements.txt`). On macOS, LightGBM
-also needs the OpenMP library, `libomp`. Run every command from the repository root.
+Serve Python 3.12 con le librerie di `requirements.txt` (`pip install -r requirements.txt`). Su macOS LightGBM richiede
+anche la libreria OpenMP, `libomp`. I comandi si lanciano dalla radice del repository.
 
-| Command | What it does | Output |
+| Comando | Che cosa fa | Risultato |
 |---|---|---|
-| `python -m codice.diari prepara` | regenerates the ground truth of the 48 diaries and the map of the reading codes, and checks that generation traces and extraction batches are identical to the saved ones | `dati/diari/.privato/` |
-| `python -m codice.diari controlla` | the automatic checks on texts and readings | |
-| `python -m codice.diari valuta` | coverage and accuracy of the extraction, by style, technique and patient | `risultati/qualita_estrazione.json` |
-| `python -m codice.modello_errore stima` | the two error profiles (standard and unfavourable) | `risultati/modello_errore.json` |
-| `python -m codice.modello_errore valida` | validation of the error model on the same 48 patients | `risultati/validazione_modello_errore.json` |
-| `python -m codice.esperimenti curva SCENARIO MONDO` | one learning curve: N from 100 to 2,000 patients, 10 replicates, two datasets, nine estimators | `risultati/curve/` |
-| `python -m codice.esperimenti riassunto` | measures, number of patients needed to meet the thresholds, best estimator, cost of the extraction error | `risultati/riassunto.txt` |
-| `python -m codice.esperimenti analisi` | analysis of the datasets: positivity, balance, attenuation of the outcome | `risultati/analisi_dataset_principale.txt` |
-| `python -m codice.esperimenti appaiamento` | quick check: the three scenarios have the same patients and the same techniques | |
-| `python -m codice.capitolo7` | the numbers of Chapter 7, with the four estimators reported in the thesis | `risultati/capitolo7.txt` |
-| `python -m codice.taratura` | recomputes the strength of the techniques (not needed to reproduce the results) | `dati/taratura/` |
+| `python -m codice.diari prepara` | rigenera la verità dei 48 diari e la mappa dei codici di lettura, e controlla che tracce di generazione e lotti di estrazione siano identici a quelli salvati | `dati/diari/.privato/` |
+| `python -m codice.diari controlla` | i controlli automatici sui testi e sulle letture | |
+| `python -m codice.diari valuta` | copertura e accuratezza dell'estrazione, per stile, per tecnica e per paziente | `risultati/qualita_estrazione.json` |
+| `python -m codice.modello_errore stima` | i due profili d'errore (standard e sfavorevole) | `risultati/modello_errore.json` |
+| `python -m codice.modello_errore valida` | la validazione del modello dell'errore sugli stessi 48 pazienti | `risultati/validazione_modello_errore.json` |
+| `python -m codice.esperimenti curva SCENARIO MONDO` | una curva di apprendimento: N da 100 a 2.000 pazienti, 10 repliche, due dataset, nove stimatori | `risultati/curve/` |
+| `python -m codice.esperimenti riassunto` | misure, numero di pazienti che supera le soglie, stimatore migliore, costo dell'errore di estrazione | `risultati/riassunto.txt` |
+| `python -m codice.esperimenti analisi` | analisi dei dataset: positività, bilanciamento, attenuazione dell'esito | `risultati/analisi_dataset_principale.txt` |
+| `python -m codice.esperimenti appaiamento` | controllo veloce: i tre scenari hanno gli stessi pazienti e le stesse tecniche | |
+| `python -m codice.capitolo7` | le tabelle finali dei risultati, con i quattro stimatori principali | `risultati/capitolo7.txt` |
+| `python -m codice.taratura` | ricalcola le forze delle tecniche (non serve per rifare i risultati) | `dati/taratura/` |
 
-- `SCENARIO` is the extraction scenario: `ideale`, `realistica` or `sfavorevole` (ideal, realistic, unfavourable).
-- `MONDO` is the world: `principale` (main) or `controllo` (control).
-- `diari controlla`, `diari valuta`, `modello_errore stima` and `modello_errore valida` need `diari prepara` first.
-- Preparing the world of a curve takes a few minutes. After that, each replicate takes from a few seconds (100
-  patients) to about twenty seconds (2,000 patients).
-- All computations use fixed seeds.
+- `SCENARIO` è `ideale`, `realistica` o `sfavorevole`; `MONDO` è `principale` o `controllo`.
+- I comandi `diari controlla`, `diari valuta`, `modello_errore stima` e `modello_errore valida` richiedono prima
+  `diari prepara`.
+- Preparare il mondo di una curva richiede qualche minuto. Poi ogni replica richiede da pochi secondi (100 pazienti) a
+  una ventina di secondi (2.000 pazienti).
+- Tutti i calcoli usano semi fissi.
 
-## Where each part of the thesis is
+## Dove si trova ogni parte
 
-| In the thesis | In the code |
+| Parte | File |
 |---|---|
-| Simulator: patients, states, events, exercises, simulated therapist | `codice/simulatore.py` |
-| The two worlds and the calibration of the techniques | `codice/mondi.py`, `codice/taratura.py` |
-| Writing the diaries and blind extraction | `codice/diari.py`, `dati/istruzioni/`, `dati/diari/` |
-| The extraction-error model and the three scenarios | `codice/modello_errore.py`, `codice/estrazione.py` |
-| Randomized and observational datasets, test cases and true effects | `codice/dataset.py` |
-| Estimators, constant policy and oracle | `codice/stimatori.py` |
-| Measures and thresholds | `codice/misure.py`, `codice/esperimenti.py` |
-| Results | `codice/esperimenti.py`, `codice/capitolo7.py`, `risultati/` |
+| Simulatore: pazienti, stati, eventi, esercizi, terapeuta simulato | `codice/simulatore.py` |
+| I due mondi e la taratura delle tecniche | `codice/mondi.py`, `codice/taratura.py` |
+| La scrittura dei diari e l'estrazione alla cieca | `codice/diari.py`, `dati/istruzioni/`, `dati/diari/` |
+| Il modello dell'errore e i tre scenari | `codice/modello_errore.py`, `codice/estrazione.py` |
+| Dataset randomizzato e osservazionale, casi di prova ed effetti veri | `codice/dataset.py` |
+| Stimatori, politica costante e oracolo | `codice/stimatori.py` |
+| Misure e soglie | `codice/misure.py`, `codice/esperimenti.py` |
+| Risultati | `codice/esperimenti.py`, `codice/capitolo7.py`, `risultati/` |
 
-## The diary files
+## I file dei diari
 
-The files in `dati/diari/` and `dati/istruzioni/` are exactly those written and read by the two LLMs, unchanged. The
-models used are listed in `dati/diari/MODELLI.md`. The files use the words of the instructions, which correspond to the
-terms of the thesis as follows:
+I file in `dati/diari/` e `dati/istruzioni/` sono quelli scritti e letti dai due LLM, senza modifiche. I modelli usati
+sono indicati in `dati/diari/MODELLI.md`. I file usano le parole delle istruzioni, che corrispondono a questi termini:
 
-| In the files | In the thesis |
+| Nei file | Termine corrispondente |
 |---|---|
-| scheda | traccia di generazione (generation trace) |
-| lettura | estrazione (extraction) |
-| modo di scrivere aperto, cronachista, laconico | stile espressivo, fattuale, essenziale (expressive, factual, essential style) |
-| fatto brutto rimediabile / non rimediabile (`brutto`, `cambiabile`) | evento negativo risolvibile / non risolvibile (solvable / unsolvable negative event) |
-| fatto bello (`bello`) | evento positivo (positive event) |
-| ritiro (`ritirata`) | giornata di ritiro sociale (day of social withdrawal) |
-| esercizio respiro, problema, attività | slow breathing, problem solving, behavioural activation exercise |
-| U, E, T, C | mood, energy, tension, sense of control |
+| scheda | traccia di generazione |
+| lettura | estrazione |
+| modo di scrivere aperto, cronachista, laconico | stile espressivo, fattuale, essenziale |
+| fatto brutto rimediabile / non rimediabile (`brutto`, `cambiabile`) | evento negativo risolvibile / non risolvibile |
+| fatto bello (`bello`) | evento positivo |
+| ritiro (`ritirata`) | giornata di ritiro sociale |
+| esercizio respiro, problema, attività | esercizio di respirazione lenta, problem solving, attivazione comportamentale |
+| U, E, T, C | umore, energia, tensione, senso di controllo |
 
-- The instructions mention the paths and commands of the working folder used at the time.
-- The diaries are synthetic: no real diary was given to the LLMs, and none is published here.
-- The ground truth of each day is not published. `python -m codice.diari prepara` regenerates it from the simulator in
+- Le istruzioni citano i percorsi e i comandi della cartella di lavoro di allora.
+- I diari sono sintetici: nessun diario reale è stato dato agli LLM o è pubblicato qui.
+- La verità di ogni giornata non è pubblicata: `python -m codice.diari prepara` la rigenera dal simulatore in
   `dati/diari/.privato/`.
