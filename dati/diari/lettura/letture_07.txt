@@ -1,0 +1,21 @@
+g0181 | U- E5 T- C2 | nessuno
+g0182 | U- E2 T- C- | nessuno
+g0183 | U2 E- T- C2 | ritirata | «ho detto di no a entrambi per starmene lontano da tutti»
+g0184 | U- E- T2 C5 | brutto | «ha cancellato l'evento di maggio dove dovevamo montare gli impianti»
+g0185 | U5 E- T1 C5 | problemi respiro | «ho eseguito l'esercizio di dividere per punti i costi dell'elettricista» «il compito sul respiro»
+g0186 | U- E- T2 C- | ritirata problemi | «rimanendo chiuso in camera per evitare qualsiasi compagnia» «ho svolto il compito di scomporre una questione pratica in passaggi»
+g0187 | U- E- T5 C1 | ritirata | «Ho declinato il pranzo con Marco e tolto la suoneria per evitare tutti»
+g0188 | U- E- T4 C1 | attivita | «il mio esercizio dell'attività programmata»
+g0189 | U- E- T- C2 | brutto cambiabile | «Sbagliato una misura sul telaio» «domani lo rifaccio»
+g0190 | U- E- T- C4 | nessuno
+g0191 | U- E- T- C4 | nessuno
+g0192 | U3 E- T2 C3 | attivita | «ho svolto il compito dell'attività che avevo fissato in agenda»
+g0193 | U2 E- T4 C4 | brutto respiro | «il comune toglie definitivamente i posti residenti su questo lato della strada da domani» «dedicato dieci minuti all'esercizio di respirare lento»
+g0194 | U2 E- T1 C2 | brutto attivita | «il bando regionale dove ero finalista è stato annullato per mancanza di fondi» «il programma piacevole segnato tra i compiti»
+g0195 | U- E- T1 C- | brutto attivita respiro | «chiudono e demoliscono il campetto dove andavamo il sabato» «il programma piacevole fissato come esercizio» «ho svolto il compito sul respiro»
+g0196 | U1 E- T5 C- | problemi | «mi sono comunque messo all'esercizio di elencare i passaggi pratici»
+g0197 | U4 E- T- C- | brutto cambiabile problemi | «le lenti ordinate non entrano nella vecchia montatura senza cambiare le cerniere» «se passo in negozio entro domani a sceglierne un'altra» «ho svolto il compito di sbrigare una questione concreta per punti»
+g0198 | U2 E- T- C3 | problemi | «ho fatto l'esercizio di impostare una questione concreta per gradi»
+g0199 | U- E- T5 C3 | brutto cambiabile respiro | «è saltata la presa a muro lasciando un segno nero» «domani mattina chiamo l'elettricista per farla sostituire» «ho eseguito l'esercizio sui tempi del respiro»
+g0200 | U2 E- T- C3 | ritirata problemi | «Pausa pranzo da solo in magazzino per evitare i colleghi» «ho lavorato sul compito pratico del trasloco scrivania»
+g0201 | U2 E- T4 C3 | nessuno

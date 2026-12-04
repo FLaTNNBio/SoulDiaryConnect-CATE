@@ -1,0 +1,30 @@
+g1607 | U- E- T- C3 | ritirata | «ho cambiato marciapiede per non farmi fermare»
+g1608 | U- E- T- C- | brutto | «scoperto il maglione buono ristretto in lavatrice»
+g1609 | U- E4 T- C- | respiro | «ho fatto il compito sul respiro»
+g1610 | U2 E1 T- C3 | respiro | «ho fatto il compito sul respiro per dieci minuti»
+g1611 | U- E- T4 C2 | problemi | «ho fatto l'esercizio dividendo in piccoli passaggi cosa fare per il secondo pagamento arretrato»
+g1612 | U1 E- T5 C1 | nessuno
+g1613 | U4 E4 T- C4 | bello ritirata | «Francesca mi ha scritto che le hanno approvato la riduzione d'orario richiesta da mesi» «ho evitato i colleghi alla macchinetta»
+g1614 | U5 E- T2 C3 | attivita | «ho svolto il compito dell'attività che avevo messo in programma per prendermi cura di me»
+g1615 | U2 E- T2 C3 | brutto ritirata | «mi hanno ridato il cappotto buono infeltrito e ristretto» «ho detto no a tutti e due per restare solo»
+g1616 | U1 E- T- C3 | respiro | «ho fatto il compito sul respiro»
+g1617 | U2 E- T2 C3 | ritirata | «sono rimasto chiuso in studio per evitare compagnia»
+g1618 | U- E- T- C2 | ritirata problemi | «ho inventato due scuse per evitarli entrambi» «ho fatto il compito a tappe sul problema delle spese del furgone»
+g1619 | U- E- T4 C3 | ritirata problemi respiro | «ho evitato Giorgio in mensa» «ho fatto sia il compito a tappe sul problema dei preventivi del bagno» «dieci minuti di esercizio sul respiro»
+g1620 | U2 E- T- C3 | brutto cambiabile respiro | «ho mandato la mail al relatore dimenticando proprio di allegare il file della relazione» «domani mattina devo riscrivergli subito scusandomi e inviando l'allegato giusto» «ho svolto il compito sul respiro»
+g1621 | U2 E- T4 C3 | brutto cambiabile respiro | «ho buttato troppi fondi nello scarico del lavandino» «domani devo comprare il prodotto apposta e liberare il tubo» «ho fatto l'esercizio di respirazione»
+g1622 | U2 E- T- C3 | brutto cambiabile ritirata | «ho commesso un errore stupido mandando un ordine urgente al magazzino sbagliato» «domani alle otto devo subito chiamare il trasportatore per cambiare la destinazione» «ho inventato due scuse per non vedere nessuno»
+g1623 | U- E- T4 C4 | brutto cambiabile respiro | «ho sbattuto contro la ringhiera e rotto il supporto del fanale davanti» «domani passo a comprare il pezzo nuovo per rimontarlo» «ho fatto il compito sul respiro»
+g1624 | U- E- T- C- | brutto cambiabile | «Ho macchiato il tappeto col caffè» «domani mattina passo al negozio a prendere lo smacchiatore»
+g1625 | U1 E- T- C2 | respiro | «ho fatto almeno l'esercizio di respirazione»
+g1626 | U4 E- T2 C4 | nessuno
+g1627 | U- E- T2 C1 | respiro | «fatto l'esercizio sul respiro»
+g1628 | U- E- T- C- | brutto cambiabile ritirata | «Mi si è scucita la tasca del cappotto» «domani la ricucio» «Evitata Anna sulle scale per stare sola»
+g1629 | U- E- T- C2 | brutto cambiabile ritirata respiro | «ho eliminato per errore una cartella di disegni dal server» «posso ancora recuperarla dal backup prima che chiuda l'ufficio lunedì» «Ho evitato Elena al telefono» «ho fatto il compito sul respiro»
+g1630 | U- E- T- C- | respiro | «fatto l'esercizio di respirazione»
+g1631 | U- E2 T2 C4 | nessuno
+g1632 | U- E- T4 C- | nessuno
+g1633 | U2 E1 T- C1 | nessuno
+g1634 | U- E- T- C2 | ritirata | «ho detto no a tutti e due per restare chiuso in casa»
+g1635 | U1 E- T- C3 | respiro | «ho fatto solo l'esercizio di respirazione per un quarto d'ora»
+g1636 | U- E4 T4 C- | ritirata | «sono rimasta nascosta nell'auletta studio per evitare chiacchiere»

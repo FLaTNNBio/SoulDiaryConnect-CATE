@@ -1,0 +1,30 @@
+g0441 | U- E- T2 C4 | attivita | «ho svolto il compito dell'attività messa in agenda»
+g0442 | U1 E2 T5 C2 | nessuno
+g0443 | U- E2 T- C2 | respiro | «mi sono fermato a fare l'esercizio sul respiro in camera»
+g0444 | U4 E- T2 C2 | ritirata | «gli ho detto di no per evitare compagnia»
+g0445 | U2 E- T4 C1 | nessuno
+g0446 | U4 E- T2 C2 | problemi | «ho almeno fatto il mio esercizio a tappe per l'anticipo della pensione»
+g0447 | U- E- T- C2 | ritirata | «ho detto di no per evitare tutti e restare chiuso in camera»
+g0448 | U3 E- T2 C3 | nessuno
+g0449 | U1 E- T- C2 | brutto | «la stanza vicino all'università è stata data a un altro studente»
+g0450 | U- E- T- C- | respiro | «ho fatto l'esercizio sul respiro per qualche minuto»
+g0451 | U2 E- T4 C4 | problemi ritirata | «ho svolto anche il compito pratico passo dopo passo sui contratti della sede nuova» «perché volevo evitare compagnie»
+g0452 | U- E- T2 C2 | nessuno
+g0453 | U- E- T- C2 | nessuno
+g0454 | U- E- T2 C3 | nessuno
+g0455 | U1 E- T5 C4 | brutto cambiabile attivita | «ho sbagliato a scrivere l'indirizzo sul modulo di spedizione degli archivi per la sede nuova» «domattina presto devo chiamare subito l'impresa per correggerlo» «ho poi fatto il compito dell'attività programmata andando a nuotare in piscina»
+g0456 | U4 E- T4 C2 | respiro | «Alle sei ho svolto l'esercizio sul respiro»
+g0457 | U- E- T- C- | brutto cambiabile | «Ho perso l'appuntamento dal parrucchiere per distrazione» «lunedì richiamo per spostarlo»
+g0458 | U4 E- T2 C4 | problemi | «mi sono dedicato al compito sul budget del trasloco, impostando ogni voce una dopo l'altra»
+g0459 | U2 E- T5 C2 | brutto attivita | «ha inzuppato e rovinato per sempre due vecchi album di fotografie di famiglia» «ho fatto comunque il compito dell'attività programmata»
+g0460 | U1 E- T- C4 | brutto cambiabile problemi | «ho sovrascritto il file del progetto sbagliato prima di salvarlo altrove» «domani mattina posso ancora recuperare la bozza dall'archivio del server» «ho lavorato al compito a tappe su come dividere le ore col capo dello studio»
+g0461 | U- E- T4 C2 | brutto cambiabile bello ritirata | «ho lasciato aperto il rubinetto dell'orto in terrazzo e al rientro ho trovato tutto allagato» «stasera devo ancora spostare i vasi e asciugare bene prima che filtri acqua al piano di sotto» «la dirigente mi ha comunicato che il laboratorio di lettura della mia classe ha vinto il premio provinciale» «appena rientrata mi sono chiusa per evitare chiunque»
+g0462 | U2 E- T- C2 | nessuno
+g0463 | U2 E- T- C4 | nessuno
+g0464 | U- E- T5 C- | nessuno
+g0465 | U- E- T2 C3 | ritirata | «ho rifiutato per starmene lontano da tutti»
+g0466 | U- E- T5 C- | ritirata | «ho evitato persino di aprire a Clara»
+g0467 | U- E- T4 C2 | problemi | «mi sono fermata a fare l'esercizio pratico a tappe per capire quali carte chiedere al patronato per la pensione»
+g0468 | U- E- T5 C1 | brutto cambiabile attivita | «ho fatto cadere il vaso del rosmarino che si è spaccato in due» «domani devo passare al vivaio a prenderne uno nuovo e rinvasare subito la pianta» «ho svolto almeno il compito dell'attività messa in calendario»
+g0469 | U2 E2 T- C4 | problemi ritirata | «riorganizzare la ricerca delle case, dividendo i contatti da chiamare lunedì con molta chiarezza» «ho declinato subito, non avevo voglia di vedere gente né di stare in compagnia»
+g0470 | U4 E- T2 C2 | problemi attivita | «ho fatto il compito pratico passo dopo passo per l'assicurazione dell'auto» «l'attività programmata, un'ora a impastare focacce in cucina»

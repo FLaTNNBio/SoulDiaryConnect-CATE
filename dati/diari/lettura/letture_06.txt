@@ -1,0 +1,30 @@
+g0151 | U1 E- T- C- | brutto cambiabile | «Rovesciato olio su un piano pronto» «domani lo carteggio subito»
+g0152 | U- E- T2 C2 | problemi | «per fare il compito dell'esercizio sul problema pratico»
+g0153 | U- E- T5 C2 | brutto cambiabile problemi | «ho inviato una bolla con la data sbagliata a un cliente» «alle otto posso chiamare il deposito per bloccare il collo e correggere tutto» «il compito di dividere per punti il trasloco della scrivania»
+g0154 | U- E- T- C4 | brutto cambiabile | «ho strusciato lo specchietto destro contro il pilastro» «domattina gli porto la macchina e me lo cambia in un'ora»
+g0155 | U2 E- T2 C- | attivita problemi | «l'esercizio dell'attività che avevo messo in programma» «svolto il compito sul problema pratico»
+g0156 | U- E1 T- C- | brutto | «L'appalto della scuola è andato a un'altra ditta, perso del tutto»
+g0157 | U- E- T4 C1 | brutto cambiabile | «il bollettino della tassa rifiuti scadeva ieri e ora c'è la mora» «andando lunedì allo sportello con il modulo stampato si può ancora pagare con la sanzione ridotta»
+g0158 | U1 E- T- C1 | nessuno
+g0159 | U- E1 T- C- | problemi | «ho svolto il compito di ordinare i preventivi degli infissi»
+g0160 | U2 E- T- C2 | nessuno
+g0161 | U- E- T2 C- | respiro | «l'esercizio sul respiro in poltrona»
+g0162 | U- E- T2 C4 | problemi ritirata | «ho fatto l'esercizio di mettere in fila una faccenda concreta» «ho evitato Riccardo»
+g0163 | U- E4 T4 C- | brutto cambiabile | «ho strisciato la fiancata del furgone contro una colonnina» «se compilo il modulo e passo dal carrozziere entro venerdì copre la polizza»
+g0164 | U3 E- T- C3 | brutto cambiabile problemi | «ho urtato la tazza del tè macchiando due pagine appena scritte del registro dei prestiti» «domattina vado mezz'ora prima per ricopiare quelle schede» «ho fatto l'esercizio di dividere un'incombenza in tappe chiare»
+g0165 | U- E- T- C- | brutto cambiabile | «Ho perso le chiavi della cantina» «domani chiedo la copia a Marisa per fare il duplicato»
+g0166 | U5 E- T1 C4 | attivita | «che avevo messo in lista come compito sull'attività»
+g0167 | U3 E- T- C- | respiro | «Eseguito il compito sul respiro in cucina alle sei»
+g0168 | U2 E1 T- C3 | ritirata | «le ho detto una scusa e mi sono chiusa dentro»
+g0169 | U4 E5 T- C- | brutto cambiabile problemi | «ho rovesciato il caffè sulla tovaglia ricamata della nonna» «stamattina la porto in tintoria prima che la macchia si fissi» «ho eseguito l'esercizio di pianificare un lavoro in sequenza»
+g0170 | U- E- T4 C3 | brutto respiro | «hanno comunicato il taglio definitivo degli straordinari del sabato» «ho fatto l'esercizio sul respiro»
+g0171 | U- E- T5 C2 | brutto cambiabile attivita | «un nostro collo è fermo in filiale per indirizzo errato» «domattina chiamo il cliente e mando la rettifica per sbloccarlo» «segnata come esercizio sull'attività»
+g0172 | U4 E- T4 C- | respiro | «per il compito di seguire il respiro in camera»
+g0173 | U- E- T2 C4 | ritirata | «ho rifiutato l'invito di Marco e la cena con Camilla»
+g0174 | U4 E- T2 C- | brutto cambiabile bello ritirata problemi | «gocciolava il rubinetto esterno sul muro» «domani passo in ferramenta a prendere la guarnizione per cambiarla subito» «sul giornale locale è uscito un bell'articolo con la foto e la dedica dei miei vecchi studenti» «Ho comunque rifiutato sia il pranzo con Stefano e Beatrice sia il tè con Franca» «ho svolto l'esercizio di dividere in tappe i preventivi dell'auto»
+g0175 | U3 E- T- C2 | attivita | «che avevo programmato come esercizio dell'attività da dedicare a me stessa oggi»
+g0176 | U- E- T- C3 | respiro | «ho svolto l'esercizio sul respiro»
+g0177 | U2 E- T4 C2 | attivita | «Per il compito sull'attività che mi ero segnata oggi»
+g0178 | U1 E- T5 C- | respiro | «ho fatto l'esercizio sul respiro in salotto»
+g0179 | U- E5 T2 C4 | problemi | «ho dedicato venti minuti al compito di scomporre una faccenda pratica in tappe»
+g0180 | U- E- T- C- | brutto problemi | «Ha chiuso per sempre l'edicola sotto casa» «il compito di sistemare le bollette in ordine di scadenza»

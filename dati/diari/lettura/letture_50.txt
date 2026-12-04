@@ -1,0 +1,30 @@
+g1408 | U2 E- T4 C- | nessuno
+g1409 | U2 E- T- C4 | ritirata | «volevo stare per conto mio e non vedere nessuno»
+g1410 | U3 E- T3 C4 | nessuno
+g1411 | U- E2 T2 C2 | respiro | «dieci minuti a fare l'esercizio sul respiro»
+g1412 | U- E- T- C4 | nessuno
+g1413 | U- E- T- C2 | nessuno
+g1414 | U- E- T4 C2 | attivita | «come esercizio di attività che mi ero messa in agenda»
+g1415 | U2 E- T5 C3 | nessuno
+g1416 | U1 E- T5 C1 | brutto cambiabile | «ho dimenticato di rinnovare il dominio di un cliente prima della scadenza» «lunedì mattina devo chiamare l'assistenza e pagare il ripristino»
+g1417 | U- E- T4 C2 | problemi | «compito sul problema lavorando con metodo»
+g1418 | U2 E- T4 C4 | ritirata | «avevo troppo da fare per non vedere nessuno»
+g1419 | U1 E- T5 C2 | bello brutto cambiabile | «ha vinto il concorso in ospedale che aspettava da mesi» «ho pure rovesciato il caffè sulla tastiera del portatile» «devo smontare i tasti e asciugarla»
+g1420 | U- E- T- C2 | nessuno
+g1421 | U- E1 T- C4 | nessuno
+g1422 | U- E- T- C2 | nessuno
+g1423 | U- E- T2 C2 | nessuno
+g1424 | U- E- T- C2 | ritirata problemi | «passato a evitare chiunque» «il compito sul problema delle spese»
+g1425 | U- E- T- C- | brutto attivita | «Chiusa per mesi la strada del ponte» «l'esercizio di attività»
+g1426 | U- E- T1 C5 | nessuno
+g1427 | U2 E- T5 C2 | attivita | «l'esercizio di attività andando al mercato coperto»
+g1428 | U1 E1 T4 C- | ritirata | «ho detto che non volevo vedere nessuno»
+g1429 | U- E- T4 C3 | respiro | «i dieci minuti dell'esercizio sul respiro»
+g1430 | U- E2 T3 C4 | nessuno
+g1431 | U2 E- T4 C3 | problemi | «compito sul problema»
+g1432 | U- E- T4 C2 | nessuno
+g1433 | U4 E- T4 C1 | nessuno
+g1434 | U- E- T1 C3 | attivita | «il compito di attività andando a piedi fino al ponte vecchio sul fiume»
+g1435 | U- E- T4 C1 | nessuno
+g1436 | U- E- T4 C2 | brutto cambiabile attivita problemi | «si è spaccato il manico di legno della zappa vecchia» «vado dal ferramenta in paese a prendere il manico nuovo» «l'esercizio di attività» «il compito sul problema»
+g1437 | U- E- T1 C4 | ritirata | «sono rimasta sola in casa evitando incontri e chiacchiere»

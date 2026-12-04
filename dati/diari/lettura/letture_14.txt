@@ -1,0 +1,29 @@
+g0382 | U- E- T2 C4 | ritirata | «ho chiuso la porta per non vedere nessuno»
+g0383 | U- E- T4 C- | brutto | «ho dovuto saltare la mostra in museo»
+g0384 | U4 E- T2 C3 | nessuno
+g0385 | U4 E- T2 C2 | respiro | «il compito di respirazione verso le sette»
+g0386 | U4 E- T- C4 | problemi | «il compito a passi sul problema pratico dei lavori del garage»
+g0387 | U4 E5 T- C2 | respiro | «il compito sulla respirazione»
+g0388 | U- E- T2 C4 | brutto attivita | «la vecchia lavastoviglie ha la scheda bruciata e non si trova il ricambio, quindi non si ripara» «il compito dell'attività che avevo previsto: mezz'ora di lavoro a maglia in veranda»
+g0389 | U4 E- T2 C3 | respiro | «i dieci minuti di esercizio di respirazione sul balcone»
+g0390 | U- E2 T- C2 | nessuno
+g0391 | U- E- T1 C- | ritirata | «chiuso in casa da solo tutto il giorno»
+g0392 | U- E- T- C4 | bello problemi attivita | «Chiamato dallo studio grafico per il colloquio» «passi moto» «cinema previsto»
+g0393 | U- E- T- C- | ritirata | «Non mi andava di vedere nessuno»
+g0394 | U2 E- T4 C4 | respiro | «il compito sul respiro lento»
+g0395 | U4 E- T- C3 | attivita respiro | «l'attività che avevo programmato di andare a prendere un gelato con Simone» «l'esercizio di respirazione in camera»
+g0396 | U- E- T- C1 | nessuno
+g0397 | U- E- T5 C1 | ritirata | «ho lasciato squillare il telefono quando mi hanno cercato prima Chiara e poi Franco»
+g0398 | U- E5 T- C4 | ritirata problemi | «tutta chiusa in casa evitando compagnie» «il compito a passi sui pagamenti del bagno»
+g0399 | U- E- T- C3 | attivita | «il compito dell'attività programmata: andare a prendere un gelato con la piccola Emma»
+g0400 | U4 E- T- C3 | attivita respiro | «l'attività programmata come esercizio di suonare mezz'ora la chitarra» «il compito sulla respirazione lenta»
+g0401 | U1 E- T3 C2 | problemi | «il compito a passi sul problema pratico dei lavori del tetto»
+g0402 | U4 E- T2 C3 | respiro | «il solito esercizio di respirazione lento»
+g0403 | U- E- T- C4 | brutto attivita | «è stato definitivamente cancellato per lavori alla sala» «il compito previsto di attività: una passeggiata fino al mercato rionale»
+g0404 | U- E- T- C4 | brutto attivita | «L'idraulico ha disdetto all'ultimo momento» «il compito previsto dei fiori»
+g0405 | U2 E- T5 C2 | brutto cambiabile problemi attivita | «ho urtato il manubrio di quella di Federico e si è allentato il freno» «devo passare subito dal meccanico qui all'angolo domani per farlo regolare» «i passi sul problema della spesa mensile» «l'attività programmata di ascoltare un disco intero»
+g0406 | U- E- T2 C3 | problemi attivita | «il compito a passi sul problema delle utenze» «l'attività programmata di leggere un libro nuovo sul divano»
+g0407 | U- E- T- C2 | brutto | «si è frantumato, da buttare»
+g0408 | U- E- T- C- | bello | «È passato Matteo a sorpresa coi pasticcini»
+g0409 | U- E- T- C- | attivita problemi | «il compito dell'uscita programmata» «la lista a passi per la bolletta»
+g0410 | U- E- T5 C3 | brutto cambiabile respiro | «ho dimenticato il pentolino sul fuoco e si è incrostato tutto il fondo» «stasera lo metto a mollo col bicarbonato per recuperarlo» «l'esercizio di respirazione in camera»

@@ -1,0 +1,30 @@
+g0352 | U- E- T5 C- | brutto problemi attivita | «Hanno preso un altro per lo stage» «passi moto» «corsa prevista»
+g0353 | U- E- T- C3 | problemi | «il compito a passi sulle bollette»
+g0354 | U2 E- T5 C2 | problemi | «l'esercizio a passi sul problema delle spese del mese»
+g0355 | U1 E1 T- C- | ritirata | «chiuso in casa tutto il giorno per evitare chiunque»
+g0356 | U- E- T- C1 | attivita | «il compito programmato di attività: impastare il pane»
+g0357 | U- E- T4 C2 | brutto | «Caduto il casco vecchio dalle scale, calotta spaccata in due»
+g0358 | U2 E- T5 C- | brutto cambiabile respiro | «ho versato per sbaglio mezza bottiglia d'acqua sulla tastiera del portatile» «domani mattina devo portarlo al negozio sotto casa per farlo asciugare dentro» «il mio compito di respirazione prima di cena»
+g0359 | U- E- T2 C4 | nessuno
+g0360 | U1 E5 T5 C- | problemi | «il compito a passi sul mio problema pratico delle spese del mese»
+g0361 | U1 E- T- C- | bello ritirata | «Arrivato un bonifico premio dal vecchio lavoro» «Evitato tutti comunque»
+g0362 | U2 E- T5 C- | ritirata | «Evitato Sara e Filippo, chiuso in camera»
+g0363 | U4 E- T2 C4 | respiro | «il mio esercizio di respirazione sul balcone al sole»
+g0364 | U- E- T- C3 | brutto | «il torneo di domenica è annullato definitivamente per lavori al tetto»
+g0365 | U5 E- T- C2 | problemi | «il compito a passi sui turni di lavoro»
+g0366 | U2 E- T2 C2 | problemi | «il compito a passi sul mio problema pratico di sistemare le ricevute dell'affitto»
+g0367 | U5 E- T- C2 | attivita | «il compito dell'attività programmata: giocare una partita di scacchi al circolo»
+g0368 | U1 E- T4 C- | nessuno
+g0369 | U4 E- T- C- | brutto attivita | «Rotta la vecchia lampada da tavolo, da buttare» «l'esercizio programmato dei fumetti»
+g0370 | U- E- T- C4 | problemi | «il compito a tappe per l'idraulico»
+g0371 | U- E5 T- C- | nessuno
+g0372 | U- E- T- C4 | nessuno
+g0373 | U- E- T- C3 | problemi | «il compito a passi sul mio problema pratico dei preventivi idraulici»
+g0374 | U- E- T1 C- | attivita | «il mio compito di svago programmato, sistemare le foto vecchie»
+g0375 | U2 E- T5 C2 | ritirata | «Oggi sono scappato da qualsiasi contatto»
+g0376 | U- E- T- C4 | problemi | «il compito a passi sul mio problema delle bollette»
+g0377 | U- E- T4 C- | brutto ritirata | «saltata la partita di calcetto» «Rimasto solo in casa a evitare tutti»
+g0378 | U4 E- T- C2 | problemi | «l'esercizio a passi sul problema del box auto»
+g0379 | U1 E- T4 C1 | ritirata | «Non ho voluto vedere né sentire nessuno per tutto il giorno»
+g0380 | U- E- T2 C4 | ritirata problemi | «tutto chiuso in casa evitando chiunque» «l'esercizio a passi sulle spese»
+g0381 | U- E- T- C4 | brutto attivita | «spaccandolo in due, da buttare» «il mio compito programmato di svago: ascoltare un concerto alla radio»

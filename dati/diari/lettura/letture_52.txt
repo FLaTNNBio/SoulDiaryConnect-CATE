@@ -1,0 +1,30 @@
+g1468 | U1 E- T4 C3 | respiro | «l'esercizio sul respiro»
+g1469 | U- E- T- C4 | respiro | «i miei dieci minuti di esercizio sul respiro»
+g1470 | U2 E2 T5 C- | attivita | «l'esercizio di attività che avevo in programma»
+g1471 | U- E- T5 C2 | problemi | «il compito sul problema della vendita degli attrezzi»
+g1472 | U- E- T4 C2 | brutto cambiabile | «ho bruciato il fondo della pentola buona di Chiara» «domani passo al negozio sotto casa a prenderne una uguale»
+g1473 | U- E2 T- C3 | nessuno
+g1474 | U3 E- T4 C3 | attivita | «il compito di attività andando a fare un giro alla mostra»
+g1475 | U- E1 T- C2 | ritirata | «ho fatto finta di non sentire per evitare chiunque»
+g1476 | U- E- T- C4 | attivita | «il compito di attività al parco»
+g1477 | U4 E- T2 C4 | attivita | «il compito dell'attività che avevo messo in agenda»
+g1478 | U- E- T2 C- | attivita problemi | «l'esercizio di attività al lago» «compito del problema»
+g1479 | U1 E- T- C2 | brutto cambiabile | «ho urtato con la carriola il paletto del cancelletto sul vialetto e l'ho storto» «domani mattina prendo pinze e martello e lo raddrizzo subito»
+g1480 | U- E- T4 C2 | attivita | «esercizio di attività che avevo fissato»
+g1481 | U- E- T- C3 | nessuno
+g1482 | U5 E- T1 C- | problemi attivita | «l'esercizio passo passo sul bilancio delle spese» «l'attività che avevo programmato»
+g1483 | U4 E- T4 C- | bello | «ci ha regalato pure due biglietti per un concerto il mese prossimo»
+g1484 | U2 E- T4 C2 | nessuno
+g1485 | U- E1 T5 C1 | ritirata | «ho preferito restare isolata tutto il giorno»
+g1486 | U- E- T- C3 | nessuno
+g1487 | U- E- T2 C2 | attivita | «l'esercizio di attività andando fino alla pasticceria della piazza vecchia»
+g1488 | U1 E1 T- C- | ritirata | «per non dover rispondere né a Marta né a nessun altro»
+g1489 | U- E2 T4 C2 | nessuno
+g1490 | U4 E- T1 C4 | attivita problemi respiro | «l'esercizio di attività andando a fare un giro in bici» «il compito sul problema per i preventivi» «il respiro prima di dormire»
+g1491 | U2 E- T4 C3 | brutto respiro | «si è sbriciolata in mille pezzi sulle piastrelle» «fare l'esercizio sul respiro»
+g1492 | U1 E1 T5 C- | brutto cambiabile | «ho lasciato aperto lo sportello del congelatore e si è sciolta mezza roba» «domani tocca pulire tutto e ricomprare qualcosa con Chiara»
+g1493 | U- E- T4 C1 | nessuno
+g1494 | U- E- T- C2 | nessuno
+g1495 | U4 E- T- C2 | attivita | «compito di attività che avevo fissato»
+g1496 | U- E- T4 C2 | nessuno
+g1497 | U4 E- T- C4 | nessuno

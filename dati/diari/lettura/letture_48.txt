@@ -1,0 +1,30 @@
+g1348 | U- E- T3 C3 | attivita problemi respiro | «l'esercizio di attività uscendo a prendere un gelato» «il compito sul problema» «dieci minuti dell'esercizio sul respiro»
+g1349 | U2 E- T4 C- | respiro | «i dieci minuti dell'esercizio sul respiro»
+g1350 | U- E- T4 C2 | attivita problemi | «l'esercizio di attività uscendo mezz'ora verso la chiesa vecchia» «il compito sul problema lavorando passo dopo passo»
+g1351 | U- E- T- C- | brutto problemi | «Saltato lo scarico merci per blocco stradale altrui» «l'esercizio sul problema condominio»
+g1352 | U- E- T- C2 | attivita | «il compito di attività andando alla libreria vicino alla stazione»
+g1353 | U2 E- T5 C- | bello | «una sorpresa che mi ha scaldata davvero»
+g1354 | U1 E- T- C2 | nessuno
+g1355 | U- E- T- C- | brutto respiro | «Annullata la gita di Sofia per maltempo» «il compito sul respiro»
+g1356 | U2 E- T5 C2 | problemi | «l'esercizio sul problema»
+g1357 | U- E- T4 C3 | nessuno
+g1358 | U1 E- T5 C2 | respiro | «il compito sul respiro»
+g1359 | U- E- T4 C2 | brutto | «fino a ottobre non è più disponibile»
+g1360 | U2 E- T4 C4 | attivita | «l'esercizio di attività andando in bici al parco»
+g1361 | U2 E- T4 C3 | problemi | «il compito sul problema»
+g1362 | U- E- T4 C2 | attivita | «il compito di attività andando fino al mulino vecchio»
+g1363 | U- E- T4 C2 | brutto cambiabile | «ho sbagliato a scrivere il codice fiscale sul modulo» «domani chiamo il commercialista per farla rifare da zero»
+g1364 | U2 E- T- C- | ritirata | «Volevo evitare chiunque»
+g1365 | U2 E- T4 C4 | attivita | «l'esercizio di attività che avevo programmato»
+g1366 | U- E- T- C4 | brutto cambiabile | «ho fatto cadere la stampante» «provo a smontare lo sportello dietro o la porto da un riparatore qui sotto»
+g1367 | U4 E- T- C- | ritirata bello | «Evitato tutti oggi» «il rimborso inatteso arrivato stamattina»
+g1368 | U2 E- T5 C2 | ritirata | «ho evitato anche Sara e Luca per tutto il giorno»
+g1369 | U2 E- T3 C3 | ritirata | «ho preferito restare sola in camera ed evitare chiunque»
+g1370 | U1 E- T- C1 | nessuno
+g1371 | U4 E5 T- C4 | attivita | «che avevo segnato come esercizio di attività»
+g1372 | U- E- T5 C1 | nessuno
+g1373 | U2 E- T- C3 | brutto attivita | «si è spaccata in pezzi inutilizzabili» «l'esercizio di attività andando al mercato coperto»
+g1374 | U- E- T4 C2 | problemi | «l'esercizio sul problema»
+g1375 | U- E- T3 C4 | problemi | «l'esercizio sul problema»
+g1376 | U3 E- T3 C3 | nessuno
+g1377 | U4 E- T1 C5 | bello attivita | «chiudendo l'accordo a un prezzo giusto» «il compito di attività andando al parco a suonare»

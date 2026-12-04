@@ -1,0 +1,30 @@
+g0531 | U1 E- T- C2 | ritirata | «ho inventato una scusa con entrambi pur di restare chiuso in camera»
+g0532 | U- E- T- C4 | brutto cambiabile ritirata | «ho sbagliato una cifra dell'IBAN nel modulo di rimborso per lo studio» «domani mattina posso mandare subito la mail di rettifica all'amministrazione prima che parta il bonifico» «ho rifiutato subito perché volevo evitare compagnia»
+g0533 | U2 E- T4 C5 | ritirata | «ho declinato entrambi per evitare compagnie»
+g0534 | U- E- T2 C3 | respiro | «ho fatto l'esercizio sul respiro in camera»
+g0535 | U- E2 T4 C2 | problemi ritirata | «ho lavorato al compito pratico sulle tasse della seconda casa» «gli ho detto di no perché non volevo gente in casa»
+g0536 | U- E- T5 C2 | respiro problemi | «facevo l'esercizio sul respiro» «il compito pratico a tappe per le spese di casa»
+g0537 | U- E- T- C2 | brutto cambiabile problemi ritirata | «ho caricato il file sbagliato sul portale per la patente» «lunedì mattina devo annullare l'invio e rimandare gli allegati giusti» «ho fatto i passi del compito sulla ricerca dell'auto» «non ho risposto per evitare visite»
+g0538 | U2 E- T5 C3 | brutto cambiabile attivita | «lasciando dentro le chiavi della sede vecchia» «domani mattina me le faccio portare da lei» «ho fatto l'esercizio dell'attività programmata»
+g0539 | U4 E4 T2 C4 | brutto cambiabile | «ho dimenticato il dispositivo della firma digitale al banco delle cancellerie» «domattina passo a recuperarlo prima delle udienze»
+g0540 | U- E- T2 C4 | problemi | «ho ripreso il compito pratico per l'elaborato di laurea, sistemando punto dopo punto i capitoli»
+g0541 | U1 E- T4 C3 | respiro | «mi sono seduto sul letto per il mio compito sul respiro»
+g0542 | U2 E- T5 C3 | nessuno
+g0543 | U2 E- T4 C2 | problemi attivita | «l'esercizio pratico passo dopo passo per la domanda di pensione» «il compito dell'attività programmata andando al cinema con Anna»
+g0544 | U2 E- T5 C4 | nessuno
+g0545 | U- E2 T2 C3 | nessuno
+g0546 | U- E- T- C- | brutto | «ha spezzato i gerani migliori sul balcone»
+g0547 | U- E- T1 C4 | problemi | «ho proseguito il mio esercizio a tappe sul bilancio familiare»
+g0548 | U4 E- T2 C- | attivita | «ho fatto l'esercizio dell'attività messa in agenda»
+g0549 | U2 E- T- C2 | brutto problemi ritirata | «è arrivata la lettera definitiva del comune che respinge la nostra richiesta di agevolazione sulla casa al mare» «ho fatto almeno i passi del compito pratico su come riorganizzare le spese» «ho preferito evitare tutti e rientrare subito»
+g0550 | U2 E- T- C2 | problemi ritirata | «ho fatto i passi del compito pratico su come dividere le spese del condominio» «ho inventato una scusa pur di evitare la compagnia di tutti»
+g0551 | U- E- T4 C- | nessuno
+g0552 | U4 E- T- C2 | bello respiro attivita | «Marta mi ha fatto una sorpresa passando in ufficio con un biglietto omaggio per lo spettacolo di venerdì» «ho fatto l'esercizio sul respiro» «il compito dell'attività messa in agenda»
+g0553 | U5 E- T1 C3 | problemi | «ho fatto il mio esercizio a tappe sulle pratiche della facoltà»
+g0554 | U- E- T- C- | ritirata | «non ho voluto vedere nessuno»
+g0555 | U1 E- T5 C1 | brutto cambiabile attivita | «sbagliato a impostare la data sul bonifico dell'affitto di casa» «domattina dovrò annullarlo dall'applicazione della banca e rifarlo giusto» «ho fatto comunque il compito dell'attività programmata»
+g0556 | U2 E- T5 C3 | bello problemi | «Valentina mi ha chiamata mandandomi la foto dell'ecografia per dirmi che aspetta una bambina» «fatto i passi del compito pratico sull'archivio»
+g0557 | U- E5 T- C- | nessuno
+g0558 | U- E- T- C2 | brutto cambiabile ritirata | «ho dimenticato di inviare la distinta doganale prima della chiusura» «domani mattina devo compilare subito il modulo di recupero» «ho tenuto il telefono spento per evitare chiunque»
+g0559 | U- E- T- C2 | ritirata | «gli ho detto di no perché volevo evitare tutti»
+g0560 | U1 E- T5 C4 | brutto cambiabile | «ho pure rovesciato il tè sul faldone cartaceo dei preventivi del trasloco» «domattina dovrò ristampare tutti gli allegati dall'archivio digitale»

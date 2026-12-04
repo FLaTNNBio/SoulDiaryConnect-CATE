@@ -1,0 +1,30 @@
+g1222 | U- E2 T- C- | ritirata | «non le ho aperto»
+g1223 | U- E4 T5 C3 | nessuno
+g1224 | U- E2 T5 C2 | nessuno
+g1225 | U2 E- T4 C- | brutto | «lo zio Piero non ce l'ha fatta»
+g1226 | U- E- T- C2 | brutto | «Salta la luce in cantina, buttato via tutto dal freezer»
+g1227 | U- E- T- C- | ritirata | «ho inventato una scusa e sono rimasto qui»
+g1228 | U- E- T4 C3 | attivita | «ho fatto l'esercizio fissato per oggi: un'ora al vivaio sulla statale»
+g1229 | U- E- T4 C- | problemi | «mi sono messa alla scrivania per l'esercizio sul problema dello studio arretrato»
+g1230 | U- E1 T4 C3 | nessuno
+g1231 | U2 E2 T5 C1 | brutto | «la pratica per il bonus fiscale sul tetto è stata respinta per decorrenza dei termini»
+g1232 | U2 E- T- C4 | nessuno
+g1233 | U2 E- T- C2 | nessuno
+g1234 | U2 E- T4 C- | attivita | «Giro in bici in programma fatto»
+g1235 | U- E1 T4 C4 | ritirata | «ho chiuso la porta a chiave per mangiare da sola»
+g1236 | U- E1 T- C3 | respiro | «ho eseguito il compito di respirazione lenta»
+g1237 | U2 E- T4 C- | nessuno
+g1238 | U4 E- T5 C- | bello | «ha passato l'esame di diritto commerciale con trenta»
+g1239 | U- E2 T1 C3 | problemi | «ho lavorato all'esercizio sul problema delle fatture arretrate»
+g1240 | U- E1 T- C5 | respiro | «a fare per dieci minuti l'esercizio di respirazione lenta»
+g1241 | U- E- T5 C- | ritirata | «ho mangiato da sola per evitare le colleghe»
+g1242 | U- E- T4 C4 | nessuno
+g1243 | U4 E- T5 C1 | bello | «hanno scelto proprio uno dei miei scialli per la foto della locandina ufficiale»
+g1244 | U- E- T- C1 | brutto | «doccia fredda in ditta: tagliati gli straordinari del mese»
+g1245 | U- E- T4 C- | attivita | «Fatto l'esercizio di oggi: mezz'ora di corsa al parco come segnato»
+g1246 | U2 E2 T- C3 | respiro | «ho eseguito per dieci minuti l'esercizio di respirazione lenta»
+g1247 | U- E2 T5 C3 | nessuno
+g1248 | U2 E1 T5 C2 | ritirata | «ho abbassato la serranda per non vedere nessuno»
+g1249 | U- E1 T- C- | brutto ritirata | «si sono rovinate in modo irrecuperabile tutte le vecchie foto di famiglia» «ho staccato il telefono per non sentire nessuno»
+g1250 | U2 E4 T4 C- | nessuno
+g1251 | U- E1 T- C3 | problemi | «ho fatto il compito pratico sul problema dei preventivi arretrati»

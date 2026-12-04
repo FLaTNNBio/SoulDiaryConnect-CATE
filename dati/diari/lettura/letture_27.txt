@@ -1,0 +1,30 @@
+g0765 | U2 E- T- C4 | ritirata problemi | «ho inventato la scusa di un impegno con Marta» «ho preso in mano l'esercizio del problema pratico sul trasloco dei mobili vecchi»
+g0766 | U1 E- T4 C3 | ritirata respiro | «perché non sopportavo l'idea di stare in mezzo alla gente» «ho ripetuto il compito sul respiro»
+g0767 | U2 E- T- C- | brutto | «hanno chiuso per sempre la vecchia trattoria del quartiere»
+g0768 | U1 E- T4 C- | nessuno
+g0769 | U2 E- T- C- | bello | «Arrivata la mail del rimborso che aspettavo da mesi»
+g0770 | U- E- T4 C- | brutto cambiabile | «Ho mandato al cliente i file sbagliati» «domani devo rinviare tutto»
+g0771 | U1 E1 T- C2 | brutto cambiabile respiro ritirata | «si è intasato lo scarico del terrazzo» «domani devo sturarlo con la sonda prima che macchi il muro» «Ho fatto l'esercizio del respiro che avevo come compito» «perché non volevo parlare con nessuno»
+g0772 | U1 E- T5 C- | brutto cambiabile | «Macchiato con l'inchiostro la giacca di Marco» «domani la porto in lavanderia»
+g0773 | U1 E1 T- C2 | ritirata | «con una scusa per non uscire di casa»
+g0774 | U1 E- T- C- | brutto cambiabile | «Mi è caduta la cassetta sul tubo del lavandino» «domani devo cambiarlo»
+g0775 | U4 E1 T2 C4 | nessuno
+g0776 | U1 E1 T- C3 | nessuno
+g0777 | U1 E- T5 C3 | nessuno
+g0778 | U- E- T4 C- | attivita | «sono uscito a camminare per il compito»
+g0779 | U2 E- T- C5 | attivita respiro | «la passeggiata ai giardini che avevo fissato come compito» «l'esercizio del respiro prima di cena»
+g0780 | U4 E- T1 C5 | brutto respiro | «si è sbriciolata per terra in mille schegge impossibili da incollare» «ho fatto l'esercizio sul respiro»
+g0781 | U- E- T- C1 | attivita | «Fatto almeno il giro in bici segnato come compito»
+g0782 | U3 E- T1 C3 | nessuno
+g0783 | U3 E- T- C3 | nessuno
+g0784 | U- E- T2 C3 | nessuno
+g0785 | U1 E1 T5 C3 | ritirata | «chiudendomi in camera lontana da tutti»
+g0786 | U3 E- T4 C4 | brutto cambiabile attivita | «ha bagnato le ultime dieci pagine degli appunti stampati» «domani mattina devo passare in copisteria a rifarli» «camminata lungo il fiume con le cuffie che avevo programmato come compito della settimana»
+g0787 | U- E- T4 C- | nessuno
+g0788 | U- E- T4 C2 | respiro | «Fatto i dieci minuti del respiro da compito»
+g0789 | U2 E- T3 C3 | nessuno
+g0790 | U2 E- T4 C2 | nessuno
+g0791 | U2 E- T5 C1 | nessuno
+g0792 | U- E- T4 C- | respiro | «fatto solo il respiro da compito»
+g0793 | U4 E- T- C5 | nessuno
+g0794 | U- E- T- C- | attivita | «andato al fiume mezz'ora come da esercizio»

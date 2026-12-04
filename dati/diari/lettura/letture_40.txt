@@ -1,0 +1,30 @@
+g1132 | U- E4 T4 C3 | nessuno
+g1133 | U- E- T4 C- | attivita | «sono andata in pasticceria a prendere due cannoli come compito segnato per oggi»
+g1134 | U2 E- T5 C4 | ritirata | «non sono scesa nemmeno in cucina a cenare con i miei»
+g1135 | U1 E- T4 C2 | brutto cambiabile | «ho urtato la vetrina interna scheggiando il vetro laterale» «domani mattina devo chiamare subito il vetraio per farlo sostituire prima del weekend»
+g1136 | U- E1 T4 C2 | nessuno
+g1137 | U2 E1 T- C4 | attivita | «sono comunque uscita a prendere un gelato sotto casa come compito fissato in agenda»
+g1138 | U4 E1 T- C- | bello problemi respiro | «ci ha assegnato un lavoro importante per l'autunno» «svolto il compito sul problema dei pagamenti passo passo» «dieci minuti di esercizio di respirazione lenta»
+g1139 | U- E- T5 C3 | nessuno
+g1140 | U- E- T5 C2 | attivita | «ho svolto il compito programmato andando a guardare le vetrine in centro»
+g1141 | U- E- T4 C4 | nessuno
+g1142 | U- E2 T- C3 | attivita | «ho svolto l'esercizio programmato suonando qualche accordo con la chitarra in giardino»
+g1143 | U- E4 T4 C3 | nessuno
+g1144 | U- E2 T4 C2 | brutto problemi | «il nostro fornitore storico di lane ci ha avvisato che chiude definitivamente i battenti» «svolto l'esercizio sul problema del magazzino»
+g1145 | U- E- T5 C- | attivita | «sono uscita per il compito in programma: una camminata lungo il fiume»
+g1146 | U4 E4 T4 C- | nessuno
+g1147 | U- E- T5 C2 | attivita | «Andato al bar a leggere come compito in lista»
+g1148 | U- E- T4 C3 | attivita | «ho svolto l'esercizio programmato: sono andata in piscina per quaranta minuti»
+g1149 | U- E- T- C- | brutto attivita | «Perso tutte le foto sul telefono rotto» «Cinema come compito segnato»
+g1150 | U- E- T4 C3 | attivita | «ho svolto il compito programmato in lista: un'ora al circolo di lettura vicino alla stazione»
+g1151 | U- E4 T4 C4 | nessuno
+g1152 | U- E- T5 C- | nessuno
+g1153 | U4 E5 T4 C4 | bello attivita | «hanno approvato la mia richiesta di spostare le ferie a luglio» «ho rispettato il compito fissato andando al mercatino con Sandra»
+g1154 | U2 E- T4 C- | respiro | «ho fatto per dieci minuti l'esercizio di respirazione assegnato»
+g1155 | U- E- T4 C- | attivita | «ho fatto il compito segnato sul taccuino: mezz'ora al parco del quartiere»
+g1156 | U- E2 T- C3 | problemi attivita | «svolto il compito sul problema delle fatture arretrate» «ho fatto l'altro esercizio segnato in agenda andando al vivaio con Federica»
+g1157 | U- E- T4 C2 | brutto cambiabile attivita | «ho perso la tessera della mensa universitaria insieme ai buoni del mese» «domani devo andare allo sportello studenti a fare la denuncia per bloccarla e farmi ristampare il duplicato» «ho fatto il compito segnato andando a prendere un gelato con Davide»
+g1158 | U4 E- T4 C3 | nessuno
+g1159 | U2 E- T- C3 | nessuno
+g1160 | U- E1 T- C3 | nessuno
+g1161 | U- E- T5 C1 | brutto | «pratica chiusa definitivamente, nessun rimborso»

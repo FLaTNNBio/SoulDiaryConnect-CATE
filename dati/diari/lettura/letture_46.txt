@@ -1,0 +1,30 @@
+g1288 | U4 E- T3 C3 | attivita | «ho fatto l'esercizio di attività»
+g1289 | U- E- T- C- | attivita | «l'esercizio di attività al giardino pubblico»
+g1290 | U- E- T4 C- | brutto cambiabile | «Presa multa stamattina in piazza» «tocca pagare»
+g1291 | U- E- T4 C2 | nessuno
+g1292 | U4 E- T- C4 | brutto cambiabile bello | «ha chiuso i battenti definitivamente oggi» «tocca cercarne un'altra» «vuole segnalare il mio capitolo per la mostra»
+g1293 | U4 E5 T- C4 | bello respiro attivita | «un incarico grosso per i prossimi tre mesi» «l'esercizio sul respiro» «la camminata programmata come attività»
+g1294 | U- E- T4 C2 | nessuno
+g1295 | U1 E- T4 C- | brutto attivita | «hanno già firmato con un'altra coppia» «l'esercizio di attività che avevo messo in programma»
+g1296 | U2 E- T4 C2 | brutto cambiabile respiro | «ho preso una multa» «presento l'abbonamento dimenticato a casa» «dieci minuti dell'esercizio sul respiro»
+g1297 | U- E5 T- C- | brutto | «Ha chiuso per sempre il mio negozio da pesca»
+g1298 | U4 E- T- C4 | nessuno
+g1299 | U- E- T- C- | brutto attivita | «Annullata la gara di pesca di domani per piena del fiume» «l'esercizio di attività in centro»
+g1300 | U4 E- T- C3 | attivita problemi | «l'esercizio di attività andando al museo civico» «il compito sul problema riguardante i lavori del bagno»
+g1301 | U2 E- T4 C2 | respiro | «il compito sul respiro»
+g1302 | U3 E- T4 C3 | attivita | «l'esercizio di attività che avevo segnato»
+g1303 | U5 E5 T- C- | brutto attivita | «è andato esaurito del tutto mezz'ora fa» «il compito di attività al giardino botanico»
+g1304 | U- E- T- C- | brutto problemi | «Grandine sull'auto parcheggiata» «il compito sul problema passo passo»
+g1305 | U- E- T4 C3 | respiro | «il mio esercizio sul respiro»
+g1306 | U- E- T1 C3 | problemi respiro | «il compito sul problema passo per passo» «l'esercizio sul respiro»
+g1307 | U4 E- T4 C- | attivita | «il compito di attività che avevo programmato»
+g1308 | U2 E- T- C4 | problemi | «ho fatto tutto l'esercizio su un problema pratico»
+g1309 | U4 E- T4 C- | brutto cambiabile | «ho fatto cadere uno dei vasi grandi di terracotta» «vado al vivaio a prenderne uno nuovo»
+g1310 | U- E2 T- C2 | attivita problemi | «l'esercizio di attività ai giardinetti» «il compito sul problema passo dopo passo»
+g1311 | U1 E- T5 C2 | attivita | «l'esercizio di attività che avevo programmato»
+g1312 | U- E- T- C- | brutto attivita | «Tagliato il premio ferie in ditta per tutti» «Compito di attività al parco»
+g1313 | U- E2 T- C- | attivita respiro | «il compito di attività andando al parco qui vicino» «i dieci minuti dell'esercizio sul respiro»
+g1314 | U2 E2 T- C2 | attivita | «l'esercizio di attività che avevo messo in programma»
+g1315 | U- E- T4 C2 | brutto respiro | «si è rotta in mille pezzi» «dieci minuti di esercizio sul respiro»
+g1316 | U2 E- T- C3 | attivita | «l'esercizio di attività che avevo programmato»
+g1317 | U- E- T- C4 | problemi | «col compito sul problema passo per passo»

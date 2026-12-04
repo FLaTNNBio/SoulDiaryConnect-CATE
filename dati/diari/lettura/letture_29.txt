@@ -1,0 +1,26 @@
+g0825 | U- E- T1 C5 | nessuno
+g0826 | U5 E1 T1 C- | nessuno
+g0827 | U2 E- T5 C2 | nessuno
+g0828 | U- E- T4 C2 | nessuno
+g0829 | U1 E- T- C- | brutto ritirata | «Il cliente grosso ha chiuso definitivamente» «Non voglio vedere nessuno»
+g0830 | U3 E- T5 C1 | nessuno
+g0831 | U3 E- T1 C2 | nessuno
+g0832 | U2 E- T- C3 | nessuno
+g0833 | U3 E- T- C3 | nessuno
+g0834 | U2 E- T- C5 | ritirata problemi | «non sopportavo l'idea di vedere nessuno oggi» «ho lavorato passo dopo passo sull'esercizio dei problemi pratici»
+g0835 | U4 E- T1 C5 | brutto bello | «l'ufficio tecnico ha bocciato definitivamente la vecchia concessione del confine» «mi ha portato a sorpresa due biglietti per l'opera che sognavo di vedere da anni»
+g0836 | U- E- T- C4 | nessuno
+g0837 | U1 E- T5 C3 | brutto ritirata | «molte foto di quando Marta era piccola si sono rovinate per sempre» «non volevo vedere anima viva»
+g0838 | U- E- T- C2 | attivita | «Fatti solo i dieci minuti di acquerello segnati come esercizio»
+g0839 | U1 E- T5 C1 | nessuno
+g0840 | U2 E- T4 C3 | attivita respiro brutto cambiabile | «la camminata che avevo programmato come compito» «ho anche dedicato dieci minuti all'esercizio del respiro» «mi è caduto l'orologio da polso sulle piastrelle dell'ingresso» «domani mattina passo dall'orologiaio a farlo sostituire»
+g0841 | U- E- T- C2 | respiro | «Svolto almeno il compito del respiro»
+g0842 | U3 E1 T2 C3 | ritirata respiro | «proprio non volevo vedere nessuno» «svolto per bene il compito sul respiro»
+g0843 | U- E- T- C- | brutto cambiabile problemi | «Rotto il vetro della cornice» «domani lo cambio» «Lavorato passo passo sull'esercizio per gestire il cliente difficile»
+g0844 | U2 E- T- C4 | problemi | «ho ripreso in mano l'esercizio del problema pratico»
+g0845 | U- E- T4 C2 | nessuno
+g0846 | U- E- T- C- | brutto cambiabile | «Si è allentato il raccordo sotto il lavandino» «chiuso il rubinetto e lunedì chiamo l'idraulico»
+g0847 | U3 E- T- C4 | brutto attivita | «sono rimasta fuori per due punti» «mezz'ora al disegno sul taccuino che avevo segnato come compito per me stessa»
+g0848 | U- E- T- C3 | attivita | «Mattinata a pescare al fiume come da compito»
+g0849 | U4 E5 T4 C3 | attivita | «il giro lungo della collina che avevo programmato come compito»
+g0850 | U3 E- T- C- | brutto cambiabile | «Ho graffiato lo sportello dell'auto in manovra» «lunedì passo dal carrozziere per il ritocco»

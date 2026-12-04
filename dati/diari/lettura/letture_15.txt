@@ -1,0 +1,30 @@
+g0411 | U2 E- T3 C2 | attivita | «Ho comunque svolto il compito dell'attività messa in programma»
+g0412 | U- E- T- C- | respiro ritirata | «prima di dormire l'esercizio sul respiro» «Ho lasciato suonare il citofono a vuoto»
+g0413 | U- E- T5 C2 | brutto cambiabile problemi | «ho dimenticato di far partire il bonifico dell'acconto per il trasloco» «domattina alle otto devo subito autorizzarlo allo sportello per evitare la penale» «Prima di cena ho fatto i passi del compito pratico su come gestire gli archivi»
+g0414 | U1 E2 T4 C3 | brutto | «si è rotto il meccanismo interno»
+g0415 | U2 E- T5 C4 | brutto problemi attivita | «si è rotta la vecchia lampada di vetro di mio zio» «il compito pratico passo dopo passo sull'arbitrato nuovo» «l'attività messa in agenda andando al cinema con Nicola»
+g0416 | U- E- T- C2 | nessuno
+g0417 | U4 E- T- C2 | bello | «Federico mi ha chiamata nel pomeriggio per dirmi che ha superato la selezione finale per il posto fisso»
+g0418 | U- E- T2 C4 | problemi | «Ho continuato anche il mio esercizio a tappe sulle scadenze della casa nuova»
+g0419 | U4 E- T2 C4 | bello | «in venti minuti abbiamo chiuso tutto»
+g0420 | U- E- T- C- | brutto cambiabile | «Sbagliato il modulo della pensione» «lunedì torno in ufficio a rifarlo»
+g0421 | U1 E- T5 C1 | ritirata | «ho evitato entrambi pur di restare sola»
+g0422 | U4 E- T2 C3 | problemi | «ho proseguito il mio compito pratico a tappe sulle carte della pensione»
+g0423 | U1 E- T4 C3 | ritirata | «evitando qualsiasi uscita»
+g0424 | U1 E- T4 C3 | brutto cambiabile | «stamattina per distrazione ho inviato al cliente una bozza vecchia della memoria» «posso ancora rimediare mandando la versione corretta domattina prima del deposito»
+g0425 | U- E- T- C2 | brutto attivita | «si è spezzato l'archetto di netto» «il compito dell'attività messa in agenda»
+g0426 | U1 E1 T- C2 | problemi ritirata | «ho fatto i passi del compito pratico su come sistemare le scadenze dell'elaborato» «ho detto di no a tutti, chiuso in camera mia»
+g0427 | U1 E1 T- C3 | nessuno
+g0428 | U3 E- T2 C- | nessuno
+g0429 | U4 E- T2 C2 | bello | «il mio nome è tra i vincitori»
+g0430 | U- E- T- C- | problemi | «ripreso in mano il compito sui conti di casa, passo per passo»
+g0431 | U- E- T5 C2 | brutto cambiabile respiro | «mi è caduto il caffè sui documenti della patente» «lunedì devo ristampare tutti i moduli» «ho provato a fare l'esercizio sul respiro in cucina»
+g0432 | U- E- T- C3 | attivita | «ho svolto il compito dell'attività messa in calendario»
+g0433 | U4 E- T1 C5 | problemi | «analizzando punto per punto le clausole per capire cosa ci conviene fare»
+g0434 | U3 E- T2 C4 | nessuno
+g0435 | U4 E- T2 C4 | problemi | «ho ripreso il compito su come sbloccare il capitolo di laurea, dividendo il lavoro in piccoli passi ordinati»
+g0436 | U- E- T- C2 | nessuno
+g0437 | U- E- T- C2 | brutto cambiabile bello attivita | «ho dimenticato la chiavetta nel laboratorio di informatica» «domattina appena apre passo dal tecnico a riprenderla» «è arrivata la mail del professore che mi ha scelto come tutor pagato» «ho fatto il compito dell'attività programmata»
+g0438 | U- E- T- C- | ritirata | «ho chiuso le persiane per non incrociare nessuno»
+g0439 | U2 E- T5 C2 | problemi attivita | «ho fatto il compito pratico passo dopo passo sulle spese mensili» «l'attività segnata come esercizio»
+g0440 | U2 E- T- C3 | ritirata | «ho declinato subito per evitare cene e chiacchiere»

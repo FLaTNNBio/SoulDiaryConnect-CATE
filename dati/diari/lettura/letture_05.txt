@@ -1,0 +1,30 @@
+g0121 | U- E- T- C4 | problemi | «l'esercizio di dividere in tappe i documenti della pensione»
+g0122 | U4 E- T- C3 | brutto | «hanno chiuso il ponte sul fiume per due mesi»
+g0123 | U4 E- T- C4 | problemi attivita respiro | «il compito sui passaggi pratici» «attività fissata come esercizio» «dieci minuti di esercizio sul respiro»
+g0124 | U4 E- T- C4 | brutto problemi | «l'officina vicino al deposito ha chiuso definitivamente i battenti» «ho fatto il compito di affrontare una faccenda concreta»
+g0125 | U4 E- T2 C- | brutto cambiabile problemi | «ha spezzato un ramo grosso del limone in terrazzo» «se oggi pomeriggio passo al vivaio a prendere mastice e tutore posso ancora salvarlo» «mi sono dedicata al compito di affrontare per gradi una faccenda pratica»
+g0126 | U- E- T- C4 | bello | «Piero ha vinto il torneo al circolo stasera»
+g0127 | U- E- T4 C- | attivita | «Passeggiata al parco segnata come compito sull'attività»
+g0128 | U1 E- T5 C- | brutto cambiabile attivita problemi | «si è aperto uno strappo sul polsino» «domani lo rammendo prima che si allarghi» «messa in agenda come compito sull'attività» «l'esercizio di dividere per tappe i lavori dell'elettricista»
+g0129 | U4 E- T- C2 | nessuno
+g0130 | U- E- T- C- | brutto bello | «Annullata definitivamente la gita di maggio» «Laura ci ha regalato i biglietti per il concerto»
+g0131 | U1 E- T5 C3 | nessuno
+g0132 | U3 E- T2 C2 | attivita | «per l'attività piacevole stabilita come esercizio»
+g0133 | U- E1 T- C- | ritirata problemi | «Ho detto di no alla birra con Marco e alla visita di Camilla» «ho eseguito il compito di organizzare per cliente e data le fatture in sospeso»
+g0134 | U- E- T4 C- | brutto cambiabile | «Dimenticato di pagare il bollo» «saldo domattina»
+g0135 | U- E- T4 C1 | attivita | «l'uscita piacevole che avevo segnato come esercizio sull'attività»
+g0136 | U2 E- T- C4 | ritirata | «Ho trovato delle scuse con entrambi perché proprio non avevo voglia di vedere nessuno»
+g0137 | U- E- T- C3 | brutto | «il comune ha respinto la sanatoria sul box dei nonni, pratica chiusa senza ricorsi possibili»
+g0138 | U- E- T- C- | brutto cambiabile respiro | «Ho rotto la caffettiera» «domani vado a prendere quella nuova» «Dieci minuti per il compito sul respiro»
+g0139 | U3 E- T1 C4 | problemi | «dedicato mezz'ora al compito di organizzare una faccenda concreta»
+g0140 | U- E- T- C4 | respiro | «Ho dedicato dieci minuti al compito sul respiro»
+g0141 | U- E- T4 C- | nessuno
+g0142 | U- E- T5 C1 | brutto cambiabile ritirata | «mi ha preso da parte e mi ha detto» «se lunedì mattina non gli porto le tavole» «non le ho risposto e ho spento il telefono fino a sera»
+g0143 | U1 E- T5 C2 | ritirata | «ho inventato di avere mal di testa»
+g0144 | U2 E- T4 C4 | nessuno
+g0145 | U2 E- T2 C1 | bello problemi | «l'editore ha approvato il preventivo» «ho comunque fatto l'esercizio sul problema pratico»
+g0146 | U- E- T- C- | problemi ritirata | «Svolto il compito sui passaggi pratici dell'affitto» «Ho rifiutato l'invito di Gianni stasera»
+g0147 | U1 E- T5 C1 | brutto cambiabile | «è completamente fuori strada e così non me lo approva» «se lo riscrivo da zero seguendo la sua scaletta entro lunedì lo rilegge»
+g0148 | U2 E- T4 C- | brutto cambiabile problemi | «l'addebito della bolletta del gas è tornato indietro per un vecchio codice sbagliato» «entrando domani in filiale posso aggiornare i dati e pagare senza penali» «ho fatto l'esercizio di ordinare un'incombenza concreta»
+g0149 | U4 E- T2 C4 | brutto cambiabile attivita respiro | «lo sportello del congelatore socchiuso con un blocco di brina sul bordo» «appena si scioglie lo asciugo bene e verifico la gomma» «programma scelto come esercizio dell'attività» «ho fatto il compito sul respiro»
+g0150 | U- E- T- C- | brutto respiro | «hanno soppresso la fermata del bus davanti al comune» «Svolto il compito sul respiro prima di cena»

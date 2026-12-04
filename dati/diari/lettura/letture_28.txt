@@ -1,0 +1,30 @@
+g0795 | U2 E- T4 C1 | nessuno
+g0796 | U3 E- T4 C3 | ritirata | «non volevo vedere anima viva»
+g0797 | U- E5 T- C- | respiro | «Fatto pure il compito del respiro»
+g0798 | U- E- T2 C4 | problemi | «i passi dell'esercizio sul problema sito»
+g0799 | U2 E- T1 C5 | problemi | «Ho fatto anche tutti i passaggi del compito sui problemi pratici»
+g0800 | U2 E- T- C3 | nessuno
+g0801 | U2 E- T- C3 | problemi respiro | «ho dedicato mezz'ora al compito sui problemi pratici» «ho fatto anche gli esercizi sul respiro»
+g0802 | U3 E- T3 C3 | nessuno
+g0803 | U- E- T- C2 | brutto cambiabile | «Perso i file dell'ultima bozza» «devo rifarli domani»
+g0804 | U1 E- T- C1 | respiro | «Ho fatto solo il compito sul respiro»
+g0805 | U2 E- T4 C2 | attivita | «camminata con le cuffie lungo il fiume che avevo programmato come compito della settimana»
+g0806 | U3 E- T4 C3 | nessuno
+g0807 | U- E- T- C- | brutto ritirata | «Davide ha avuto un brutto scarto alla visita» «Non ho risposto a nessuno stasera»
+g0808 | U3 E- T2 C3 | nessuno
+g0809 | U1 E- T5 C- | brutto cambiabile | «Ho rovesciato il caffè sui documenti di lavoro» «devo ristamparli tutti oggi»
+g0810 | U4 E- T2 C3 | attivita | «passeggiata lungo il fiume con la musica che avevo programmato come esercizio della settimana»
+g0811 | U4 E- T2 C5 | nessuno
+g0812 | U3 E- T- C4 | bello problemi | «hanno ritrovato una cassetta di vecchi volumi che cercavamo da vent'anni» «ho lavorato con ordine all'esercizio sui problemi pratici»
+g0813 | U- E- T1 C5 | nessuno
+g0814 | U2 E- T5 C1 | bello | «ha deciso di regalarmi il vecchio tecnigrafo professionale»
+g0815 | U4 E- T- C- | brutto cambiabile bello | «Mi è caduto l'olio sulla tovaglia» «domani la lavo» «Sara mi ha regalato un libro raro»
+g0816 | U4 E- T2 C5 | nessuno
+g0817 | U- E- T1 C3 | nessuno
+g0818 | U- E- T- C4 | brutto cambiabile | «Si è staccata una piastrella in bagno» «domani compro la colla»
+g0819 | U5 E- T1 C4 | bello respiro | «la maestra del coro ha deciso di affidarmi il breve assolo nel brano d'apertura della rassegna» «ho svolto il mio solito esercizio sul respiro»
+g0820 | U- E- T- C- | bello brutto | «Davide ha vinto un premio al lavoro» «hanno respinto definitivamente le ferie d'agosto»
+g0821 | U- E- T- C5 | attivita | «la corsa segnata come compito»
+g0822 | U4 E- T- C2 | nessuno
+g0823 | U- E- T2 C4 | brutto cambiabile respiro | «ho piegato una cerniera che ora non chiude più» «domani passo in ferramenta a prenderne una uguale per montarla» «ho fatto con calma il compito sul respiro»
+g0824 | U2 E- T4 C3 | nessuno

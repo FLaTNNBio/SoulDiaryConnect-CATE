@@ -1,0 +1,30 @@
+g0705 | U- E- T2 C2 | nessuno
+g0706 | U- E- T- C2 | attivita | «Fatto almeno la passeggiata segnata come esercizio»
+g0707 | U4 E- T- C- | bello brutto | «Luca ha vinto il torneo di calcetto» «caduto e rotto per sempre l'orologio vecchio»
+g0708 | U1 E1 T5 C- | brutto ritirata | «le iscrizioni alla sessione estiva sono chiuse definitivamente» «ho spento il telefono per non sentire né vedere nessuno»
+g0709 | U2 E- T4 C4 | brutto cambiabile | «si è staccato un pezzo del copricerchio» «lunedì devo passare dal gommista a farlo fissare o cambiarlo»
+g0710 | U- E- T1 C4 | ritirata problemi | «ho inventato la scusa di aspettare un corriere» «ho lavorato benissimo all'esercizio sui problemi pratici»
+g0711 | U3 E- T- C3 | nessuno
+g0712 | U4 E- T- C4 | problemi | «tutti i passi del compito sul problema pratico»
+g0713 | U4 E- T- C3 | nessuno
+g0714 | U4 E5 T2 C4 | respiro | «ho svolto il compito sul respiro»
+g0715 | U- E- T- C2 | attivita | «Uscito solo a fare due passi per il compito»
+g0716 | U- E- T- C- | ritirata | «sono rimasto chiuso in casa»
+g0717 | U- E5 T5 C2 | attivita | «camminata veloce al parco che avevo programmato come esercizio»
+g0718 | U1 E- T4 C3 | brutto respiro | «la nostra storica sezione del circolo chiude per sempre» «ho fatto anche l'esercizio sul respiro»
+g0719 | U4 E- T2 C4 | brutto problemi | «la vecchia cartoleria di piazza dove andavo da trent'anni ha chiuso per sempre» «ho lavorato passo passo sull'esercizio dei problemi pratici»
+g0720 | U1 E- T4 C1 | nessuno
+g0721 | U3 E- T3 C3 | nessuno
+g0722 | U1 E- T4 C4 | attivita | «camminata con la musica lungo il fiume che avevo fissato come esercizio della settimana»
+g0723 | U- E- T- C2 | attivita | «Fatto almeno la passeggiata segnata come esercizio»
+g0724 | U- E- T1 C- | respiro | «Fatto anche l'esercizio del respiro»
+g0725 | U2 E- T- C4 | brutto cambiabile | «ho versato il caffè proprio sui fogli delle spese condominiali» «Li ho già messi ad asciugare»
+g0726 | U5 E- T1 C4 | brutto cambiabile problemi | «ho urtato col pedale la fioriera di legno del cortile» «domani passo a prendere una tavola nuova e due viti per sistemarla subito» «ho usato il compito sui problemi pratici»
+g0727 | U4 E- T- C- | respiro | «Fatto anche l'esercizio del respiro»
+g0728 | U1 E- T5 C3 | brutto cambiabile | «mi è scaduto il bollettino della tassa rifiuti» «ora devo andare allo sportello a fare il ravvedimento»
+g0729 | U3 E1 T- C4 | nessuno
+g0730 | U1 E- T5 C3 | ritirata | «chiusa in stanza a evitare tutti»
+g0731 | U3 E- T4 C2 | nessuno
+g0732 | U3 E- T4 C3 | problemi attivita | «ho dedicato mezz'ora al compito sui problemi pratici» «disegnato un'ora sul taccuino nuovo come avevo segnato per l'esercizio della settimana»
+g0733 | U2 E- T5 C1 | ritirata | «ho tirato dritta verso casa per non incrociare nessuno sul viale»
+g0734 | U2 E- T4 C3 | brutto cambiabile | «ho urtato un vaso di terracotta e l'acqua è colata sulla tenda di sotto» «domani vado a comprarle il detersivo adatto e un sottovaso nuovo»

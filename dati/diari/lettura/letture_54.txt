@@ -1,0 +1,30 @@
+g1517 | U- E- T- C- | problemi attivita | «i passi per sgombrare la cantina» «la passeggiata programmata per prendermi cura di me»
+g1518 | U- E1 T- C2 | respiro | «ho fatto il compito di respirazione lenta»
+g1519 | U- E- T4 C4 | nessuno
+g1520 | U4 E- T2 C3 | brutto cambiabile ritirata | «ho tagliato male duecento volantini» «li ripasso tutti alla taglierina» «ho inventato una scusa con Sofia e Filippo»
+g1521 | U- E- T3 C3 | respiro | «ho svolto il compito sulla respirazione lenta»
+g1522 | U2 E4 T- C4 | brutto cambiabile | «ho preso il formato sbagliato di fogli» «torno subito al negozio con lo scontrino a cambiarli»
+g1523 | U- E- T2 C2 | nessuno
+g1524 | U2 E- T- C2 | brutto cambiabile | «ho sbagliato l'impostazione di stampa su trenta dispense» «devo arrivare prima che apra e rifarle da capo»
+g1525 | U4 E- T2 C4 | problemi respiro | «ho diviso in piccoli passi cosa proporre per il rinnovo d'affitto» «ho svolto dieci minuti di esercizio sul respiro»
+g1526 | U- E- T4 C3 | problemi | «scrivendo in fila i passi per la manutenzione delle macchine»
+g1527 | U- E- T2 C4 | respiro | «ho svolto l'esercizio di respirazione per dieci minuti»
+g1528 | U2 E- T4 C3 | brutto | «il laboratorio di tesi che avevo scelto ha già chiuso tutti i posti»
+g1529 | U1 E- T- C3 | ritirata | «ho rifiutato entrambi inventando che dovevo studiare»
+g1530 | U- E4 T- C- | respiro | «fatto l'esercizio di respirazione»
+g1531 | U2 E- T4 C2 | brutto cambiabile | «ho mandato per sbaglio un ordine con il codice articolo vecchio» «devo rifare subito la bolla giusta»
+g1532 | U1 E- T- C2 | ritirata | «sono rimasta chiusa in stanza per evitare chiunque»
+g1533 | U- E5 T4 C2 | nessuno
+g1534 | U- E- T2 C4 | attivita | «ho svolto il compito della cosa bella pianificata per me»
+g1535 | U- E2 T2 C3 | ritirata problemi | «ho rifiutato il caffè con Gianni» «ho fatto il compito a tappe sul problema dell'acquisto delle nuove macchine»
+g1536 | U2 E- T- C2 | problemi | «ho fatto l'esercizio dividendo in piccoli passi cosa fare per il cambio gomme»
+g1537 | U2 E1 T- C3 | brutto cambiabile | «si è piegata una chiavetta dell'accordatura» «devo portarla subito al negozio sotto casa a farla sistemare»
+g1538 | U2 E- T2 C3 | nessuno
+g1539 | U- E- T2 C4 | problemi | «ho svolto l'esercizio passo dopo passo sul problema delle pratiche del mutuo»
+g1540 | U- E- T4 C1 | brutto cambiabile respiro | «ho pure macchiato di sugo la manica del giubbotto» «domani devo trattarlo subito con lo smacchiatore» «ho fatto l'esercizio di respirazione»
+g1541 | U4 E- T- C3 | brutto cambiabile bello ritirata | «ho caricato per sbaglio la bozza vecchia sul portale del tirocinio» «posso ancora sostituire l'allegato entro domani» «mi hanno assegnato la borsa per i libri fuori sede» «ho evitato Simone in cucina»
+g1542 | U4 E- T2 C4 | problemi attivita | «ho affrontato con ordine il problema della cappa aspirante» «mi sono goduto il disco jazz che avevo segnato come attività»
+g1543 | U4 E- T- C- | bello attivita | «Tommaso ha passato la patente» «l'esercizio programmato di uscire al parco»
+g1544 | U- E- T4 C- | brutto cambiabile | «Sbagliato a chiedere l'impegnativa dal medico» «domani ripasso a farla rifare»
+g1545 | U- E- T4 C3 | respiro | «ho fatto l'esercizio sul respiro per un quarto d'ora»
+g1546 | U4 E- T2 C3 | ritirata | «ho evitato entrambi e ho detto che non c'ero»

@@ -1,0 +1,30 @@
+g0031 | U4 E5 T2 C- | respiro | «ho fatto il compito sul respiro»
+g0032 | U2 E- T5 C2 | bello ritirata | «il mio progetto grafico è stato selezionato tra i finalisti» «ho rifiutato, non voglio vedere nessuno oggi»
+g0033 | U1 E- T- C3 | attivita | «cosa messa in agenda come esercizio dell'attività»
+g0034 | U4 E- T2 C3 | problemi | «ho svolto l'esercizio di mettere in ordine una faccenda concreta»
+g0035 | U- E- T4 C2 | ritirata | «ho rifiutato di mangiare in cucina con Riccardo»
+g0036 | U4 E- T2 C- | ritirata problemi | «ho inventato due scuse con entrambi perché volevo stare lontana da chiunque» «ho svolto l'esercizio di lavorare per punti su una faccenda concreta»
+g0037 | U3 E- T3 C2 | nessuno
+g0038 | U5 E- T- C4 | bello problemi | «per invitarmi come ospite d'onore alla festa dei cinquant'anni dell'istituto» «ho fatto il compito di impostare con ordine un'incombenza concreta»
+g0039 | U3 E- T4 C- | brutto bello | «il decreto ha bloccato il bonus casa da ieri notte, domanda sfumata» «ha scelto me tra tutti i candidati per l'affitto»
+g0040 | U4 E- T- C- | bello | «Laura ha vinto il concorso in comune stamattina»
+g0041 | U2 E- T- C- | brutto cambiabile | «ho mandato al cliente il listino con i prezzi vecchi» «domani alle nove lo chiamo subito e gli mando il file corretto»
+g0042 | U1 E1 T- C2 | nessuno
+g0043 | U1 E- T- C1 | ritirata | «ho inventato delle scuse con entrambi e sono rimasta rintanata in stanza»
+g0044 | U2 E1 T1 C- | ritirata | «ho passato tutta la sera chiusa in stanza a evitare qualsiasi compagnia»
+g0045 | U4 E- T4 C- | brutto | «si è spaccato il vecchio trapano a colonna»
+g0046 | U2 E- T- C4 | brutto ritirata | «l'azienda ha perso l'appalto per le scuole e quel lavoro salta del tutto» «ho rifiutato l'invito al bar di Luca e la cena con Sara»
+g0047 | U4 E- T- C5 | brutto ritirata | «il nostro storico fornitore ha mandato una mail dicendo che chiude l'attività» «ho declinato la birra con Franco e la cena con Luca per starmene solo»
+g0048 | U1 E- T5 C2 | nessuno
+g0049 | U- E- T4 C3 | ritirata respiro | «Pausa pranzo da solo in archivio per evitare i colleghi» «dieci minuti per il compito sul respiro»
+g0050 | U2 E- T- C- | brutto | «Ha chiuso definitivamente la vecchia sarta di via Roma»
+g0051 | U2 E- T- C1 | nessuno
+g0052 | U1 E- T- C2 | nessuno
+g0053 | U1 E1 T- C- | nessuno
+g0054 | U- E- T- C2 | nessuno
+g0055 | U4 E- T- C2 | problemi attivita | «ho svolto l'esercizio di mettere in fila una faccenda pratica» «l'uscita piacevole programmata come esercizio»
+g0056 | U4 E- T- C1 | bello | «vorrebbe affidarmi le illustrazioni per un libretto»
+g0057 | U2 E- T4 C4 | brutto cambiabile | «ho sbagliato a digitare l'importo di un bonifico condominiale» «posso fare subito il versamento integrativo allo sportello lunedì mattina»
+g0058 | U1 E1 T- C- | ritirata | «ho lasciato perdere tutti e ho messo il telefono silenzioso fino a notte»
+g0059 | U3 E- T3 C2 | nessuno
+g0060 | U- E- T5 C2 | brutto | «salta del tutto la nostra settimana al mare già pagata»

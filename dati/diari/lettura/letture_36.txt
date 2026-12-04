@@ -1,0 +1,30 @@
+g1031 | U- E- T1 C3 | problemi | «Compito sul problema dei conti col nuovo commercialista»
+g1032 | U- E- T4 C2 | brutto cambiabile | «Ho perso le chiavi del lucchetto del ripostiglio giù in cortile» «domani mattina taglio l'archetto con il tronchese e metto su un lucchetto nuovo»
+g1033 | U- E- T5 C1 | nessuno
+g1034 | U2 E- T4 C2 | problemi ritirata | «il mio compito sul problema delle spese dell'assemblea» «ho rimandato anche la visita di Paola per evitare chiunque»
+g1035 | U2 E- T4 C2 | problemi ritirata | «l'esercizio sul problema delle rate straordinarie del condominio» «ho inventato due scuse per restare chiusa dentro e non vedere nessuno»
+g1036 | U4 E- T4 C3 | brutto cambiabile | «la macchina ha fatto solo un clic e non è partita» «domani mattina lo smonto e lo pulisco io con la spazzola di ferro»
+g1037 | U- E- T- C- | respiro | «fatto per dieci minuti l'esercizio di respirazione sul divano»
+g1038 | U- E1 T4 C4 | nessuno
+g1039 | U- E4 T- C- | attivita | «Nuotata in piscina come esercizio programmato per me»
+g1040 | U- E1 T- C3 | respiro ritirata | «dieci minuti di esercizio sul respiro in camera» «ho detto no a entrambe pur di restare chiusa in casa sola»
+g1041 | U- E2 T- C- | nessuno
+g1042 | U- E- T4 C3 | respiro | «dieci minuti di esercizio sul respiro in camera»
+g1043 | U- E- T4 C2 | respiro | «dieci minuti in camera per fare il compito sul respiro»
+g1044 | U4 E- T- C4 | nessuno
+g1045 | U- E- T- C- | problemi | «Fatto il compito sul problema delle fatture vecchie»
+g1046 | U- E- T4 C3 | nessuno
+g1047 | U- E- T4 C2 | problemi | «il compito sul problema del termosifone del bagno che gocciola»
+g1048 | U- E- T- C3 | ritirata | «Rifiutato l'uscita con Marco e Valeria»
+g1049 | U- E1 T4 C3 | brutto cambiabile attivita | «ho lasciato la moka sul fuoco senza acqua e si è bruciata la guarnizione» «domani passo dal ferramenta a prenderne una nuova e la cambio subito» «come esercizio che avevo programmato per stare meglio»
+g1050 | U4 E- T- C2 | attivita | «andare al cinema con Chiara come compito per stare meglio»
+g1051 | U- E- T- C3 | respiro ritirata | «dieci minuti di esercizio sul respiro in camera» «ho detto no a entrambi pur di stare da solo e non vedere nessuno»
+g1052 | U- E- T5 C2 | brutto cambiabile bello | «mi è caduta la latta dell'olio del tagliaerba sul pavimento» «domani mattina pulisco bene con lo sgrassatore» «Pietro ha vinto il primo premio alla gara di nuoto del circolo»
+g1053 | U2 E- T4 C2 | nessuno
+g1054 | U2 E- T4 C3 | brutto respiro | «ci hanno bocciato in via definitiva la richiesta di sanatoria per il portico di un cliente» «un quarto d'ora alla scrivania per fare l'esercizio sul respiro»
+g1055 | U- E- T5 C2 | nessuno
+g1056 | U2 E- T4 C2 | respiro | «dieci minuti di esercizio sul respiro»
+g1057 | U5 E4 T- C2 | bello | «le hanno regalato due biglietti per il concerto di fine mese»
+g1058 | U- E- T4 C2 | respiro problemi | «dieci minuti di compito sul respiro in camera» «l'esercizio sul problema della visita ortopedica da prenotare»
+g1059 | U- E- T4 C1 | nessuno
+g1060 | U- E- T4 C3 | brutto | «lo ha già ceduto a un suo cugino e l'affare è sfumato per sempre»

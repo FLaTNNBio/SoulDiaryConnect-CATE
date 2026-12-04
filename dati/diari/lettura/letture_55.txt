@@ -1,0 +1,30 @@
+g1547 | U2 E- T3 C3 | respiro | «ho fatto il compito sulla respirazione per dieci minuti»
+g1548 | U2 E- T4 C- | brutto cambiabile problemi | «ho rovesciato il caffè sugli appunti» «devo ricopiarle tutte da capo prima di venerdì» «fatto l'esercizio passo per passo su come gestire l'ISEE»
+g1549 | U5 E2 T2 C3 | nessuno
+g1550 | U- E- T3 C3 | nessuno
+g1551 | U4 E- T- C2 | respiro | «ho svolto il compito sulla respirazione»
+g1552 | U- E1 T2 C3 | ritirata respiro | «Ho evitato la mensa e anche la chiamata serale di Laura» «ho svolto l'esercizio di respirazione»
+g1553 | U2 E- T4 C4 | brutto cambiabile respiro | «aver messo una data sbagliata nella tabella mandata al tutor» «domani alle otto gli invio subito la versione corretta» «ho fatto l'esercizio sul respiro»
+g1554 | U2 E2 T2 C1 | ritirata | «ho lasciato il telefono in un'altra stanza per evitare entrambi»
+g1555 | U- E- T3 C3 | ritirata | «ho preferito inventare una scusa ed evitare tutti»
+g1556 | U- E- T2 C2 | nessuno
+g1557 | U- E- T4 C3 | problemi attivita | «ho suddiviso in piccoli passi il problema di riordinare gli appunti di statistica» «ho fatto l'attività segnata per svagarmi»
+g1558 | U- E- T1 C3 | problemi | «elencando punto per punto i documenti da cercare»
+g1559 | U- E- T2 C1 | ritirata problemi | «Ho evitato Paolo che voleva passare» «ho fatto il compito passo dopo passo sul problema del mutuo»
+g1560 | U2 E- T- C3 | nessuno
+g1561 | U- E1 T4 C3 | attivita | «ho fatto il compito dell'attività che avevo segnato per svagarmi»
+g1562 | U2 E- T- C4 | nessuno
+g1563 | U- E- T4 C3 | ritirata | «ho inventato due scuse per evitare tutti»
+g1564 | U4 E4 T- C2 | bello respiro | «Samuele ha vinto il primo premio della gara di disegno a scuola» «ho fatto l'esercizio sul respiro»
+g1565 | U1 E- T- C3 | brutto cambiabile respiro | «ho rovesciato il tè sopra i moduli del tirocinio» «domani mattina devo arrivare presto in copisteria a ristamparli tutti da capo» «Ho comunque fatto il compito sulla respirazione»
+g1566 | U2 E- T- C2 | brutto cambiabile problemi | «ho graffiato per sbaglio la vernice di un pannello quasi pronto per la consegna» «domani alle sette devo carteggiarlo di nuovo» «dividendo in piccoli passi cosa chiedere al proprietario»
+g1567 | U- E- T4 C2 | nessuno
+g1568 | U- E- T4 C3 | nessuno
+g1569 | U4 E- T- C- | bello | «Tommaso è passato a sorpresa con un mazzo di fiori»
+g1570 | U2 E- T2 C4 | nessuno
+g1571 | U- E- T- C3 | ritirata problemi | «ho inventato due scuse per evitare tutti» «ho fatto il compito passo per passo sul problema del preventivo finale»
+g1572 | U2 E- T3 C3 | nessuno
+g1573 | U4 E- T1 C4 | respiro | «ho fatto dieci minuti di esercizio sul respiro»
+g1574 | U- E- T4 C4 | problemi attivita | «prima i passaggi in ordine sul problema dei libri da ordinare» «una passeggiata lunga con i podcast, come avevo fissato per prendermi cura di me»
+g1575 | U2 E- T- C2 | brutto | «bocciata per due punti»
+g1576 | U2 E- T2 C4 | respiro | «ho fatto per dieci minuti l'esercizio sul respiro»

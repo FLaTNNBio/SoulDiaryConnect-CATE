@@ -1,0 +1,1310 @@
+{
+ "giornate_lette": 1741,
+ "tutte": {
+  "giornate": 1741,
+  "stati": {
+   "U": {
+    "trovato": 0.5157955198161975,
+    "kappa_quadratico": 0.9299639665987994,
+    "esatto": 0.7984409799554566,
+    "entro_1": 0.9899777282850779,
+    "scarto_medio": 0.1447661469933185,
+    "confusione": [
+     [
+      174,
+      92,
+      0,
+      0,
+      0,
+      77
+     ],
+     [
+      0,
+      254,
+      6,
+      9,
+      0,
+      284
+     ],
+     [
+      0,
+      3,
+      61,
+      44,
+      0,
+      387
+     ],
+     [
+      0,
+      0,
+      1,
+      177,
+      0,
+      75
+     ],
+     [
+      0,
+      0,
+      0,
+      26,
+      51,
+      20
+     ]
+    ]
+   },
+   "E": {
+    "trovato": 0.17346352670878806,
+    "kappa_quadratico": 0.9794594502682344,
+    "esatto": 0.8940397350993378,
+    "entro_1": 1.0,
+    "scarto_medio": -0.013245033112582781,
+    "confusione": [
+     [
+      101,
+      9,
+      0,
+      0,
+      0,
+      55
+     ],
+     [
+      6,
+      67,
+      0,
+      0,
+      0,
+      371
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      591
+     ],
+     [
+      0,
+      0,
+      0,
+      46,
+      5,
+      361
+     ],
+     [
+      0,
+      0,
+      0,
+      11,
+      56,
+      61
+     ]
+    ]
+   },
+   "T": {
+    "trovato": 0.6180356117174038,
+    "kappa_quadratico": 0.935092952698988,
+    "esatto": 0.7853159851301115,
+    "entro_1": 0.9981412639405205,
+    "scarto_medio": -0.03438661710037175,
+    "confusione": [
+     [
+      69,
+      53,
+      2,
+      0,
+      0,
+      23
+     ],
+     [
+      17,
+      149,
+      12,
+      0,
+      0,
+      128
+     ],
+     [
+      0,
+      13,
+      17,
+      0,
+      0,
+      388
+     ],
+     [
+      0,
+      0,
+      11,
+      403,
+      29,
+      98
+     ],
+     [
+      0,
+      0,
+      0,
+      94,
+      207,
+      28
+     ]
+    ]
+   },
+   "C": {
+    "trovato": 0.7823090178058587,
+    "kappa_quadratico": 0.9251064733196294,
+    "esatto": 0.8399412628487518,
+    "entro_1": 0.9970631424375918,
+    "scarto_medio": -0.07342143906020558,
+    "confusione": [
+     [
+      93,
+      52,
+      0,
+      0,
+      0,
+      5
+     ],
+     [
+      30,
+      422,
+      1,
+      0,
+      0,
+      56
+     ],
+     [
+      0,
+      5,
+      360,
+      3,
+      0,
+      222
+     ],
+     [
+      0,
+      0,
+      49,
+      234,
+      5,
+      80
+     ],
+     [
+      0,
+      0,
+      4,
+      69,
+      35,
+      16
+     ]
+    ]
+   }
+  },
+  "fatti": {
+   "brutto": {
+    "veri": 406,
+    "letti": 407,
+    "presi": 397,
+    "kappa": 0.969511009273247
+   },
+   "cambiabile": {
+    "veri": 229,
+    "letti": 225,
+    "presi": 220,
+    "kappa": 0.9645398944372996
+   },
+   "bello": {
+    "veri": 155,
+    "letti": 159,
+    "presi": 153,
+    "kappa": 0.9719974908722436
+   },
+   "respiro": {
+    "veri": 323,
+    "letti": 299,
+    "presi": 299,
+    "kappa": 0.9530383883976137
+   },
+   "problemi": {
+    "veri": 367,
+    "letti": 346,
+    "presi": 346,
+    "kappa": 0.9629712903686464
+   },
+   "attivita": {
+    "veri": 400,
+    "letti": 375,
+    "presi": 375,
+    "kappa": 0.9585189773891496
+   },
+   "ritirata": {
+    "veri": 318,
+    "letti": 314,
+    "presi": 314,
+    "kappa": 0.992267445992041
+   }
+  }
+ },
+ "per_stile": {
+  "espressivo": {
+   "giornate": 840,
+   "stati": {
+    "U": {
+     "trovato": 0.725,
+     "kappa_quadratico": 0.9562351444725311,
+     "esatto": 0.8735632183908046,
+     "entro_1": 0.9983579638752053,
+     "scarto_medio": 0.09195402298850575,
+     "confusione": [
+      [
+       130,
+       40,
+       0,
+       0,
+       0,
+       16
+      ],
+      [
+       0,
+       214,
+       3,
+       1,
+       0,
+       48
+      ],
+      [
+       0,
+       2,
+       54,
+       22,
+       0,
+       157
+      ],
+      [
+       0,
+       0,
+       0,
+       100,
+       0,
+       10
+      ],
+      [
+       0,
+       0,
+       0,
+       9,
+       34,
+       0
+      ]
+     ]
+    },
+    "E": {
+     "trovato": 0.15119047619047618,
+     "kappa_quadratico": 0.9763788142361681,
+     "esatto": 0.8661417322834646,
+     "entro_1": 1.0,
+     "scarto_medio": -0.023622047244094488,
+     "confusione": [
+      [
+       44,
+       3,
+       0,
+       0,
+       0,
+       29
+      ],
+      [
+       4,
+       25,
+       0,
+       0,
+       0,
+       189
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       292
+      ],
+      [
+       0,
+       0,
+       0,
+       12,
+       4,
+       187
+      ],
+      [
+       0,
+       0,
+       0,
+       6,
+       29,
+       16
+      ]
+     ]
+    },
+    "T": {
+     "trovato": 0.7488095238095238,
+     "kappa_quadratico": 0.9476223827176465,
+     "esatto": 0.8267090620031796,
+     "entro_1": 0.9984101748807631,
+     "scarto_medio": -0.019077901430842606,
+     "confusione": [
+      [
+       49,
+       11,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       14,
+       85,
+       9,
+       0,
+       0,
+       13
+      ],
+      [
+       0,
+       13,
+       14,
+       0,
+       0,
+       162
+      ],
+      [
+       0,
+       0,
+       9,
+       235,
+       27,
+       31
+      ],
+      [
+       0,
+       0,
+       0,
+       25,
+       137,
+       4
+      ]
+     ]
+    },
+    "C": {
+     "trovato": 0.9071428571428571,
+     "kappa_quadratico": 0.9443301499725304,
+     "esatto": 0.868766404199475,
+     "entro_1": 1.0,
+     "scarto_medio": -0.047244094488188976,
+     "confusione": [
+      [
+       60,
+       25,
+       0,
+       0,
+       0,
+       3
+      ],
+      [
+       16,
+       218,
+       1,
+       0,
+       0,
+       8
+      ],
+      [
+       0,
+       3,
+       211,
+       2,
+       0,
+       57
+      ],
+      [
+       0,
+       0,
+       17,
+       144,
+       4,
+       9
+      ],
+      [
+       0,
+       0,
+       0,
+       32,
+       29,
+       1
+      ]
+     ]
+    }
+   },
+   "fatti": {
+    "brutto": {
+     "veri": 194,
+     "letti": 196,
+     "presi": 193,
+     "kappa": 0.9866429207479964
+    },
+    "cambiabile": {
+     "veri": 144,
+     "letti": 145,
+     "presi": 143,
+     "kappa": 0.9874626865671642
+    },
+    "bello": {
+     "veri": 64,
+     "letti": 68,
+     "presi": 63,
+     "kappa": 0.9506733479486377
+    },
+    "respiro": {
+     "veri": 164,
+     "letti": 161,
+     "presi": 161,
+     "kappa": 0.9885554425228891
+    },
+    "problemi": {
+     "veri": 197,
+     "letti": 194,
+     "presi": 194,
+     "kappa": 0.9900001587276392
+    },
+    "attivita": {
+     "veri": 153,
+     "letti": 152,
+     "presi": 152,
+     "kappa": 0.9959940483003319
+    },
+    "ritirata": {
+     "veri": 167,
+     "letti": 167,
+     "presi": 167,
+     "kappa": 1.0
+    }
+   }
+  },
+  "fattuale": {
+   "giornate": 610,
+   "stati": {
+    "U": {
+     "trovato": 0.36721311475409835,
+     "kappa_quadratico": 0.867145665288416,
+     "esatto": 0.6383928571428571,
+     "entro_1": 0.9642857142857143,
+     "scarto_medio": 0.32589285714285715,
+     "confusione": [
+      [
+       30,
+       45,
+       0,
+       0,
+       0,
+       44
+      ],
+      [
+       0,
+       35,
+       0,
+       8,
+       0,
+       167
+      ],
+      [
+       0,
+       0,
+       4,
+       20,
+       0,
+       151
+      ],
+      [
+       0,
+       0,
+       1,
+       65,
+       0,
+       23
+      ],
+      [
+       0,
+       0,
+       0,
+       7,
+       9,
+       1
+      ]
+     ]
+    },
+    "E": {
+     "trovato": 0.25245901639344265,
+     "kappa_quadratico": 0.983024067609774,
+     "esatto": 0.922077922077922,
+     "entro_1": 1.0,
+     "scarto_medio": 0.0,
+     "confusione": [
+      [
+       53,
+       5,
+       0,
+       0,
+       0,
+       21
+      ],
+      [
+       2,
+       36,
+       0,
+       0,
+       0,
+       137
+      ],
+      [
+       0,
+       1,
+       0,
+       0,
+       0,
+       195
+      ],
+      [
+       0,
+       0,
+       0,
+       33,
+       1,
+       90
+      ],
+      [
+       0,
+       0,
+       0,
+       3,
+       20,
+       13
+      ]
+     ]
+    },
+    "T": {
+     "trovato": 0.6032786885245902,
+     "kappa_quadratico": 0.915469294177357,
+     "esatto": 0.7228260869565217,
+     "entro_1": 0.9972826086956522,
+     "scarto_medio": -0.029891304347826088,
+     "confusione": [
+      [
+       14,
+       40,
+       1,
+       0,
+       0,
+       11
+      ],
+      [
+       1,
+       57,
+       2,
+       0,
+       0,
+       65
+      ],
+      [
+       0,
+       0,
+       2,
+       0,
+       0,
+       129
+      ],
+      [
+       0,
+       0,
+       2,
+       140,
+       2,
+       22
+      ],
+      [
+       0,
+       0,
+       0,
+       54,
+       53,
+       15
+      ]
+     ]
+    },
+    "C": {
+     "trovato": 0.8426229508196721,
+     "kappa_quadratico": 0.9034033006164922,
+     "esatto": 0.8229571984435797,
+     "entro_1": 0.9961089494163424,
+     "scarto_medio": -0.06809338521400778,
+     "confusione": [
+      [
+       27,
+       27,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       13,
+       181,
+       0,
+       0,
+       0,
+       12
+      ],
+      [
+       0,
+       1,
+       135,
+       1,
+       0,
+       68
+      ],
+      [
+       0,
+       0,
+       25,
+       76,
+       1,
+       14
+      ],
+      [
+       0,
+       0,
+       2,
+       21,
+       4,
+       2
+      ]
+     ]
+    }
+   },
+   "fatti": {
+    "brutto": {
+     "veri": 108,
+     "letti": 113,
+     "presi": 108,
+     "kappa": 0.9723736888824478
+    },
+    "cambiabile": {
+     "veri": 37,
+     "letti": 38,
+     "presi": 37,
+     "kappa": 0.9857934696539196
+    },
+    "bello": {
+     "veri": 62,
+     "letti": 63,
+     "presi": 62,
+     "kappa": 0.9910868231099681
+    },
+    "respiro": {
+     "veri": 111,
+     "letti": 110,
+     "presi": 110,
+     "kappa": 0.9944741371501041
+    },
+    "problemi": {
+     "veri": 106,
+     "letti": 105,
+     "presi": 105,
+     "kappa": 0.9942696101456082
+    },
+    "attivita": {
+     "veri": 156,
+     "letti": 154,
+     "presi": 154,
+     "kappa": 0.9913507075404815
+    },
+    "ritirata": {
+     "veri": 108,
+     "letti": 108,
+     "presi": 108,
+     "kappa": 1.0
+    }
+   }
+  },
+  "essenziale": {
+   "giornate": 291,
+   "stati": {
+    "U": {
+     "trovato": 0.22336769759450173,
+     "kappa_quadratico": 0.9235724144982362,
+     "esatto": 0.6461538461538462,
+     "entro_1": 1.0,
+     "scarto_medio": 0.015384615384615385,
+     "confusione": [
+      [
+       14,
+       7,
+       0,
+       0,
+       0,
+       17
+      ],
+      [
+       0,
+       5,
+       3,
+       0,
+       0,
+       69
+      ],
+      [
+       0,
+       1,
+       3,
+       2,
+       0,
+       79
+      ],
+      [
+       0,
+       0,
+       0,
+       12,
+       0,
+       42
+      ],
+      [
+       0,
+       0,
+       0,
+       10,
+       8,
+       19
+      ]
+     ]
+    },
+    "E": {
+     "trovato": 0.07216494845360824,
+     "kappa_quadratico": 0.9742331288343559,
+     "esatto": 0.8571428571428571,
+     "entro_1": 1.0,
+     "scarto_medio": -0.047619047619047616,
+     "confusione": [
+      [
+       4,
+       1,
+       0,
+       0,
+       0,
+       5
+      ],
+      [
+       0,
+       6,
+       0,
+       0,
+       0,
+       45
+      ],
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       104
+      ],
+      [
+       0,
+       0,
+       0,
+       1,
+       0,
+       84
+      ],
+      [
+       0,
+       0,
+       0,
+       2,
+       7,
+       32
+      ]
+     ]
+    },
+    "T": {
+     "trovato": 0.27147766323024053,
+     "kappa_quadratico": 0.9239872991436544,
+     "esatto": 0.7468354430379747,
+     "entro_1": 1.0,
+     "scarto_medio": -0.17721518987341772,
+     "confusione": [
+      [
+       6,
+       2,
+       0,
+       0,
+       0,
+       11
+      ],
+      [
+       2,
+       7,
+       1,
+       0,
+       0,
+       50
+      ],
+      [
+       0,
+       0,
+       1,
+       0,
+       0,
+       97
+      ],
+      [
+       0,
+       0,
+       0,
+       28,
+       0,
+       45
+      ],
+      [
+       0,
+       0,
+       0,
+       15,
+       17,
+       9
+      ]
+     ]
+    },
+    "C": {
+     "trovato": 0.29553264604810997,
+     "kappa_quadratico": 0.8632552760913559,
+     "esatto": 0.686046511627907,
+     "entro_1": 0.9767441860465116,
+     "scarto_medio": -0.3372093023255814,
+     "confusione": [
+      [
+       6,
+       0,
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       23,
+       0,
+       0,
+       0,
+       36
+      ],
+      [
+       0,
+       1,
+       14,
+       0,
+       0,
+       97
+      ],
+      [
+       0,
+       0,
+       7,
+       14,
+       0,
+       57
+      ],
+      [
+       0,
+       0,
+       2,
+       16,
+       2,
+       13
+      ]
+     ]
+    }
+   },
+   "fatti": {
+    "brutto": {
+     "veri": 104,
+     "letti": 98,
+     "presi": 96,
+     "kappa": 0.9242148028543153
+    },
+    "cambiabile": {
+     "veri": 48,
+     "letti": 42,
+     "presi": 40,
+     "kappa": 0.868670457622529
+    },
+    "bello": {
+     "veri": 29,
+     "letti": 28,
+     "presi": 28,
+     "kappa": 0.9805520283365635
+    },
+    "respiro": {
+     "veri": 48,
+     "letti": 28,
+     "presi": 28,
+     "kappa": 0.7004323656578134
+    },
+    "problemi": {
+     "veri": 64,
+     "letti": 47,
+     "presi": 47,
+     "kappa": 0.8117937987445311
+    },
+    "attivita": {
+     "veri": 91,
+     "letti": 69,
+     "presi": 69,
+     "kappa": 0.8117169578260103
+    },
+    "ritirata": {
+     "veri": 43,
+     "letti": 39,
+     "presi": 39,
+     "kappa": 0.9432416617905208
+    }
+   }
+  }
+ },
+ "per_tecnica": {
+  "T0": {
+   "U": {
+    "trovato": 0.5351170568561873,
+    "scarto_medio": 0.14375
+   },
+   "E": {
+    "trovato": 0.18729096989966554,
+    "scarto_medio": 0.0
+   },
+   "T": {
+    "trovato": 0.6755852842809364,
+    "scarto_medio": -0.0891089108910891
+   },
+   "C": {
+    "trovato": 0.7759197324414716,
+    "scarto_medio": -0.06896551724137931
+   },
+   "giornate": 299
+  },
+  "T1": {
+   "U": {
+    "trovato": 0.49722222222222223,
+    "scarto_medio": 0.1005586592178771
+   },
+   "E": {
+    "trovato": 0.14722222222222223,
+    "scarto_medio": -0.09433962264150944
+   },
+   "T": {
+    "trovato": 0.6194444444444445,
+    "scarto_medio": -0.026905829596412557
+   },
+   "C": {
+    "trovato": 0.8166666666666667,
+    "scarto_medio": -0.09523809523809523
+   },
+   "giornate": 360
+  },
+  "T2": {
+   "U": {
+    "trovato": 0.5490196078431373,
+    "scarto_medio": 0.12053571428571429
+   },
+   "E": {
+    "trovato": 0.17892156862745098,
+    "scarto_medio": 0.0410958904109589
+   },
+   "T": {
+    "trovato": 0.5906862745098039,
+    "scarto_medio": 0.04564315352697095
+   },
+   "C": {
+    "trovato": 0.7867647058823529,
+    "scarto_medio": -0.04361370716510903
+   },
+   "giornate": 408
+  },
+  "T3": {
+   "U": {
+    "trovato": 0.5104895104895105,
+    "scarto_medio": 0.1461187214611872
+   },
+   "E": {
+    "trovato": 0.20279720279720279,
+    "scarto_medio": 0.0
+   },
+   "T": {
+    "trovato": 0.5874125874125874,
+    "scarto_medio": -0.01984126984126984
+   },
+   "C": {
+    "trovato": 0.7342657342657343,
+    "scarto_medio": -0.05714285714285714
+   },
+   "giornate": 429
+  }
+ },
+ "per_persona": {
+  "P01": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.18923933209647495
+  },
+  "P02": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.3302411873840445
+  },
+  "P03": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.4322820037105751
+  },
+  "P04": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.19480519480519481
+  },
+  "P05": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.25788497217068646
+  },
+  "P06": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.44712430426716143
+  },
+  "P07": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.4025974025974026
+  },
+  "P08": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.23562152133580705
+  },
+  "P09": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.18738404452690166
+  },
+  "P10": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.3116883116883117
+  },
+  "P11": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.39332096474953615
+  },
+  "P12": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.300556586270872
+  },
+  "P13": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.48794063079777367
+  },
+  "P14": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.22448979591836735
+  },
+  "P15": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.287569573283859
+  },
+  "P16": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.17439703153988867
+  },
+  "P17": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.2912801484230056
+  },
+  "P18": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.1391465677179963
+  },
+  "P19": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.3914656771799629
+  },
+  "P20": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.20408163265306123
+  },
+  "P21": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.41187384044526903
+  },
+  "P22": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.40630797773654914
+  },
+  "P23": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.16697588126159554
+  },
+  "P24": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.1391465677179963
+  },
+  "P25": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.21521335807050093
+  },
+  "P26": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.3042671614100185
+  },
+  "P27": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.22077922077922077
+  },
+  "P28": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.38404452690166974
+  },
+  "P29": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.18181818181818182
+  },
+  "P30": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.2857142857142857
+  },
+  "P31": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.3654916512059369
+  },
+  "P32": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.24675324675324675
+  },
+  "P33": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.2949907235621521
+  },
+  "P34": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.27087198515769945
+  },
+  "P35": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.2189239332096475
+  },
+  "P36": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.2634508348794063
+  },
+  "P37": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.20222634508348794
+  },
+  "P38": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.4174397031539889
+  },
+  "P39": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.21706864564007422
+  },
+  "P40": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.22263450834879406
+  },
+  "P41": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.3098330241187384
+  },
+  "P42": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.27087198515769945
+  },
+  "P43": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.3116883116883117
+  },
+  "P44": {
+   "stile": "fattuale",
+   "quota_letti_male": 0.29313543599257885
+  },
+  "P45": {
+   "stile": "essenziale",
+   "quota_letti_male": 0.4582560296846011
+  },
+  "P46": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.24118738404452691
+  },
+  "P47": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.2189239332096475
+  },
+  "P48": {
+   "stile": "espressivo",
+   "quota_letti_male": 0.2189239332096475
+  }
+ },
+ "realismo": {
+  "espressivo": {
+   "giornate": 840,
+   "parole_mediana": 79.0,
+   "emozione nominata": 0.42142857142857143,
+   "corpo / forze": 0.319047619047619,
+   "pensieri, dubbi, domande": 0.46190476190476193,
+   "tempo oltre oggi": 0.3380952380952381,
+   "altre persone": 0.44761904761904764
+  },
+  "fattuale": {
+   "giornate": 610,
+   "parole_mediana": 53.0,
+   "emozione nominata": 0.16393442622950818,
+   "corpo / forze": 0.2934426229508197,
+   "pensieri, dubbi, domande": 0.03934426229508197,
+   "tempo oltre oggi": 0.19344262295081968,
+   "altre persone": 0.2721311475409836
+  },
+  "essenziale": {
+   "giornate": 291,
+   "parole_mediana": 16,
+   "emozione nominata": 0.12714776632302405,
+   "corpo / forze": 0.14432989690721648,
+   "pensieri, dubbi, domande": 0.024054982817869417,
+   "tempo oltre oggi": 0.16838487972508592,
+   "altre persone": 0.044673539518900345
+  }
+ },
+ "quartile_meno_leggibile": [
+  "P13",
+  "P45",
+  "P06",
+  "P03",
+  "P38",
+  "P21",
+  "P22",
+  "P07",
+  "P11",
+  "P19",
+  "P28",
+  "P31"
+ ],
+ "fughe": {
+  "etichette": 0.0,
+  "numeri_e_nomi_tecnici": 0.0,
+  "sigle": 0.0
+ },
+ "costo": {
+  "giornate_scritte": 1741,
+  "parole_per_giornata": 59.09017805858702,
+  "token_totali_circa": 153385.0
+ }
+}

@@ -1,0 +1,30 @@
+g1697 | U5 E- T2 C3 | bello problemi respiro | «Elena mi ha detto che le hanno approvato le ferie e possiamo fare una settimana via insieme» «i passaggi uno per uno per sistemare le carte dell'affitto» «dieci minuti di esercizio sul respiro»
+g1698 | U- E- T- C3 | brutto ritirata | «il vento di stanotte ha spezzato il fusto del mio vecchio limone in vaso» «ho inventato una scusa quando Gianni mi ha chiamato per un caffè»
+g1699 | U- E- T4 C3 | problemi attivita | «scrivendo i passi per organizzare lo studio di statistica» «il compito piacevole che avevo segnato per la serata»
+g1700 | U- E- T- C- | attivita | «ho fatto l'attività che avevo messo in programma per svagarmi»
+g1701 | U4 E5 T- C3 | respiro | «ho fatto il compito sulla respirazione lenta»
+g1702 | U- E1 T2 C2 | ritirata respiro | «rifiutato anche la pausa caffè con Andrea per non parlare con nessuno» «ho fatto l'esercizio di respirazione sdraiato sul divano»
+g1703 | U- E4 T- C4 | attivita | «il compito dell'attività che avevo messo in programma questa settimana per prendermi cura di me»
+g1704 | U4 E4 T- C4 | bello respiro | «il vecchio proprietario mi ha chiamato per dirmi che mi ridà tutta la caparra venerdì» «ho fatto il compito sul respiro»
+g1705 | U- E1 T1 C3 | problemi | «scrivendo i passi in ordine per svuotare la cantina prima dei lavori»
+g1706 | U2 E2 T- C1 | nessuno
+g1707 | U1 E- T- C3 | ritirata respiro | «ho evitato entrambi restando chiuso in camera da solo» «ho fatto l'esercizio sulla respirazione»
+g1708 | U- E- T- C3 | respiro | «il compito sulla respirazione lenta»
+g1709 | U5 E4 T2 C2 | bello problemi | «il proprietario del laboratorio mi ha scritto che conferma il rinnovo dell'affitto allo stesso canone per altri quattro anni» «il compito pratico scrivendo in fila i passi per riordinare l'archivio»
+g1710 | U- E- T- C- | problemi | «Fatto l'esercizio sul problema degli scatoloni, segnati in ordine tre passaggi per la settimana»
+g1711 | U4 E- T2 C2 | bello | «il responsabile ci ha convocati per dirci che a dicembre arriva un premio extra in busta paga per tutto il reparto»
+g1712 | U- E- T3 C3 | problemi | «ho diviso tutto su un foglio passo per passo, dalla chiamata all'idraulico fino alle piastrelle»
+g1713 | U- E- T- C1 | ritirata respiro | «ho rifiutato entrambi inventando scuse per non vedere nessuno» «ho fatto il solito esercizio di respirazione»
+g1714 | U1 E- T- C2 | bello | «Gianni è passato a portarmi in regalo un lotto di tavole di rovere»
+g1715 | U4 E- T2 C3 | problemi | «mettendo in fila cosa portare lunedì all'agenzia delle entrate»
+g1716 | U- E- T3 C3 | nessuno
+g1717 | U1 E- T- C1 | ritirata | «ho rifiutato tutto pur di restare chiuso in casa senza vedere nessuna persona»
+g1718 | U- E- T4 C3 | brutto | «ha perso in treno il quaderno con i miei appunti di economia presi da settembre»
+g1719 | U- E- T2 C4 | problemi attivita | «i passaggi uno per uno per sistemare la cartella con le ricevute dell'ISEE» «l'attività pianificata per svagarmi»
+g1720 | U- E- T4 C1 | nessuno
+g1721 | U- E- T2 C1 | ritirata | «sono uscito dal retro dello studio apposta per non incrociare i colleghi»
+g1722 | U4 E- T- C4 | nessuno
+g1723 | U4 E- T2 C4 | nessuno
+g1724 | U4 E- T- C2 | problemi | «ho svolto l'esercizio passo dopo passo sul problema dell'archivio»
+g1725 | U4 E- T- C3 | attivita | «ho fatto il compito dell'attività che avevo messo in programma per me»
+g1726 | U4 E- T2 C4 | problemi | «mettendo in ordine i passaggi per il preventivo dell'idraulico»

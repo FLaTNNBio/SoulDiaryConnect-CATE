@@ -1,0 +1,30 @@
+g1378 | U- E- T4 C3 | nessuno
+g1379 | U1 E- T5 C1 | brutto respiro | «ha chiuso le iscrizioni a mezzanotte per un cambio di data» «i dieci minuti dell'esercizio sul respiro»
+g1380 | U- E2 T4 C2 | nessuno
+g1381 | U2 E- T4 C2 | brutto cambiabile | «ho rovesciato l'acqua sulla ciabatta elettrica della scrivania» «andare a prenderne una nuova al ferramenta»
+g1382 | U- E- T- C4 | ritirata | «proprio non avevo voglia di stare con nessuno»
+g1383 | U2 E- T2 C2 | nessuno
+g1384 | U- E2 T- C5 | problemi respiro | «l'esercizio sul problema passo dopo passo» «compito sul respiro»
+g1385 | U2 E- T4 C- | ritirata brutto cambiabile | «proprio non mi andava di avere nessuno intorno» «ho mandato al commercialista il file sbagliato» «domattina gli scrivo e gli mando quello giusto»
+g1386 | U- E- T- C4 | nessuno
+g1387 | U- E- T4 C2 | attivita | «il compito dell'attività che mi ero segnato in settimana»
+g1388 | U1 E- T4 C3 | ritirata problemi | «non volevo vedere né sentire anima viva» «il compito sul problema lavorando con metodo»
+g1389 | U4 E- T- C4 | bello attivita | «l'hanno scelto per il torneo regionale di giugno» «l'esercizio di attività»
+g1390 | U4 E- T4 C2 | bello attivita | «è passato a trovarmi un mio vecchio ragazzo di bottega che non vedevo da anni» «l'esercizio di attività al mercato del paese»
+g1391 | U2 E- T5 C2 | nessuno
+g1392 | U2 E- T- C4 | respiro | «i miei dieci minuti dell'esercizio sul respiro»
+g1393 | U- E- T- C4 | problemi respiro | «compito sul problema della gestione delle spese» «l'esercizio sul respiro»
+g1394 | U- E- T4 C1 | attivita | «l'esercizio di attività»
+g1395 | U2 E- T4 C3 | respiro | «i miei dieci minuti di esercizio sul respiro»
+g1396 | U2 E- T4 C- | nessuno
+g1397 | U2 E- T4 C4 | brutto | «l'ha già data a un parente»
+g1398 | U- E- T4 C3 | respiro | «il compito sul respiro»
+g1399 | U4 E- T- C- | attivita | «l'esercizio di attività»
+g1400 | U2 E- T- C2 | ritirata | «ho chiuso le imposte per non vedere nessuno»
+g1401 | U4 E- T- C- | bello attivita | «Vinto un bel buono spesa alla lotteria del quartiere» «fuori per il compito di attività»
+g1402 | U- E- T- C- | brutto respiro | «Scivolato in acqua il coltello da pesca al fiume» «l'esercizio sul respiro»
+g1403 | U1 E- T- C2 | brutto | «ho preso una multa per divieto di sosta davanti all'ufficio»
+g1404 | U2 E- T4 C3 | attivita | «il compito di attività uscendo a prendere un libro nuovo in libreria»
+g1405 | U- E5 T- C- | attivita | «l'esercizio dell'attività»
+g1406 | U2 E1 T4 C- | ritirata | «non ho voluto vedere nessuno per il resto della giornata»
+g1407 | U- E- T- C4 | attivita | «Fatto l'esercizio di attività nel pomeriggio»

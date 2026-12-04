@@ -1,0 +1,15 @@
+g1727 | U- E- T3 C3 | problemi attivita | «i passaggi ordinati sul problema dei preventivi arretrati» «l'attività che avevo segnato per svagarmi»
+g1728 | U- E- T2 C1 | ritirata | «ho detto di no con una scusa»
+g1729 | U4 E- T1 C3 | respiro | «ho fatto per dieci minuti l'esercizio sul respiro»
+g1730 | U- E- T5 C2 | brutto cambiabile respiro | «ho piegato il parafango della bici contro la rastrelliera» «domani mattina devo prendere la pinza e raddrizzarlo prima di usarla» «ho svolto l'esercizio sulla respirazione lenta»
+g1731 | U1 E- T- C3 | nessuno
+g1732 | U- E- T2 C3 | nessuno
+g1733 | U4 E- T1 C3 | bello respiro | «è arrivato sul conto il rimborso delle tasse dell'anno scorso che credevo perso» «ho svolto l'esercizio di respirazione»
+g1734 | U- E- T4 C1 | nessuno
+g1735 | U2 E- T- C2 | brutto bello | «la nostra domanda per il bando artigiani è stata esclusa definitivamente senza possibilità di ricorso» «Viola ci ha raccontato entusiasta che l'hanno presa al corso di fotografia della scuola che voleva tanto»
+g1736 | U- E2 T- C3 | respiro attivita | «l'esercizio sul respiro sul bordo del letto» «l'attività che avevo segnato per tirarmi su»
+g1737 | U- E- T- C- | brutto cambiabile | «Sbagliato a pagare il bollettino di dieci euro» «domattina torno subito alle poste a fare l'integrazione»
+g1738 | U2 E- T- C3 | brutto problemi attivita | «gli hanno revocato i giorni liberi di dicembre» «prima ho diviso per punti il problema dell'ISEE» «ho ascoltato il disco che avevo scelto in agenda per tirarmi su»
+g1739 | U- E- T2 C1 | ritirata respiro | «la sera ho inventato una scusa anche con Elena» «ho fatto il compito sul respiro»
+g1740 | U4 E- T3 C4 | bello problemi | «il titolare ha annunciato a me e ad Andrea che quest'anno ci danno il premio di produzione a dicembre» «mettendo in fila passo dopo passo i documenti per il commercialista»
+g1741 | U- E- T- C4 | attivita | «ho fatto l'esercizio dell'attività scelta in agenda per prendermi una pausa per me»

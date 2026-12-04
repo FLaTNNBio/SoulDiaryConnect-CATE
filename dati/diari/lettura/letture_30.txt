@@ -1,0 +1,30 @@
+g0851 | U2 E- T4 C2 | ritirata | «sono rimasto chiuso in studio tutto il giorno per non vedere nessuno»
+g0852 | U2 E- T4 C2 | nessuno
+g0853 | U- E1 T5 C2 | brutto cambiabile | «si è bruciato tutto il fondo» «domani lo metto a bagno con acqua calda e bicarbonato»
+g0854 | U4 E- T1 C4 | bello respiro | «Ho sbloccato due autorizzazioni ferme da mesi» «fermato un quarto d'ora alla scrivania per il compito sul respiro»
+g0855 | U- E- T5 C2 | respiro ritirata | «ho fatto dieci minuti di esercizio sul respiro» «non ho voluto vedere nessuno»
+g0856 | U4 E- T2 C3 | attivita | «ho rispettato il mio compito programmato per ritagliarmi qualcosa di piacevole»
+g0857 | U- E- T4 C2 | respiro attivita | «ho fatto dieci minuti di esercizio sul respiro» «che avevo segnato come compito da fare per prendermi uno spazio mio»
+g0858 | U2 E- T2 C4 | brutto cambiabile | «ha bucato un tubo dell'acqua nel muro del garage» «domattina devo togliere io l'intonaco bagnato e passare a prendere i raccordi»
+g0859 | U- E- T4 C3 | nessuno
+g0860 | U1 E- T4 C2 | ritirata | «le ho scritto all'ultimo minuto che non scendevo pur di stare rintanata lontana da tutti»
+g0861 | U- E- T4 C2 | nessuno
+g0862 | U4 E- T4 C3 | problemi | «l'esercizio sul problema della piccola perdita sotto la doccia»
+g0863 | U2 E- T5 C2 | nessuno
+g0864 | U2 E- T4 C2 | nessuno
+g0865 | U1 E1 T- C2 | ritirata | «ho detto no a entrambe pur di restare chiusa da sola dentro casa»
+g0866 | U- E- T1 C5 | brutto cambiabile attivita | «il corriere ha sbagliato l'indirizzo di consegna per i campioni dei serramenti» «domani alle otto chiamo il deposito e faccio correggere io la lettera di vettura» «camminata sul lungofiume che avevo messo in programma apposta come compito per stare meglio»
+g0867 | U- E4 T- C- | brutto respiro | «il corso serale ha cancellato definitivamente la visita tecnica in centrale prevista per maggio» «ho fatto dieci minuti di compito sul respiro sul balcone»
+g0868 | U- E- T4 C2 | nessuno
+g0869 | U- E- T4 C3 | nessuno
+g0870 | U4 E- T- C- | brutto cambiabile attivita | «Versato il tè sulla tastiera» «domani la apro e asciugo i tasti» «Cinema come compito programmato»
+g0871 | U- E- T5 C3 | problemi | «l'esercizio sul problema delle spese per la patente»
+g0872 | U- E2 T- C4 | ritirata | «ho preferito non uscire per evitare la gente in giro»
+g0873 | U- E- T- C2 | respiro | «a fare il mio esercizio sul respiro»
+g0874 | U4 E- T5 C3 | respiro | «per fare il compito sul respiro»
+g0875 | U- E- T4 C3 | respiro | «per fare l'esercizio sul respiro»
+g0876 | U- E- T4 C3 | nessuno
+g0877 | U- E- T4 C2 | problemi | «il compito pratico sul problema di incastrare le consegne con l'orario delle lezioni»
+g0878 | U5 E- T- C4 | bello respiro | «abbiamo giocato in sala ridendo per mezz'ora» «i miei dieci minuti di esercizio sul respiro»
+g0879 | U- E- T- C2 | ritirata | «ho passato l'intera domenica da solo in studio pur di stare lontano da tutti»
+g0880 | U- E- T- C2 | respiro problemi ritirata | «dieci minuti di compito sul respiro» «l'esercizio sul problema della perdita in terrazzo» «pur di restare da sola in casa tutto il giorno»

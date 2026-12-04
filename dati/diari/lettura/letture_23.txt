@@ -1,0 +1,30 @@
+g0645 | U4 E- T- C2 | brutto cambiabile respiro | «ho anche fatto bruciare il sugo sul fornello rovinando la pentola» «domani dovrò andare a comprarne una nuova» «svolto il compito sul respiro»
+g0646 | U2 E5 T4 C3 | attivita | «camminata veloce al parco come esercizio della settimana»
+g0647 | U4 E- T2 C4 | nessuno
+g0648 | U2 E- T4 C3 | nessuno
+g0649 | U- E1 T- C- | ritirata | «Ho lasciato suonare il citofono senza aprire»
+g0650 | U3 E- T3 C4 | bello | «le hanno finalmente confermato il contratto definitivo in ufficio»
+g0651 | U2 E- T5 C3 | nessuno
+g0652 | U5 E- T1 C5 | nessuno
+g0653 | U3 E- T2 C4 | problemi | «Ho seguito con metodo i passi dell'esercizio sul problema pratico»
+g0654 | U2 E- T5 C2 | brutto cambiabile | «si è storta una stanghetta» «lunedì devo portarli dall'ottico per farla sistemare»
+g0655 | U4 E- T- C3 | attivita | «giro lungo ai giardini che avevo programmato come esercizio per questa settimana»
+g0656 | U3 E- T2 C5 | nessuno
+g0657 | U4 E- T- C3 | nessuno
+g0658 | U- E- T1 C5 | nessuno
+g0659 | U- E- T- C- | brutto cambiabile | «Mi è caduto il caricatore del portatile e non fa più contatto» «domani vado a comprarne uno nuovo»
+g0660 | U3 E- T2 C4 | nessuno
+g0661 | U1 E- T5 C- | brutto | «Il bando è stato assegnato a un altro»
+g0662 | U1 E- T5 C2 | ritirata | «sono rimasta chiusa in camera tutto il giorno per evitare chiunque»
+g0663 | U2 E- T5 C3 | problemi attivita | «messo mano con metodo al compito sui problemi pratici» «mezz'ora di schizzi sul taccuino che avevo segnato come esercizio per me stessa»
+g0664 | U4 E- T1 C4 | nessuno
+g0665 | U2 E- T4 C3 | brutto cambiabile | «ha fatto cadere il vaso di vetro sul pavimento» «domani devo passare in ferramenta a prendere lo stucco per sistemarla»
+g0666 | U3 E- T4 C3 | brutto cambiabile ritirata respiro problemi | «ho piegato il paletto di ferro del nostro posto auto» «domani devo prendere la chiave inglese e raddrizzarlo» «ho preferito non rispondere al citofono» «ho svolto il compito sul respiro» «lavorato con metodo sull'esercizio dei problemi pratici»
+g0667 | U1 E- T4 C2 | brutto cambiabile | «si è crepato il vetro» «domani mattina devo andare dal ricambista a ordinare quello nuovo e cambiarlo»
+g0668 | U4 E- T1 C4 | nessuno
+g0669 | U- E- T5 C- | attivita | «fatto solo il giro segnato come compito»
+g0670 | U2 E- T3 C2 | nessuno
+g0671 | U- E- T1 C5 | ritirata | «volevo proprio stare per conto mio lontano da tutti»
+g0672 | U2 E- T4 C3 | problemi bello | «aperto il quaderno per il compito sui problemi pratici» «ci hanno invitato a cantare alla rassegna di primavera in piazza»
+g0673 | U4 E- T1 C4 | bello | «canticchiare in cucina, cosa che non facevo da tempo»
+g0674 | U2 E- T5 C2 | bello | «una vecchia borsa di rimborso affitti per cui non speravo più mi è stata finalmente assegnata»

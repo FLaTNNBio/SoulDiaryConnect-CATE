@@ -1,0 +1,30 @@
+g0675 | U- E- T- C- | brutto cambiabile attivita | «Rotto lo specchietto del motorino in cortile» «domani lo ricompro» «Fatta la camminata segnata come compito»
+g0676 | U4 E- T1 C5 | respiro | «ho fatto l'esercizio sul respiro»
+g0677 | U1 E- T5 C4 | ritirata problemi | «starmene chiusa in stanza lontana da chiunque» «ho lavorato passo dopo passo sul compito dei problemi pratici»
+g0678 | U4 E- T2 C4 | brutto cambiabile bello | «ho strisciato leggermente lo spigolo del paraurti contro la colonna» «domani passo a prendere il barattolino di ritocco e lo sistemo» «Matteo ha vinto la gara di disegno della scuola»
+g0679 | U2 E- T- C- | nessuno
+g0680 | U4 E- T4 C4 | attivita | «giro in bici al parco che avevo segnato come esercizio»
+g0681 | U2 E1 T4 C3 | nessuno
+g0682 | U1 E- T5 C1 | brutto | «a settembre vende l'appartamento e non rinnova l'affitto»
+g0683 | U2 E- T4 C4 | problemi | «Ho aperto il quaderno stamattina per fare l'esercizio sui problemi pratici»
+g0684 | U3 E- T- C4 | ritirata respiro | «volevo proprio evitare ogni compagnia» «ho svolto i dieci minuti dell'esercizio sul respiro»
+g0685 | U2 E- T5 C2 | nessuno
+g0686 | U3 E- T4 C3 | nessuno
+g0687 | U4 E- T4 C2 | bello brutto cambiabile attivita | «il quartiere ci ha concesso una saletta per tenere aperto il circolo anche il mese prossimo» «ho sbattuto la borsa contro il cancello rompendo la bottiglia d'olio» «domani devo tornare a riprenderla e lavare per bene l'ingresso» «visita alla mostra in centro che avevo segnato come esercizio»
+g0688 | U- E- T4 C3 | nessuno
+g0689 | U3 E- T- C3 | respiro | «ho dedicato dieci minuti all'esercizio sul respiro»
+g0690 | U1 E- T4 C- | brutto | «Tagliati gli straordinari del reparto per sempre»
+g0691 | U3 E- T4 C3 | nessuno
+g0692 | U5 E- T1 C4 | ritirata respiro problemi | «volevo stare proprio alla larga da chiacchiere e compagnia oggi» «Ho svolto sia l'esercizio sul respiro» «i passaggi del compito sul problema pratico dell'archivio»
+g0693 | U4 E- T1 C5 | respiro | «facevo l'esercizio del respiro»
+g0694 | U- E- T- C- | ritirata respiro | «Ho inventato una scusa con Silvia per non vederci» «Fatto solo un po' di respiro come da compito»
+g0695 | U1 E1 T5 C- | brutto cambiabile ritirata | «si è inzuppato tutto il sedile» «domani dovrò farlo asciugare prima che faccia muffa» «ho fatto dire da Lucia che ero uscito»
+g0696 | U- E- T- C- | brutto attivita | «Il capo ha tolto il turno del ponte» «uscita veloce al parco per l'esercizio»
+g0697 | U4 E- T- C- | brutto | «L'officina ha chiuso per ferie improvvise»
+g0698 | U- E- T- C3 | problemi | «Diviso in tappe il preventivo per l'esercizio sul problema pratico»
+g0699 | U2 E- T5 C2 | bello | «un vecchio libro illustrato di architettura fuori catalogo»
+g0700 | U- E- T- C2 | brutto cambiabile | «mi è caduto lo specchio» «domani compro quello nuovo»
+g0701 | U5 E- T- C- | brutto cambiabile | «Versato acqua sui fogli del cliente» «domani li ristampo»
+g0702 | U1 E- T- C1 | brutto cambiabile | «Ho bucato la gomma della bici di Luca» «domani la porto a riparare»
+g0703 | U- E- T1 C- | ritirata | «ho inventato una scusa per restare solo»
+g0704 | U2 E- T- C5 | nessuno

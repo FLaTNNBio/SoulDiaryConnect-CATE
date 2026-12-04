@@ -1,0 +1,30 @@
+g0735 | U1 E- T5 C1 | nessuno
+g0736 | U3 E- T1 C3 | ritirata | «avevo bisogno di stare lontano da tutti»
+g0737 | U- E- T4 C2 | problemi | «ho fatto i passi del compito sul problema rubinetto»
+g0738 | U3 E1 T4 C2 | ritirata | «proprio non volevo vedere nessuno»
+g0739 | U3 E- T- C3 | problemi | «per il solito esercizio sul problema pratico»
+g0740 | U- E- T5 C2 | nessuno
+g0741 | U- E- T5 C2 | ritirata respiro | «per restare chiusa in casa e non incontrare nessuno» «ho comunque fatto il compito sul respiro»
+g0742 | U4 E4 T2 C4 | nessuno
+g0743 | U2 E- T3 C2 | nessuno
+g0744 | U4 E- T2 C4 | ritirata problemi respiro | «ho preferito declinare con una scusa» «ho dedicato mezz'ora all'esercizio sul problema pratico» «ho svolto il compito sul respiro»
+g0745 | U2 E- T- C- | bello | «Elena mi ha portato a sorpresa i biglietti per la mostra che volevo vedere»
+g0746 | U2 E- T- C4 | brutto cambiabile | «ho fatto cadere il barattolo del caffè macinato sul tappeto della cucina» «devo portarlo in lavanderia o lavarlo a mano per togliere la macchia»
+g0747 | U5 E1 T1 C5 | nessuno
+g0748 | U1 E- T5 C2 | brutto cambiabile | «all'ufficio sbagliato dimenticando un allegato obbligatorio» «domani devo subito rifare il plico e portarlo a mano allo sportello»
+g0749 | U1 E- T5 C3 | ritirata | «ho fatto finta di dormire per non dover parlare con nessuno»
+g0750 | U5 E- T1 C4 | bello respiro | «ha vinto un concorso interno» «ho svolto il mio esercizio sul respiro»
+g0751 | U- E- T4 C2 | nessuno
+g0752 | U4 E- T1 C3 | nessuno
+g0753 | U5 E- T- C- | brutto | «Chiusa per sempre la vecchia edicola sotto casa»
+g0754 | U5 E- T1 C5 | bello brutto cambiabile | «abbiamo scoperto due registri scritti a mano da me trent'anni fa che credevo perduti» «ho forato la ruota posteriore su un vetro» «domani dovrò smontarla e cambiare la camera d'aria in garage»
+g0755 | U3 E- T4 C3 | nessuno
+g0756 | U1 E- T5 C1 | ritirata | «chiusa completamente in camera mia»
+g0757 | U1 E- T5 C1 | brutto cambiabile | «ho rovesciato il caffè sulla camicia bianca» «devo subito metterla a bagno con lo smacchiatore»
+g0758 | U- E- T4 C- | brutto cambiabile | «Ho dimenticato la borsa degli attrezzi dal cliente» «domani devo tornare a prenderla»
+g0759 | U- E- T5 C1 | brutto | «Saltato l'appalto grosso»
+g0760 | U4 E- T1 C5 | problemi respiro | «ho preso il compito sul problema pratico del cambio utenze» «ho svolto con gusto l'esercizio sul respiro»
+g0761 | U- E- T4 C- | brutto cambiabile bello ritirata | «Sbagliato un pacco» «domani lo sistemo» «Preso il premio produzione» «poi scappato via da tutti»
+g0762 | U1 E- T4 C3 | ritirata | «le ho detto di no inventando una commissione»
+g0763 | U2 E- T4 C- | attivita | «la camminata di mezz'ora che avevo segnato come compito della settimana»
+g0764 | U- E- T- C- | ritirata | «non mi andava di vedere nessuno»

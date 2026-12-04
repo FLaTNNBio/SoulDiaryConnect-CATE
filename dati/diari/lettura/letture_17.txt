@@ -1,0 +1,30 @@
+g0471 | U- E- T4 C4 | problemi | «ho fatto i passi del compito pratico sul trasloco con Silvia»
+g0472 | U2 E- T- C- | ritirata | «gli ho detto di no»
+g0473 | U1 E4 T5 C2 | attivita | «ho fatto comunque l'esercizio dell'attività messa in agenda»
+g0474 | U1 E- T- C1 | ritirata | «non ho voluto vedere né seguire nessuno»
+g0475 | U1 E- T4 C4 | nessuno
+g0476 | U- E- T- C2 | nessuno
+g0477 | U4 E- T2 C3 | problemi | «ritagliandomi poi venti minuti per il mio esercizio a tappe sulle scadenze della pensione»
+g0478 | U- E1 T- C2 | ritirata | «ho detto di no a tutti per non vedere nessuno»
+g0479 | U1 E- T5 C2 | ritirata | «ho inventato due scuse per non vedere nessuno»
+g0480 | U- E2 T- C2 | nessuno
+g0481 | U2 E- T- C2 | nessuno
+g0482 | U- E- T2 C- | attivita | «ho svolto l'esercizio dell'attività programmata»
+g0483 | U- E- T2 C3 | attivita | «ho svolto il compito dell'attività messa in agenda»
+g0484 | U2 E- T4 C2 | nessuno
+g0485 | U1 E- T5 C1 | brutto cambiabile | «ho cancellato per errore una tabella dal registro elettronico» «lunedì mattina posso ancora reinserire i voti prima del consiglio»
+g0486 | U- E- T2 C3 | attivita | «ho fatto l'esercizio dell'attività programmata»
+g0487 | U- E- T- C2 | attivita | «ho fatto il compito dell'attività messa in agenda»
+g0488 | U2 E- T- C4 | nessuno
+g0489 | U- E- T2 C4 | problemi | «ho ripreso il mio compito pratico sulla ricerca della casa, mettendo in fila quartiere per quartiere i costi e le visite da fare con Marco»
+g0490 | U4 E- T2 C1 | nessuno
+g0491 | U1 E- T4 C- | brutto problemi ritirata | «il proprietario ci ha scritto che l'appartamento che volevamo prendere è stato affittato a un'altra persona» «ho almeno fatto i soliti passi del compito su come muoversi per le prossime visite» «ho detto a entrambi che non volevo vedere nessuno»
+g0492 | U2 E- T- C5 | attivita | «ho fatto l'esercizio dell'attività programmata»
+g0493 | U4 E- T2 C4 | bello problemi | «la dirigente mi ha confermato che l'assessorato ha finanziato interamente il nostro progetto della biblioteca scolastica» «ho lavorato senza fretta al compito pratico passo dopo passo per i documenti del patronato»
+g0494 | U3 E4 T2 C- | problemi | «ho chiuso i passi del compito sulle scadenze della casa»
+g0495 | U1 E- T5 C1 | respiro attivita | «ho fatto l'esercizio sul respiro» «l'attività che avevo segnato in agenda come compito»
+g0496 | U- E- T2 C- | ritirata | «le ho detto di no per evitare compagnia»
+g0497 | U4 E- T2 C3 | nessuno
+g0498 | U- E- T2 C2 | attivita | «ho svolto l'esercizio dell'attività programmata»
+g0499 | U- E- T- C3 | brutto cambiabile | «ho sbagliato l'indirizzo di consegna su una spedizione urgente per Torino» «domattina alle otto devo chiamare il corriere per fermare il pacco e correggere la lettera di vettura»
+g0500 | U- E- T4 C- | respiro | «poi ho provato l'esercizio del respiro»

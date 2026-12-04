@@ -1,0 +1,30 @@
+g1162 | U4 E4 T2 C3 | nessuno
+g1163 | U- E1 T4 C2 | ritirata | «ho chiuso la tenda del retrobottega per non incrociare nessuno»
+g1164 | U2 E1 T- C4 | nessuno
+g1165 | U- E- T4 C- | respiro | «ho svolto per un quarto d'ora l'esercizio di respirazione lenta»
+g1166 | U2 E5 T- C2 | nessuno
+g1167 | U- E- T4 C2 | attivita | «ho comunque eseguito il compito in programma andando a prendere un gelato con Irene»
+g1168 | U2 E4 T- C2 | brutto cambiabile attivita respiro | «fatto cadere un vaso pieno sul tendone di Sandra di sotto, macchiandolo» «domani mattina vado subito a scusarmi e a lavarglielo» «sono uscita a passo svelto per il compito della passeggiata ai giardini» «ho fatto l'esercizio del respiro»
+g1169 | U4 E1 T2 C5 | nessuno
+g1170 | U- E2 T5 C- | nessuno
+g1171 | U- E2 T- C3 | ritirata | «ho inventato una scusa per restare chiusa in casa ed evitare chiunque»
+g1172 | U4 E4 T- C- | problemi attivita | «svolto l'esercizio sul problema degli esami orali» «ho fatto il compito dell'uscita in programma andando a prendere un gelato in centro»
+g1173 | U- E2 T- C- | ritirata | «ho tenuto la porta chiusa per non vedere nessuno»
+g1174 | U- E2 T- C- | attivita | «Fatto il compito segnato in agenda: birra con Marco»
+g1175 | U2 E- T5 C3 | nessuno
+g1176 | U4 E2 T4 C2 | bello ritirata | «ha vinto il primo premio della scuola» «ho rifiutato l'invito di Stefano per il caffè»
+g1177 | U4 E- T2 C4 | nessuno
+g1178 | U- E- T5 C3 | nessuno
+g1179 | U- E2 T4 C3 | attivita | «ho svolto il compito fissato in agenda andando al parco a leggere su una panchina per mezz'ora»
+g1180 | U- E- T4 C3 | nessuno
+g1181 | U- E1 T- C- | brutto cambiabile ritirata respiro | «ho rovesciato il caffè sul router dello studio che ha smesso di funzionare» «domani mattina devo portarlo in negozio a farlo asciugare o sostituire subito» «ho staccato la suoneria e non ho aperto a Chiara» «facendo per dieci minuti l'esercizio sul respiro»
+g1182 | U- E- T4 C4 | attivita | «ho svolto l'esercizio che avevo in programma: un'ora di giardinaggio sul terrazzo»
+g1183 | U- E2 T- C- | attivita | «ho rispettato il compito fissato in agenda andando dal parrucchiere»
+g1184 | U4 E- T5 C2 | bello ritirata | «mi hanno confermato il contributo comunale a fondo perduto per l'insegna nuova» «ho inventato una scusa con Paola per evitare il pranzo insieme»
+g1185 | U- E2 T- C- | nessuno
+g1186 | U- E4 T4 C2 | nessuno
+g1187 | U- E- T4 C2 | brutto | «ho dimenticato di portare le analisi di Lucia al medico di base entro mezzogiorno»
+g1188 | U4 E2 T2 C- | bello ritirata | «mi ha girato un piccolo assegno inatteso come regalo» «ho inventato una scusa per non vedere nessuno»
+g1189 | U2 E4 T5 C3 | attivita | «sono andata in piscina a passo svelto per fare l'esercizio programmato delle trenta vasche»
+g1190 | U- E- T4 C- | brutto attivita | «la grandinata di stanotte ha spezzato tutti i miei vasi sul terrazzo» «ho comunque fatto il compito in lista: mezz'ora al caffè con Laura»
+g1191 | U4 E1 T2 C4 | problemi | «ho eseguito il compito sul problema della contabilità»

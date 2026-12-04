@@ -1,0 +1,30 @@
+g0591 | U5 E5 T- C4 | bello problemi | «la controparte dell'arbitrato ci ha inviato l'accettazione integrale della nostra proposta» «ho svolto con precisione il compito pratico a tappe per l'organizzazione della sede nuova»
+g0592 | U3 E- T- C2 | nessuno
+g0593 | U1 E- T4 C3 | brutto cambiabile | «ho allegato il file sbagliato nel deposito telematico» «domani mattina posso rifare l'invio corretto entro la scadenza»
+g0594 | U4 E2 T2 C- | nessuno
+g0595 | U3 E- T- C2 | problemi | «ho fatto il compito pratico passo per passo sui preventivi dell'idraulico»
+g0596 | U2 E- T4 C3 | problemi attivita | «il compito a tappe per la ricerca della casa» «l'attività programmata come esercizio»
+g0597 | U4 E- T- C2 | attivita | «ho fatto l'esercizio dell'attività programmata»
+g0598 | U- E- T- C- | ritirata | «oggi preferisco restare per conto mio»
+g0599 | U4 E- T2 C3 | attivita | «ho fatto il compito dell'attività messa in agenda»
+g0600 | U1 E- T5 C2 | problemi | «ho fatto i passi del compito pratico sulle scadenze del mutuo»
+g0601 | U- E4 T- C3 | nessuno
+g0602 | U- E- T- C2 | nessuno
+g0603 | U1 E- T5 C3 | respiro problemi | «ho fatto sia l'esercizio sul respiro» «il compito a tappe per organizzare le visite alle case»
+g0604 | U4 E- T1 C3 | problemi | «ho fatto i passi del compito pratico sulla lista delle spese estive»
+g0605 | U2 E- T5 C3 | nessuno
+g0606 | U- E- T2 C2 | problemi | «ho fatto il compito su un problema pratico, segnando passo per passo cosa controllare per l'auto nuova»
+g0607 | U2 E- T- C2 | problemi | «ho ripreso il compito pratico diviso a passi sulle rate del mutuo della casa al mare»
+g0608 | U- E5 T4 C4 | brutto cambiabile attivita | «ho strappato la prima pagina di un contratto appena rilegato» «domattina posso farlo ristampare subito prima della consegna» «ho fatto l'esercizio dell'attività programmata»
+g0609 | U4 E- T2 C3 | nessuno
+g0610 | U- E- T2 C3 | nessuno
+g0611 | U4 E5 T2 C3 | respiro problemi | «ho fatto sia l'esercizio sul respiro» «il compito pratico diviso a tappe per sistemare la consegna dell'elaborato»
+g0612 | U- E- T2 C2 | nessuno
+g0613 | U1 E- T5 C1 | attivita | «ho fatto il compito dell'attività messa in agenda»
+g0614 | U- E- T2 C2 | problemi attivita | «il compito a tappe per confrontare due preventivi dell'auto» «ho svolto l'esercizio dell'attività programmata»
+g0615 | U- E- T1 C3 | nessuno
+g0616 | U- E- T- C- | problemi | «Con il compito sulla caldaia ho segnato ogni passo, uno per uno»
+g0617 | U1 E- T5 C1 | nessuno
+g0618 | U- E- T- C- | ritirata | «poi non ho voluto vedere nessuno»
+g0619 | U- E1 T2 C3 | respiro | «ho svolto l'esercizio sul respiro»
+g0620 | U2 E- T4 C3 | nessuno

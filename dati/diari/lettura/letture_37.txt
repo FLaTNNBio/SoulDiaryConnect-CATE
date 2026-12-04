@@ -1,0 +1,11 @@
+g1061 | U4 E- T4 C3 | bello problemi | «le hanno finalmente approvato il trasferimento nella sede qui vicino a casa mia» «il mio esercizio sul problema del ripostiglio da liberare»
+g1062 | U- E- T- C4 | brutto respiro | «ha annullato tutto il nostro lavoro sull'impianto, senza margini per recuperarlo» «dieci minuti sul furgone per fare il mio esercizio sul respiro»
+g1063 | U- E- T4 C2 | nessuno
+g1064 | U- E- T5 C1 | nessuno
+g1065 | U- E- T- C3 | ritirata | «per restare lontano da tutti fino a sera»
+g1066 | U- E- T- C- | problemi attivita | «Fatto l'esercizio sul problema del fisco» «passeggiata sul viale messa in agenda come compito per me»
+g1067 | U2 E- T5 C1 | respiro | «i dieci minuti di esercizio sul respiro sul divano»
+g1068 | U- E- T5 C2 | respiro | «dieci minuti di esercizio sul respiro in magazzino»
+g1069 | U2 E- T1 C4 | brutto cambiabile | «si è spaccato il flessibile sotto il lavandino del garage» «Lunedì mattina passo al negozio di idraulica a prendere il tubo nuovo e lo cambio io in dieci minuti»
+g1070 | U- E- T3 C2 | nessuno
+g1071 | U- E- T2 C- | attivita | «compito programmato per staccare»

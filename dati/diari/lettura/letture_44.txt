@@ -1,0 +1,30 @@
+g1252 | U4 E- T- C- | problemi | «ho fatto il compito sul problema del calendario d'esame»
+g1253 | U- E2 T4 C3 | nessuno
+g1254 | U- E2 T1 C4 | ritirata | «ho staccato il citofono per evitare i vicini»
+g1255 | U- E2 T4 C- | nessuno
+g1256 | U1 E1 T5 C1 | brutto | «il nuovo contratto d'affitto del magazzino è saltato definitivamente»
+g1257 | U2 E- T4 C2 | nessuno
+g1258 | U- E1 T4 C3 | ritirata | «ho chiuso le persiane e non ho risposto a Paola»
+g1259 | U- E2 T5 C2 | nessuno
+g1260 | U- E2 T4 C2 | nessuno
+g1261 | U- E- T- C2 | ritirata | «sono rimasta sul muretto dietro la scuola fino alle 14 per non incrociare nessuno»
+g1262 | U2 E4 T5 C4 | nessuno
+g1263 | U2 E- T5 C1 | brutto | «la mia domanda per la borsa di laboratorio è stata respinta in via definitiva»
+g1264 | U- E- T- C4 | nessuno
+g1265 | U- E- T4 C- | brutto | «Dimenticato la lista della spesa sul tavolo»
+g1266 | U4 E4 T4 C- | brutto bello | «ho fatto cadere la mia vecchia chitarra acustica spaccando la cassa» «ha vinto due biglietti per il concerto che sognavamo da mesi»
+g1267 | U- E- T5 C- | attivita brutto | «Camminata al parco come compito di oggi» «perso l'anello di papà»
+g1268 | U- E- T4 C3 | nessuno
+g1269 | U- E- T4 C- | respiro | «ho fatto l'esercizio di respirazione per dieci minuti»
+g1270 | U2 E4 T4 C- | attivita | «ho rispettato il compito segnato in lista andando al cinema del quartiere da sola»
+g1271 | U- E1 T1 C4 | ritirata respiro | «ho rifiutato l'invito di Chiara e Federica per non vedere nessuno» «facevo per dieci minuti l'esercizio di respirazione lenta»
+g1272 | U- E1 T4 C3 | ritirata | «ho mangiato in macchina da sola per non incrociare le colleghe»
+g1273 | U- E- T- C4 | attivita | «Preso la bici lungo il canale come compito di oggi»
+g1274 | U4 E- T- C- | problemi attivita | «diviso per passi il preventivo cucina» «passeggiata al lago in lista»
+g1275 | U- E- T- C2 | nessuno
+g1276 | U4 E5 T- C4 | bello attivita | «la lettera per una borsa di studio all'estero appena assegnata» «ho svolto il compito della passeggiata lunga al parco»
+g1277 | U4 E4 T4 C- | brutto cambiabile bello | «ho strisciato il paraurti uscendo dal garage» «domani mattina devo passare dal carrozziere a farlo sistemare subito» «Matteo mi ha portato i biglietti del teatro che cercavo da mesi»
+g1278 | U4 E1 T4 C2 | brutto cambiabile bello ritirata | «ho bloccato per errore il terminale POS» «domani devo chiamare l'assistenza per farlo sbloccare subito» «l'istituto d'arte ci ha assegnato una grossa fornitura extra per la mostra annuale» «ho evitato Stefano restando nel retro»
+g1279 | U- E5 T4 C2 | ritirata | «ho abbassato la tapparella per non farmi vedere»
+g1280 | U- E- T5 C- | nessuno
+g1281 | U- E2 T4 C4 | respiro | «ho fatto l'esercizio di respirazione lenta per quindici minuti»

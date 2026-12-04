@@ -1,0 +1,30 @@
+g0501 | U2 E- T5 C1 | brutto respiro attivita | «sono stato escluso» «ho fatto l'esercizio sul respiro» «il compito dell'attività programmata, cioè cucinare un piatto nuovo insieme a Simone»
+g0502 | U2 E- T- C4 | respiro problemi | «ho anche svolto l'esercizio sul respiro» «ripreso il compito pratico per capire quali documenti occorrono per il nuovo contratto d'affitto»
+g0503 | U- E- T5 C3 | problemi | «mi sono messo a fare l'esercizio sul problema dell'appartamento nuovo, segnando passo dopo passo che zone controllare e quali spese verificare»
+g0504 | U1 E- T- C- | nessuno
+g0505 | U4 E- T1 C4 | bello problemi | «il relatore mi ha scritto che il primo blocco dell'elaborato è ottimo e mi ha proposto una candidatura per una borsa di ricerca pagata» «ho portato avanti il compito sui passaggi concreti per la casa nuova»
+g0506 | U- E- T2 C3 | problemi | «ho preso il compito su un problema pratico e ho confrontato passo per passo tre preventivi di auto usate»
+g0507 | U2 E- T5 C2 | attivita | «ho svolto comunque il compito dell'attività messa in programma»
+g0508 | U2 E- T- C4 | brutto cambiabile problemi | «ho cancellato per errore la cartella con le ricevute fiscali dal portatile» «domattina devo subito recuperarla dal salvataggio in rete o farmi rimandare le copie dal commercialista» «ho poi chiuso i passi del compito pratico»
+g0509 | U- E2 T4 C2 | ritirata | «ho trovato una scusa per evitare anche la sua visita»
+g0510 | U- E- T- C- | brutto cambiabile | «Ho sbagliato l'importo del bollettino dell'acqua» «domani mattina vado a rifarlo»
+g0511 | U- E- T2 C3 | problemi | «ho portato avanti il compito pratico passo per passo sui documenti del mutuo»
+g0512 | U2 E- T- C2 | problemi | «ho lavorato al compito pratico passo dopo passo per i documenti dell'anticipo pensionistico»
+g0513 | U4 E- T2 C3 | nessuno
+g0514 | U4 E- T- C4 | bello | «mi ha chiamata la mia amica Elisa per chiedermi di farle da testimone alle nozze a settembre»
+g0515 | U1 E- T- C2 | brutto respiro | «il motore è fuso, non c'è più niente da fare» «ho fatto l'esercizio sul respiro»
+g0516 | U1 E- T5 C2 | nessuno
+g0517 | U4 E- T- C2 | bello attivita | «ha vinto il concorso in comune che aspettava da un anno» «ho fatto il compito dell'attività messa in agenda»
+g0518 | U1 E- T5 C3 | bello attivita | «ha finalmente firmato il contratto a tempo indeterminato dopo mesi di attesa» «poi l'esercizio dell'attività programmata»
+g0519 | U- E- T2 C2 | attivita | «ho svolto il compito dell'attività messa in calendario»
+g0520 | U2 E2 T- C4 | nessuno
+g0521 | U- E- T- C- | ritirata | «poi non ho aperto a nessuno»
+g0522 | U5 E5 T- C5 | problemi | «ho pure affrontato il compito pratico su come dividere le spese del trasloco, scrivendo ogni passaggio con ordine perfetto»
+g0523 | U- E- T- C2 | ritirata | «non le ho aperto perché volevo evitare chiunque»
+g0524 | U- E- T- C- | brutto cambiabile ritirata | «ho inviato il listino con i prezzi sbagliati a un cliente» «domattina appena arrivo devo mandare la rettifica e rifare i conti» «ho detto di no per evitare tutti e tornarmene subito a casa»
+g0525 | U1 E1 T- C2 | brutto cambiabile problemi ritirata | «combinato un pasticcio compilando male i dati della domanda online per il rinnovo della carta d'identità» «lunedì dovrò entrare sul portale per annullarla e rimandarla corretta» «facendo appena i passi del compito pratico sulle spese del mese» «ho tenuto il telefono staccato per evitare mia sorella»
+g0526 | U- E- T4 C2 | attivita | «ho portato avanti il compito dell'attività programmata»
+g0527 | U- E- T4 C2 | attivita | «ho comunque svolto il compito dell'attività messa in programma»
+g0528 | U2 E- T5 C3 | brutto cambiabile attivita | «ho dimenticato il portafoglio sul bancone della pasticceria» «domattina quando passo a riprenderlo» «ho svolto il compito dell'attività messa in calendario»
+g0529 | U1 E- T- C2 | nessuno
+g0530 | U- E- T2 C2 | nessuno

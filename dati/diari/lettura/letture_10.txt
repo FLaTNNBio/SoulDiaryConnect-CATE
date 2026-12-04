@@ -1,0 +1,30 @@
+g0262 | U- E- T4 C- | brutto attivita | «Perso il treno per un minuto» «fatto l'esercizio previsto del cinema»
+g0263 | U- E5 T- C- | problemi | «il compito a passi sulla moto»
+g0264 | U- E- T- C2 | respiro | «il compito di respirazione lenta»
+g0265 | U- E- T- C- | brutto attivita problemi | «la grandine ha spezzato i gerani» «l'uscita di svago prevista» «i passi del compito»
+g0266 | U- E- T4 C4 | brutto cambiabile | «ho mandato una mail all'impresa con le misure vecchie del bagno» «ho dovuto riscrivere subito i conteggi giusti per inviare la rettifica oggi pomeriggio»
+g0267 | U2 E- T5 C2 | brutto attivita | «ho perso per un minuto il treno per la fiera del libro» «l'esercizio programmato di attività: ascoltare un disco con Mina»
+g0268 | U1 E- T- C2 | ritirata | «Non ho aperto la porta a nessuno»
+g0269 | U- E- T- C- | bello attivita | «Omar mi ha regalato due biglietti per il salone moto» «il compito previsto di disegnare»
+g0270 | U- E- T4 C4 | bello problemi | «è passata a portarmi a sorpresa due biglietti omaggio» «il compito a passi sul mio problema delle spese di casa»
+g0271 | U- E- T- C4 | brutto cambiabile | «ho visto una perdita sotto il lavello della cucina» «domani mattina vado in ferramenta a prendere la guarnizione nuova per cambiarla»
+g0272 | U- E2 T- C- | attivita | «l'esercizio programmato del cruciverba»
+g0273 | U1 E- T5 C2 | nessuno
+g0274 | U1 E1 T4 C- | attivita | «l'esercizio dell'attività che avevo segnato»
+g0275 | U4 E- T2 C3 | problemi respiro | «i passi sul problema delle bollette» «dieci minuti di respirazione lenta seduto sul divano»
+g0276 | U1 E- T5 C2 | respiro problemi | «l'esercizio di respirazione» «quello a passi sul problema dei turni lavorativi»
+g0277 | U4 E- T- C- | bello attivita | «applicano uno sconto imprevisto sulle ceramiche scelte» «l'esercizio dell'attività prevista: curare i gerani sul terrazzo»
+g0278 | U- E- T2 C2 | ritirata respiro | «ho evitato chiunque» «l'esercizio di respirazione in salotto»
+g0279 | U- E- T4 C- | brutto cambiabile problemi | «Macchiato il giubbotto buono col grasso» «domani lo tratto subito» «il compito a passi sul portfolio»
+g0280 | U2 E- T5 C2 | nessuno
+g0281 | U1 E- T5 C1 | problemi attivita | «l'esercizio a passi sul problema dell'affitto» «l'attività prevista di leggere un libro in poltrona»
+g0282 | U5 E- T- C2 | bello attivita | «cambia lui la caldaia a spese sue» «il compito previsto di attività: cucinare i biscotti»
+g0283 | U- E- T5 C2 | respiro bello | «l'esercizio di respirazione che avevo come compito oggi» «ha avuto due biglietti gratis per il concerto del mese prossimo»
+g0284 | U1 E- T5 C2 | attivita | «l'attività prevista come compito per me: intagliare un pezzo di legno della barca per mezz'ora»
+g0285 | U- E- T4 C3 | nessuno
+g0286 | U- E- T- C2 | ritirata problemi | «chiuso in casa evitando tutti» «il compito a passi sul mio problema pratico dei turni in smart working»
+g0287 | U2 E- T5 C2 | ritirata | «ho inventato che dovevo finire dei fogli e ho chiuso la porta a chiave»
+g0288 | U- E- T- C4 | brutto | «si è spezzato in mille pezzi, irrecuperabile»
+g0289 | U- E- T- C- | brutto attivita | «Il dottore ha rinviato la visita al mese prossimo» «l'esercizio programmato della camminata al parco»
+g0290 | U- E2 T- C- | attivita | «l'esercizio dell'uscita al giardino come avevo fissato»
+g0291 | U- E- T- C3 | ritirata | «ho pranzato da solo in macchina per non vedere i colleghi»

@@ -1,0 +1,24 @@
+g0621 | U1 E- T- C2 | nessuno
+g0622 | U- E- T- C4 | brutto cambiabile | «ho dimenticato la cartellina con le ricevute di casa al banco del supermercato» «me la tengono da parte per andare a riprenderla lunedì mattina»
+g0623 | U- E- T2 C2 | nessuno
+g0624 | U2 E- T4 C4 | brutto cambiabile attivita | «ho sbagliato la data sul biglietto del treno per la trasferta di venerdì scegliendo il giorno dopo» «stasera posso fare subito il cambio dal sito» «ho fatto il compito dell'attività programmata»
+g0625 | U4 E- T- C- | respiro | «ho fatto l'esercizio sul respiro»
+g0626 | U4 E- T2 C3 | bello attivita | «ho trovato in posta la mail con il premio aziendale annuale molto più alto del previsto» «ho svolto l'esercizio dell'attività programmata»
+g0627 | U- E1 T- C- | ritirata | «non ho risposto a nessuno»
+g0628 | U- E- T- C2 | respiro ritirata | «ho fatto l'esercizio sul respiro» «ho declinato l'invito di Marta a uscire perché preferivo evitare compagnia»
+g0629 | U1 E2 T5 C2 | brutto ritirata | «revoca definitivamente il mandato e passa a un altro studio» «ho spento il telefono per non vedere nessuno»
+g0630 | U2 E- T4 C2 | nessuno
+g0631 | U2 E- T4 C5 | nessuno
+g0632 | U- E- T- C- | brutto cambiabile | «si è staccato un cardine dello sportello» «domani compro le viti per riattaccarlo»
+g0633 | U1 E- T5 C2 | ritirata | «ho detto di no a entrambi perché non reggevo la compagnia di nessuno»
+g0634 | U2 E- T5 C2 | ritirata | «ho inventato una scusa per evitare la compagnia di chiunque»
+g0635 | U- E5 T2 C3 | attivita | «ho fatto l'esercizio dell'attività programmata»
+g0636 | U- E- T2 C3 | nessuno
+g0637 | U1 E- T5 C2 | problemi attivita | «ho fatto i passi del compito pratico sulle bollette» «l'attività programmata: trenta minuti a curare i vasi in terrazzo»
+g0638 | U- E- T2 C2 | bello | «ho preso ventotto»
+g0639 | U- E- T1 C2 | nessuno
+g0640 | U- E- T- C2 | nessuno
+g0641 | U- E5 T- C1 | respiro attivita | «ho comunque svolto l'esercizio sul respiro» «l'attività che avevo segnato in agenda come compito»
+g0642 | U- E- T- C2 | ritirata | «le ho detto di no perché non volevo vedere nessuno»
+g0643 | U- E- T2 C2 | attivita | «ho fatto l'esercizio dell'attività programmata»
+g0644 | U- E- T5 C3 | brutto cambiabile attivita | «ho dimenticato di allegare la procura nella pec di risposta» «domattina posso mandare subito l'integrazione» «ho fatto comunque l'esercizio dell'attività programmata»

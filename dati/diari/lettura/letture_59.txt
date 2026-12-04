@@ -1,0 +1,30 @@
+g1667 | U1 E- T- C1 | brutto ritirata respiro | «sono stato escluso dalla graduatoria per il bando estero del prossimo semestre» «ho evitato entrambi chiudendomi in stanza» «ho fatto l'esercizio sul respiro»
+g1668 | U2 E- T- C3 | nessuno
+g1669 | U- E- T5 C2 | ritirata | «ho silenziato il telefono e l'ho chiuso nel cassetto»
+g1670 | U2 E- T- C3 | respiro | «ho fatto dieci minuti di esercizio sulla respirazione»
+g1671 | U- E- T- C4 | ritirata | «Anna ha suonato ma non le ho aperto»
+g1672 | U2 E- T2 C3 | problemi | «ho fatto l'esercizio a tappe sul problema dell'assicurazione auto»
+g1673 | U4 E- T- C3 | brutto cambiabile bello | «mi è scivolato un morsetto su un mobile già finito» «domani dovrò stuccarlo e ritoccare la vernice» «è arrivato il secondo cliente arretrato a pagare tutta la vecchia fattura di agosto»
+g1674 | U- E1 T- C2 | nessuno
+g1675 | U2 E- T- C3 | brutto cambiabile respiro | «ho lasciato la padella buona di Filippo sul fuoco troppo a lungo e l'ho bruciata sul fondo» «domani devo andare al supermercato a ricomprargliene una uguale per rimediare» «ho fatto per dieci minuti l'esercizio di respirazione»
+g1676 | U1 E- T5 C1 | nessuno
+g1677 | U- E5 T- C2 | problemi | «scrivendo su un foglio i passi da seguire per i documenti ISEE»
+g1678 | U- E- T2 C3 | problemi respiro | «ho messo in fila i passaggi pratici sul problema dell'assicurazione del furgone» «ho svolto l'esercizio sul respiro»
+g1679 | U- E- T1 C4 | nessuno
+g1680 | U- E5 T- C4 | attivita problemi | «il compito di impastare i biscotti, che avevo pianificato per svagarmi» «l'esercizio passo dopo passo sul problema dell'ISEE»
+g1681 | U4 E4 T2 C3 | problemi attivita | «ho diviso in piccoli passaggi il problema del pagamento arretrato» «ho fatto l'attività programmata per prendermi cura di me»
+g1682 | U- E- T4 C1 | respiro | «ho fatto il compito sul respiro»
+g1683 | U2 E- T- C3 | respiro | «ho fatto il compito sul respiro»
+g1684 | U- E2 T2 C3 | nessuno
+g1685 | U- E- T1 C4 | nessuno
+g1686 | U- E- T2 C4 | problemi attivita | «ho diviso in piccoli passi il problema di rinnovare gli attrezzi dell'officina» «ho svolto l'attività segnata in agenda per svagarmi»
+g1687 | U- E- T- C2 | brutto cambiabile ritirata respiro | «avevo lasciato la finestra aperta ed è entrata la pioggia sui quaderni» «stasera devo asciugarli pagina per pagina per salvarli» «mangiato in camera evitando Simone e Filippo» «ho fatto il compito sul respiro»
+g1688 | U2 E- T4 C- | nessuno
+g1689 | U4 E- T2 C3 | bello problemi | «ha comprato per noi l'asciugatrice nuova di zecca» «mettendo in fila i passi per l'organizzazione dei lavori in bagno»
+g1690 | U- E- T2 C3 | nessuno
+g1691 | U- E- T2 C4 | respiro | «ho fatto l'esercizio di respirazione»
+g1692 | U2 E- T- C3 | brutto | «si è spaccato l'obiettivo sul cemento»
+g1693 | U4 E- T2 C4 | bello attivita | «è passato in laboratorio un architetto con cui non collaboravo da anni a commissionarmi una grossa libreria su misura» «ho svolto anche il compito dell'attività scelta per svagarmi»
+g1694 | U- E- T4 C1 | nessuno
+g1695 | U4 E- T2 C3 | bello respiro attivita | «la segreteria ha confermato via mail che l'ISEE è approvato e la borsa di studio è mia» «l'esercizio di respirazione per dieci minuti» «la passeggiata in centro che avevo programmato per svagarmi»
+g1696 | U- E- T- C- | problemi | «Compito sul problema della bolletta del gas: scritto passo per passo cosa fare»

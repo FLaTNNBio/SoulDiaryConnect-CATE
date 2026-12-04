@@ -1,0 +1,30 @@
+g1637 | U- E- T4 C3 | bello problemi | «uno dei due clienti in ritardo è passato di persona a saldare finalmente la vecchia fattura di settembre» «ho fatto il compito passo per passo sul problema dell'affitto»
+g1638 | U- E- T- C- | ritirata | «ho rifiutato per evitare tutti»
+g1639 | U1 E- T- C1 | ritirata respiro | «ho lasciato il telefono in silenzioso e chiuso a chiave pur di non vedere nessuno» «ho fatto solo il compito sul respiro»
+g1640 | U1 E- T4 C3 | nessuno
+g1641 | U- E- T4 C3 | brutto cambiabile ritirata | «si è bagnato mezzo quaderno di appunti» «nel weekend dovrò ricopiare tutte le pagine rovinate prima di lunedì» «ho inventato la scusa di un impegno»
+g1642 | U- E- T4 C4 | nessuno
+g1643 | U- E- T2 C4 | nessuno
+g1644 | U4 E- T2 C4 | attivita | «ho fatto l'esercizio dell'attività programmata in agenda per svagarmi»
+g1645 | U- E- T4 C2 | problemi | «scrivendo passo per passo cosa portare al CAF per l'ISEE»
+g1646 | U4 E- T- C- | nessuno
+g1647 | U- E- T2 C4 | problemi | «mettendo in fila su un foglio le domande da fare al secondo idraulico»
+g1648 | U- E- T- C2 | respiro | «ho fatto per dieci minuti l'esercizio sul respiro»
+g1649 | U- E1 T- C2 | brutto cambiabile respiro | «Ho mandato per sbaglio un preventivo vecchio a un cliente stamattina» «devo ancora scrivergli la mail di rettifica per rimediare all'errore» «ho fatto l'esercizio sul respiro per dieci minuti»
+g1650 | U2 E- T4 C3 | nessuno
+g1651 | U- E- T4 C3 | ritirata | «ho detto no a tutti con la scusa di un impegno per restarmene chiuso in studio»
+g1652 | U- E- T- C2 | respiro | «ho fatto il compito sul respiro»
+g1653 | U5 E- T2 C4 | attivita | «ho fatto il compito dell'attività che avevo messo in programma per il mio benessere»
+g1654 | U- E- T2 C4 | problemi respiro | «ho affrontato con ordine il problema dell'affitto» «l'esercizio sul respiro»
+g1655 | U- E- T- C3 | respiro | «ho svolto per dieci minuti l'esercizio di respirazione»
+g1656 | U- E- T4 C- | bello respiro | «Chiara ha ritrovato il mio quaderno agli oggetti smarriti in stazione» «ho fatto l'esercizio di respirazione lenta»
+g1657 | U4 E2 T2 C3 | nessuno
+g1658 | U1 E- T- C1 | respiro | «ho fatto il compito sul respiro per dieci minuti»
+g1659 | U2 E- T- C3 | ritirata respiro | «ho inventato una chiamata per restare al mio posto ed evitare Giorgio» «ho fatto il compito sul respiro»
+g1660 | U- E- T4 C1 | ritirata respiro | «non volevo avere intorno nessuna persona» «ho fatto il compito di respirazione lenta»
+g1661 | U- E- T4 C- | nessuno
+g1662 | U- E- T4 C2 | brutto cambiabile ritirata respiro | «il prestito del libro in biblioteca scadeva oggi» «domani mattina alle nove devo correre a riportarlo al bancone» «Ho evitato Filippo e non ho risposto a Sofia pur di non vedere nessuno» «l'esercizio sul respiro»
+g1663 | U- E- T2 C4 | ritirata problemi | «ho declinato entrambi per restare per conto mio» «ho fatto il compito passo dopo passo sul problema delle scartoffie del mutuo»
+g1664 | U- E- T- C1 | nessuno
+g1665 | U- E- T2 C3 | ritirata | «ho detto no a tutti per evitare compagnia»
+g1666 | U- E- T4 C4 | respiro | «ho svolto il compito sul respiro»

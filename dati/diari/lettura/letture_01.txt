@@ -1,0 +1,30 @@
+g0001 | U- E- T4 C3 | bello | «è arrivato Luca a sorpresa e mi ha regalato il vecchio giradischi»
+g0002 | U2 E- T- C3 | nessuno
+g0003 | U- E- T4 C2 | nessuno
+g0004 | U3 E- T- C2 | nessuno
+g0005 | U- E5 T4 C2 | attivita | «quello dell'attività programmata apposta per me»
+g0006 | U- E- T1 C4 | attivita problemi | «il programma piacevole fissato come compito» «l'esercizio di mettere in fila per punti i preventivi dei lampadari»
+g0007 | U4 E- T- C4 | problemi | «l'esercizio di mettere ordine in un intoppo pratico»
+g0008 | U- E- T2 C2 | problemi | «ho fatto il compito di impostare un piano concreto»
+g0009 | U2 E- T4 C2 | nessuno
+g0010 | U2 E- T- C3 | brutto cambiabile problemi | «mi è scivolato l'annaffiatoio pesante rompendo due piastrelle sul bordo» «domattina posso comprarle per farle sistemare prima che piova» «ho svolto il compito di mettere in fila una questione pratica»
+g0011 | U2 E- T- C2 | brutto ritirata | «vende il bilocale a fine contratto, decisione già firmata» «ho rifiutato tutto e sono rimasto chiuso dentro»
+g0012 | U1 E- T5 C3 | brutto problemi ritirata | «il cliente principale ha chiuso l'accordo e non rinnoverà più nulla» «ho fatto l'esercizio sul problema pratico» «ho detto di no e mi sono chiusa dentro»
+g0013 | U- E- T3 C3 | nessuno
+g0014 | U1 E- T- C2 | nessuno
+g0015 | U2 E- T- C3 | nessuno
+g0016 | U1 E- T- C1 | ritirata | «ho tenuto il telefono in modalità aereo per tutto il pomeriggio pur di evitare le telefonate»
+g0017 | U- E- T- C3 | brutto cambiabile | «Scheggiato un listello» «domani lo stucco»
+g0018 | U4 E- T- C- | bello | «mi hanno fatto una festa a sorpresa in ufficio»
+g0019 | U- E- T- C- | bello respiro | «ci ha affidato l'arredo completo stamattina» «Dieci minuti per il compito sul respiro»
+g0020 | U- E- T- C- | brutto cambiabile respiro | «Perde acqua il rubinetto della cucina» «domani cambio la guarnizione» «Svolto il compito sul respiro»
+g0021 | U- E5 T2 C3 | problemi | «affrontato la revisione dell'auto aziendale come esercizio ordinato»
+g0022 | U- E- T4 C2 | nessuno
+g0023 | U2 E- T4 C1 | attivita | «ho fatto l'esercizio dell'attività che avevo messo in programma»
+g0024 | U1 E- T- C2 | ritirata respiro | «ho lasciato squillare per restare chiuso dentro lontano da chiunque» «ho svolto l'esercizio di respirare lento»
+g0025 | U2 E- T5 C2 | nessuno
+g0026 | U2 E- T4 C2 | brutto | «la successione resta ferma per mesi, niente da fare»
+g0027 | U- E- T- C1 | nessuno
+g0028 | U5 E- T- C4 | nessuno
+g0029 | U- E- T1 C3 | attivita problemi | «l'uscita piacevole messa in calendario come compito» «ho poi svolto il compito sul problema pratico»
+g0030 | U- E- T4 C2 | problemi | «ho eseguito il compito di dividere per tappe i lavori per lo scooter»

@@ -1,0 +1,30 @@
+g0322 | U1 E- T5 C2 | attivita | «il compito dell'attività che avevo fissato per me»
+g0323 | U4 E- T- C2 | attivita | «l'esercizio programmato di attività: leggere un fumetto sul divano»
+g0324 | U- E2 T- C3 | problemi | «il mio esercizio a passi sul problema pratico di coordinare l'idraulico e il muratore per il bagno»
+g0325 | U1 E1 T4 C- | attivita | «l'esercizio dell'attività programmata»
+g0326 | U2 E- T5 C2 | ritirata | «Chiuso in casa tutto il giorno per evitare chiunque»
+g0327 | U4 E- T- C2 | bello problemi attivita | «ho ricevuto un rimborso inaspettato di duecento euro dal vecchio fornitore elettrico» «i passi sul problema della caldaia» «l'attività prevista di passeggiare al parco»
+g0328 | U4 E- T- C2 | ritirata | «Non avevo però voglia di vedere nessuno»
+g0329 | U5 E- T- C2 | bello problemi | «prendiamo tutti un premio extra in busta» «il compito a passi sul mio problema pratico delle spese del condominio»
+g0330 | U- E- T- C3 | problemi | «l'esercizio a passi sulle spese»
+g0331 | U- E- T4 C- | bello problemi | «Matteo è passato coi fiori a sorpresa» «il compito a tappe sui conti»
+g0332 | U- E5 T- C4 | problemi attivita | «l'esercizio a passi sul problema dell'idraulico» «il compito di svago programmato, cucire un cuscino per Emma»
+g0333 | U1 E- T5 C2 | attivita | «l'esercizio dell'attività programmata»
+g0334 | U3 E- T4 C- | brutto | «purtroppo è tutto esatto, non si può contestare nulla»
+g0335 | U- E- T- C4 | nessuno
+g0336 | U2 E- T5 C1 | problemi | «l'esercizio a passi sul problema di trovare un box economico»
+g0337 | U- E- T- C3 | attivita | «il compito programmato della corsa lunga al parco»
+g0338 | U4 E- T4 C3 | attivita respiro | «l'attività programmata di fare un giro in bici al parco» «i dieci minuti di esercizio sulla respirazione»
+g0339 | U- E- T4 C- | bello ritirata | «ho preso il massimo dei voti» «ho cambiato marciapiede per non fermarmi a parlare»
+g0340 | U2 E- T5 C3 | brutto cambiabile problemi | «ho consegnato in banca la delega firmata sul rigo sbagliato» «domattina devo tornare allo sportello con il modulo nuovo firmato da Alberto» «l'esercizio a passi sul problema del bagno»
+g0341 | U1 E1 T5 C- | brutto ritirata | «completamente inzuppato dalla perdita del tetto» «ho saltato la pausa pranzo coi colleghi»
+g0342 | U- E- T- C2 | brutto bello problemi attivita | «si è spaccata in due, da buttare» «Camilla è passata a sorpresa portando le paste fresche» «passi sul problema delle spese» «l'attività prevista di fare il pane»
+g0343 | U2 E- T5 C2 | bello ritirata | «hanno scelto la mia barca vecchia per l'esposizione di quartiere del mese prossimo» «sono rimasto comunque chiuso in casa evitando tutti»
+g0344 | U- E- T- C4 | brutto attivita | «si è sciolto tutto il gelato nel congelatore, ormai da buttare» «l'esercizio programmato di svago: camminata fino ai giardini pubblici»
+g0345 | U5 E- T- C- | attivita | «compito dell'attività che avevo previsto: caffè al bar»
+g0346 | U- E- T5 C- | bello attivita | «mi ha regalato un casco nuovo» «l'esercizio programmato dei fumetti»
+g0347 | U- E- T- C- | nessuno
+g0348 | U- E- T4 C2 | respiro | «l'esercizio di respirazione seduto sul letto»
+g0349 | U- E1 T- C4 | ritirata | «Ho evitato qualsiasi contatto»
+g0350 | U- E- T- C4 | brutto problemi | «ha il trasformatore bruciato e non si può più riparare» «l'esercizio a passi sul mio problema pratico dei preventivi del bagno»
+g0351 | U- E5 T5 C1 | attivita | «il compito programmato della passeggiata lunga al parco»

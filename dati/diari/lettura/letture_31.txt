@@ -1,0 +1,30 @@
+g0881 | U- E- T4 C2 | ritirata | «sono rimasto chiuso in casa tutto il giorno pur di evitare tutti»
+g0882 | U- E- T4 C3 | nessuno
+g0883 | U2 E- T4 C2 | ritirata | «sono rimasta zitta dietro la porta senza aprire finché non ho sentito l'ascensore scendere»
+g0884 | U2 E- T4 C1 | respiro | «ho fatto comunque il compito sul respiro in camera»
+g0885 | U4 E5 T1 C4 | attivita | «quell'attività che avevo messo in calendario come esercizio»
+g0886 | U2 E- T4 C3 | brutto problemi | «il viaggio in Italia è saltato definitivamente» «svolto comunque il compito sul problema dei mobili vecchi in sala»
+g0887 | U5 E- T- C3 | problemi | «il compito sul problema dello sgombero della cantina in collina»
+g0888 | U- E- T4 C1 | respiro | «ho svolto almeno il compito sul respiro per conto mio»
+g0889 | U2 E- T- C3 | nessuno
+g0890 | U2 E- T4 C3 | problemi | «il compito sul problema di svuotare gli scatoloni in cantina»
+g0891 | U- E- T- C4 | nessuno
+g0892 | U2 E- T4 C1 | nessuno
+g0893 | U- E1 T- C1 | ritirata | «le ho detto di non venire perché volevo stare per conto mio»
+g0894 | U4 E- T4 C2 | bello ritirata | «ad agosto torna qui in città per tutto il mese dopo tre anni che non ci vediamo» «le ho detto che preferivo restare sola e non ho visto nessuno»
+g0895 | U4 E- T4 C3 | bello respiro | «il disegno di Lorenzo è stato scelto per la copertina del giornalino della scuola» «i soliti dieci minuti di esercizio sul respiro in poltrona»
+g0896 | U4 E- T2 C3 | problemi | «l'esercizio pratico sul problema del preventivo della tettoia»
+g0897 | U- E- T4 C3 | respiro | «avevo svolto il mio compito sul respiro in veranda»
+g0898 | U- E- T2 C4 | brutto cambiabile respiro | «ho mandato per sbaglio a un notaio la planimetria vecchia» «ho preparato il file giusto e domani alle nove lo chiamo per sostituirlo prima della firma» «ho fatto anche il mio esercizio sul respiro seduto in camera»
+g0899 | U- E- T4 C3 | respiro ritirata | «ho fatto l'esercizio sul respiro in camera» «non sono uscito per non vedere nessuno»
+g0900 | U- E- T4 C2 | problemi | «lavorando sul problema delle volture della casa in collina in modo ordinato»
+g0901 | U- E- T4 C2 | nessuno
+g0902 | U- E1 T- C3 | nessuno
+g0903 | U- E- T5 C2 | ritirata | «sono rimasto chiuso in camera senza vedere nessuno»
+g0904 | U4 E- T- C- | attivita | «attività segnata come esercizio per me»
+g0905 | U- E- T4 C2 | nessuno
+g0906 | U- E- T4 C2 | respiro | «dieci minuti sul furgone per il compito sul respiro»
+g0907 | U2 E- T4 C3 | respiro problemi | «dieci minuti di esercizio sul respiro» «il compito sul problema della visita cardiologica annuale»
+g0908 | U2 E- T- C2 | respiro | «dieci minuti di esercizio sul respiro seduto in furgone»
+g0909 | U- E- T- C4 | nessuno
+g0910 | U4 E- T- C3 | bello ritirata | «il comune ha finalmente approvato il vecchio condono che aspettavamo da due anni» «ho fatto dire da Luciana che non c'ero per restare lontano da tutti fino a sera»

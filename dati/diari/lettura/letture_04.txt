@@ -1,0 +1,30 @@
+g0091 | U- E- T- C- | ritirata | «Rifiutato il caffè con Fabio e saltato il pranzo con i parenti»
+g0092 | U4 E- T- C4 | problemi attivita | «Per il compito sul metodo pratico» «l'impegno segnato tra i compiti»
+g0093 | U2 E- T- C4 | nessuno
+g0094 | U4 E- T- C- | brutto cambiabile respiro | «Saltato un fusibile sul trapano» «domani passo a cambiarlo» «Svolto il compito sul respiro»
+g0095 | U1 E- T2 C- | problemi | «svolgere l'esercizio sul problema pratico»
+g0096 | U5 E- T1 C5 | problemi | «dedicato mezz'ora al compito di organizzare per tappe i documenti»
+g0097 | U4 E- T- C1 | brutto cambiabile | «dietro la presa del bagno ho visto un filo annerito» «domani mattina chiamo l'elettricista perché venga a sostituirla prima che succeda qualcosa»
+g0098 | U4 E- T- C4 | attivita problemi | «segnato come esercizio sull'attività» «il compito di dividere per tappe le spese estive»
+g0099 | U- E- T2 C4 | attivita respiro | «cosa programmata in agenda come esercizio di oggi» «ho svolto anche il compito sul respiro»
+g0100 | U3 E- T2 C- | attivita | «l'impegno piacevole che avevo messo in agenda come esercizio di oggi»
+g0101 | U- E5 T5 C- | brutto cambiabile attivita | «mi sono accorta di aver perso il tesserino sanitario» «domani passo subito allo sportello a chiedere il duplicato» «programma fissato come esercizio»
+g0102 | U4 E- T2 C4 | respiro | «ho svolto dieci minuti di esercizio sul respiro»
+g0103 | U- E- T1 C4 | bello attivita | «mi ha comunicato l'assegnazione del premio trimestrale appena approvato dalla direzione» «l'impegno piacevole messo in agenda come esercizio»
+g0104 | U4 E- T- C- | ritirata | «Non ho aperto a nessuno oggi»
+g0105 | U3 E- T- C4 | problemi | «ho fatto l'esercizio di mettere in ordine una questione concreta»
+g0106 | U2 E- T- C1 | problemi | «per il compito sul problema pratico»
+g0107 | U2 E- T4 C1 | brutto cambiabile | «il file del catalogo con i margini sbagliati» «se mi ci metto stasera o domattina presto riesco a riesportare tutto»
+g0108 | U2 E- T4 C2 | brutto cambiabile respiro | «Ho dimenticato che oggi scadeva la quota trimestrale dell'associazione culturale» «scrivendo stasera al segretario e facendo il bonifico domattina presto» «ho fatto i dieci minuti del compito del respiro»
+g0109 | U2 E- T- C2 | problemi | «ho eseguito l'esercizio di dividere per tappe le cose da imballare in ufficio»
+g0110 | U- E- T- C- | brutto ritirata | «Hanno tolto per sempre la mia linea del bus» «Rifiutato il caffè con Rita, non volevo vedere nessuno»
+g0111 | U- E- T- C- | bello | «Laura è passata a pranzo a sorpresa con i fiori»
+g0112 | U1 E- T4 C- | problemi | «ho svolto l'esercizio di mettere in fila i passaggi pratici»
+g0113 | U3 E- T1 C5 | nessuno
+g0114 | U1 E- T5 C- | brutto | «il telaio dello scooter è crepato e non passa più la revisione, non si può riparare»
+g0115 | U2 E- T4 C- | problemi | «ho svolto l'esercizio di affrontare una questione concreta in sequenza»
+g0116 | U- E- T- C- | bello brutto cambiabile | «Approvato stamattina il contributo artigiani della regione» «Graffiato il furgone nel cortile» «domani ritocco»
+g0117 | U5 E- T- C- | brutto cambiabile problemi | «una sciarpa rossa ha stinto sulla mia camicia migliore» «sono corsa a prendere uno smacchiatore specifico per trattarla subito a freddo» «svolto il compito di gestire una grana pratica un pezzetto alla volta»
+g0118 | U3 E- T1 C3 | attivita | «Per il compito sull'impegno piacevole che mi ero fissata oggi»
+g0119 | U- E1 T4 C- | respiro ritirata | «ho svolto il compito sul respiro» «Ho rifiutato la pizza con Franco»
+g0120 | U2 E- T- C2 | nessuno

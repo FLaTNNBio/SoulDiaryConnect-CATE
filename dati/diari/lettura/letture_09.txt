@@ -1,0 +1,30 @@
+g0232 | U1 E- T5 C2 | attivita | «l'esercizio dell'attività prevista per me»
+g0233 | U- E- T4 C- | brutto | «Mi è caduta la teiera di porcellana, in frantumi»
+g0234 | U2 E- T4 C2 | ritirata problemi | «ho evitato tutti» «l'esercizio a passi sul mio problema pratico di trovare un altro box»
+g0235 | U2 E- T4 C2 | attivita | «l'esercizio dell'attività che avevo programmato per me»
+g0236 | U2 E- T- C2 | ritirata | «non sono uscito né ho visto nessuno»
+g0237 | U2 E- T4 C2 | attivita | «l'esercizio dell'attività programmata, ascoltare un programma alla radio bevendo una tisana»
+g0238 | U2 E- T5 C2 | nessuno
+g0239 | U- E- T- C3 | brutto problemi | «ho perso la visita medica delle undici» «il compito a passi sul problema della caldaia»
+g0240 | U4 E- T2 C3 | bello attivita | «portandomi due biglietti per il concerto in teatro del mese prossimo» «il compito dell'attività che avevo previsto»
+g0241 | U- E- T5 C2 | bello problemi | «ha ottenuto il posto per il tirocinio estivo retribuito» «l'esercizio a passi sul mio problema pratico di svuotare il box»
+g0242 | U4 E5 T- C4 | brutto cambiabile bello problemi attivita | «ho lasciato un segno sul tavolo di legno della sala» «domani devo passare la cera protettiva per sistemarlo» «Stefano è passato a sorpresa con Emma a pranzo» «passi sul problema delle spese» «l'attività prevista di passeggiare in piazza»
+g0243 | U- E- T- C3 | nessuno
+g0244 | U- E- T4 C2 | brutto attivita | «è bruciato del tutto, da buttare» «l'esercizio programmato di attività: ascoltare un disco in salotto»
+g0245 | U4 E- T- C2 | problemi | «il compito a passi sul mio problema pratico della caldaia»
+g0246 | U- E- T- C- | ritirata problemi | «Non sono uscita né ho risposto a nessuno» «il compito a passi sulla caldaia»
+g0247 | U- E- T- C- | ritirata | «ho spento il telefono e detto di no a Filippo»
+g0248 | U2 E- T5 C- | brutto cambiabile | «mi hanno bloccato la pratica del tirocinio perché mancava un allegato» «devo correre in ufficio domattina con i fogli giusti per sbloccarla in tempo»
+g0249 | U- E- T- C4 | brutto bello attivita | «la grandine ha spezzato metà dei gerani sul terrazzo, ormai irrecuperabili» «Stefano è passato a sorpresa con la piccola Emma portando le lasagne» «l'esercizio dell'attività programmata: sistemare la vecchia scatola delle fotografie»
+g0250 | U4 E- T2 C3 | problemi | «l'esercizio a passi sul mio problema di organizzare gli orari tra università e trattoria nuova»
+g0251 | U- E1 T- C- | ritirata | «Ho evitato qualsiasi persona tutto il giorno»
+g0252 | U- E- T4 C3 | problemi | «il compito a passi sul problema del programma d'esame arretrato»
+g0253 | U- E- T- C- | brutto | «Il vento ha spezzato il vecchio vaso sul balcone»
+g0254 | U- E- T- C4 | attivita | «la camminata prevista come esercizio»
+g0255 | U4 E- T4 C2 | brutto cambiabile bello attivita | «ho macchiato la giacca col toner in ufficio» «stasera devo pulirla subito per salvarla» «Pietro mi ha regalato due biglietti per la fiera del libro» «il compito previsto di attività: passeggiare al parco»
+g0256 | U2 E2 T5 C2 | nessuno
+g0257 | U- E- T- C2 | brutto cambiabile ritirata | «ho mandato una bolla col CAP sbagliato» «devo richiamare subito il deposito per correggerla prima del ritiro merci» «Ho evitato chiunque»
+g0258 | U1 E- T5 C1 | brutto cambiabile | «ho urtato un paletto e ho sganciato un lato del paraurti» «devo assolutamente passare lunedì mattina dal meccanico qui vicino per farlo riagganciare»
+g0259 | U- E- T- C4 | brutto problemi | «Lo studio grafico ha già chiuso le selezioni» «il compito a passi»
+g0260 | U4 E4 T- C3 | attivita | «l'attività programmata come esercizio: prendere un gelato con Ivana al parco»
+g0261 | U1 E- T5 C2 | ritirata | «sono rimasto rintanato in camera tutto il giorno per evitare chiunque»

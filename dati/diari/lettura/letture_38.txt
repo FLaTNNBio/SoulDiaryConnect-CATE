@@ -1,0 +1,30 @@
+g1072 | U- E1 T- C- | ritirata problemi | «ho evitato Davide nei corridoi» «ho comunque eseguito l'esercizio sul problema degli esami di giugno»
+g1073 | U4 E- T2 C3 | nessuno
+g1074 | U- E- T5 C2 | brutto attivita | «le tarme hanno bucato irrimediabilmente tre rotoli pregiati» «ho comunque fatto il compito segnato in agenda andando al cinema con Stefano»
+g1075 | U- E2 T4 C4 | nessuno
+g1076 | U- E- T4 C3 | nessuno
+g1077 | U- E2 T- C4 | ritirata respiro | «rifiutato l'invito di Federica per il pranzo» «fare infine il mio compito sul respiro»
+g1078 | U- E1 T4 C2 | brutto ritirata | «la raccomandata definitiva che respinge l'accesso al bando» «ho chiuso la serranda per non vedere né Paola né Stefano»
+g1079 | U- E- T- C- | attivita | «andato allo stadio come compito di oggi»
+g1080 | U- E- T- C- | ritirata | «ho pranzato in un angolo della biblioteca per evitare i ragazzi del mio corso»
+g1081 | U- E- T2 C3 | nessuno
+g1082 | U- E- T4 C2 | attivita respiro | «sono andata al cinema con Martina come compito in programma» «ho fatto l'esercizio sul respiro lento»
+g1083 | U- E- T5 C2 | respiro | «ho fatto l'esercizio di respirazione»
+g1084 | U2 E- T4 C2 | nessuno
+g1085 | U- E1 T- C3 | ritirata | «l'ho liquidato sulla porta con una scusa per evitare compagnia»
+g1086 | U- E- T- C- | brutto problemi | «la mostra per cui avevo preparato il pieghevole è stata annullata definitivamente dal comune» «ho svolto l'esercizio sul problema delle fatture arretrate»
+g1087 | U- E4 T4 C2 | respiro | «ho svolto per dieci minuti l'esercizio di respirazione lenta»
+g1088 | U4 E- T1 C4 | bello problemi | «ha prenotato una settimana al mare ad agosto» «ho chiuso l'esercizio sul problema dei preventivi»
+g1089 | U- E1 T- C3 | nessuno
+g1090 | U- E- T2 C- | nessuno
+g1091 | U- E- T5 C2 | attivita respiro | «camminato veloce per un'ora sull'argine come compito fissato» «ho eseguito per un quarto d'ora l'esercizio di respirazione assegnato»
+g1092 | U- E- T5 C2 | respiro | «ho svolto per dieci minuti il compito di respirazione lenta»
+g1093 | U2 E1 T5 C2 | ritirata | «mi sono chiusa in camera e non ho aperto la porta a nessuno»
+g1094 | U4 E- T4 C3 | nessuno
+g1095 | U4 E- T- C- | bello | «conferma l'assegnazione del posto d'onore alla fiera dell'artigianato di giugno»
+g1096 | U2 E- T5 C3 | nessuno
+g1097 | U2 E- T5 C2 | problemi | «svolto comunque il compito sul problema delle fatture arretrate»
+g1098 | U- E2 T- C2 | respiro | «ho svolto per dieci minuti l'esercizio di respirazione lenta»
+g1099 | U- E1 T- C4 | ritirata respiro | «ho inventato un impegno con Marco e mia sorella per non andare alla cena di famiglia» «ho fatto l'esercizio di respirazione per quindici minuti»
+g1100 | U- E- T2 C3 | nessuno
+g1101 | U- E- T4 C- | nessuno

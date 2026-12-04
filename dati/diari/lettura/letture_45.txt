@@ -1,0 +1,6 @@
+g1282 | U2 E4 T4 C- | attivita | «ho fatto il compito segnato andando al cinema del quartiere da solo»
+g1283 | U- E- T- C4 | nessuno
+g1284 | U- E- T4 C1 | brutto cambiabile | «aver mandato il bonifico doppio al grossista» «domani mattina devo chiamare subito la banca e il fornitore per bloccare la seconda quota»
+g1285 | U- E- T- C- | nessuno
+g1286 | U2 E2 T4 C3 | attivita | «ho rispettato l'esercizio programmato facendo un giro alla mostra di tessuti in centro»
+g1287 | U- E- T4 C4 | ritirata | «sono rimasta in fondo all'ufficio senza rispondere quando Laura bussava»

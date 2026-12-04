@@ -1,0 +1,30 @@
+g1438 | U1 E- T- C1 | attivita | «l'esercizio di attività andando al giardino vicino al fiume»
+g1439 | U- E- T4 C3 | nessuno
+g1440 | U2 E- T4 C4 | brutto cambiabile | «un cliente grande ha disdetto il contratto» «aggiornando subito il portfolio per cercare altre collaborazioni»
+g1441 | U- E- T- C3 | nessuno
+g1442 | U2 E- T4 C- | respiro | «i miei dieci minuti di esercizio sul respiro»
+g1443 | U2 E- T4 C3 | respiro | «l'esercizio sul respiro che avevo segnato»
+g1444 | U2 E- T5 C- | nessuno
+g1445 | U- E2 T1 C4 | respiro | «l'esercizio sul respiro della sera»
+g1446 | U4 E- T- C4 | bello brutto cambiabile | «mi ha passato un contatto nuovo che potrebbe diventare un bel lavoro» «ho visto la gomma dietro della bici completamente a terra» «Domani passo dal ciclista a farla cambiare»
+g1447 | U3 E- T5 C- | ritirata | «ho evitato anche le chiacchiere in cucina con Sara»
+g1448 | U- E- T4 C2 | brutto cambiabile problemi respiro | «ho urtato il vaso sul davanzale e si è spaccato in due» «passare dal vivaio a prenderne uno nuovo» «compito sul problema passo per passo» «quello sul respiro»
+g1449 | U- E- T- C- | brutto problemi | «spaccato del tutto il vecchio orologio di mio padre» «il compito sul problema auto»
+g1450 | U- E- T1 C- | nessuno
+g1451 | U- E- T4 C2 | attivita problemi | «l'esercizio di attività andando a vedere i campi vicino al fiume» «compito sul problema»
+g1452 | U- E- T- C- | attivita | «il compito di attività che avevo fissato»
+g1453 | U2 E- T- C2 | problemi | «l'esercizio sul problema»
+g1454 | U- E1 T- C1 | ritirata brutto cambiabile | «per stare lontano da tutti» «ho pure rotto il gancio della porta del ripostiglio» «andare a ricomprare lunedì al ferramenta»
+g1455 | U- E- T1 C- | nessuno
+g1456 | U3 E- T3 C3 | nessuno
+g1457 | U2 E- T4 C- | ritirata | «ho preferito stare lontana da tutti»
+g1458 | U4 E- T2 C3 | attivita problemi | «il compito di attività andando alla serra comunale» «l'esercizio sul problema passo dopo passo»
+g1459 | U- E- T4 C2 | ritirata problemi | «volevo stare lontano da tutti» «compito sul problema della polizza»
+g1460 | U2 E- T4 C2 | ritirata | «ho fatto finta di non essere in casa»
+g1461 | U2 E- T4 C2 | brutto cambiabile ritirata | «ho inviato per sbaglio la pagina sbagliata della carta d'identità» «lunedì mattina devo chiamare lo sportello per farmi sbloccare l'invio» «ho preferito non uscire e restare lontana da tutti»
+g1462 | U2 E- T5 C2 | nessuno
+g1463 | U- E1 T4 C- | ritirata | «volevo proprio evitare la gente»
+g1464 | U2 E- T4 C- | ritirata | «ho inventato che dovevo finire una cosa urgente per evitare tutti»
+g1465 | U- E5 T- C2 | attivita respiro | «l'esercizio di attività» «quello sul respiro»
+g1466 | U- E- T5 C1 | ritirata | «volevo evitare qualsiasi visita»
+g1467 | U- E- T- C2 | nessuno

@@ -1,0 +1,30 @@
+g1192 | U- E- T- C3 | attivita | «Spuntato l'esercizio di oggi»
+g1193 | U- E4 T- C4 | attivita | «ho svolto l'esercizio in programma suonando la chitarra per quaranta minuti»
+g1194 | U2 E- T- C3 | nessuno
+g1195 | U- E4 T4 C4 | attivita | «svolgere il compito fissato in lista: un'ora alla mostra di fotografie ferroviarie»
+g1196 | U- E2 T- C4 | problemi attivita | «chiudendo anche l'esercizio sul problema dei preventivi» «ho fatto l'esercizio in programma andando a prendere un gelato con Marco»
+g1197 | U- E4 T4 C2 | respiro | «ho fatto il compito sul respiro per un quarto d'ora»
+g1198 | U4 E5 T4 C- | bello attivita | «ha vinto il concorso pubblico in regione ed entra di ruolo il mese prossimo» «ho fatto l'esercizio in programma andando a prendere un gelato con Lucia»
+g1199 | U- E- T5 C1 | brutto | «ho dimenticato le chiavi della cassaforte a casa»
+g1200 | U- E- T4 C- | attivita | «ho svolto l'esercizio programmato: ho preparato la torta di mele seguendo una ricetta nuova»
+g1201 | U4 E- T5 C- | bello attivita | «i valori sono rientrati del tutto» «ho comunque svolto il compito segnato in agenda: mezz'ora di giardinaggio in terrazzo»
+g1202 | U4 E5 T4 C2 | bello | «mi ha confermato il passaggio di fascia in graduatoria»
+g1203 | U- E4 T4 C- | attivita | «ho rispettato l'esercizio programmato andando al circolo a giocare una partita a bocce con Ettore»
+g1204 | U2 E- T4 C- | attivita | «mi sono fermata alla mostra fotografica in biblioteca come avevo scritto nei compiti della settimana»
+g1205 | U- E- T4 C- | nessuno
+g1206 | U1 E- T5 C1 | ritirata respiro | «ho inventato una scusa per non vedere nessuno» «ho fatto comunque l'esercizio sul respiro per dieci minuti»
+g1207 | U- E2 T- C4 | respiro | «a fare il compito del respiro lento»
+g1208 | U2 E- T4 C2 | bello attivita | «le hanno finalmente confermato il trasferimento definitivo nella sede vicino a casa nostra» «il compito della camminata veloce lungo l'argine»
+g1209 | U2 E- T5 C2 | brutto attivita | «ho dimenticato il quaderno di chimica a casa» «ho svolto il compito programmato suonando la chitarra per mezz'ora»
+g1210 | U4 E- T4 C- | bello brutto attivita | «il ministero ha premiato il nostro progetto scolastico con un bonus» «ho perso le ricevute dell'archivio» «ho comunque fatto l'esercizio segnato: una fetta di torta in pasticceria con Gianni»
+g1211 | U- E4 T4 C- | nessuno
+g1212 | U- E- T4 C3 | attivita | «ho svolto l'esercizio in programma: un giro in libreria in centro a sfogliare riviste di giardinaggio»
+g1213 | U- E- T4 C2 | brutto respiro | «ho dimenticato le chiavi della casetta in casa» «ho fatto l'esercizio sul respiro per dieci minuti»
+g1214 | U4 E4 T- C4 | attivita | «ho rispettato il compito segnato andando al cinema con Martina»
+g1215 | U- E1 T- C4 | problemi | «ho svolto l'esercizio sul problema del cambio di listino dei fornitori»
+g1216 | U2 E1 T- C4 | problemi ritirata | «ho svolto l'esercizio sul problema della sessione di chimica» «ho ignorato due inviti di Martina perché non volevo vedere nessuno»
+g1217 | U- E4 T4 C2 | nessuno
+g1218 | U- E- T2 C- | nessuno
+g1219 | U- E- T5 C4 | nessuno
+g1220 | U- E- T4 C- | brutto cambiabile | «Sbagliato un cablaggio banale» «perso un'ora a rifarlo»
+g1221 | U- E2 T4 C- | brutto cambiabile | «ho urtato il vaso grande sul muretto che è caduto spaccando la lampada del vialetto» «domani mattina devo andare subito in ferramenta a comprare il ricambio e rimontarla»

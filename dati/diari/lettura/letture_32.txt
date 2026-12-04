@@ -1,0 +1,30 @@
+g0911 | U- E- T4 C3 | respiro | «dieci minuti in cucina per il compito sul respiro»
+g0912 | U- E- T5 C2 | brutto | «l'esame di guida pratica slitta d'ufficio di oltre un mese»
+g0913 | U- E- T5 C1 | ritirata | «Anche oggi sono riuscita a evitare tutti»
+g0914 | U- E- T4 C- | brutto cambiabile ritirata | «si è rotto il tubo di scarico» «domani compro il manicotto nuovo e lo monto» «ho detto a Luciana di rispondere che non c'ero per non vedere nessuno»
+g0915 | U- E- T5 C3 | nessuno
+g0916 | U- E- T- C3 | nessuno
+g0917 | U2 E- T5 C2 | ritirata | «non ho voluto vedere nessun altro»
+g0918 | U4 E- T- C3 | respiro | «dieci minuti sulla panchina a fare il compito sul respiro»
+g0919 | U- E- T3 C2 | nessuno
+g0920 | U2 E- T4 C4 | attivita | «il compito che avevo messo in calendario per stare meglio»
+g0921 | U- E- T4 C2 | ritirata | «ho detto no a tutti e due evitando di vedere chiunque»
+g0922 | U- E- T4 C3 | respiro | «dieci minuti sul bordo del letto per il compito sul respiro»
+g0923 | U4 E- T2 C- | brutto respiro | «lo ha già venduto ieri sera a un altro acquirente» «i dieci minuti di esercizio sul respiro in magazzino»
+g0924 | U5 E- T2 C4 | bello problemi | «è arrivata la liquidazione definitiva del vecchio sinistro, molto più alta di quanto sperassimo» «il compito sul problema delle volture in collina»
+g0925 | U- E- T4 C4 | respiro | «dieci minuti di esercizio sul respiro seduto sul furgone»
+g0926 | U5 E5 T4 C- | brutto attivita | «hanno chiuso la filiale e ritirato l'appalto definitivamente» «per l'attività che mi ero programmato come esercizio per stare meglio»
+g0927 | U5 E- T- C- | attivita | «attività segnata come compito per me»
+g0928 | U1 E- T5 C2 | brutto | «zio Marco è mancato all'improvviso nella notte»
+g0929 | U4 E4 T- C- | nessuno
+g0930 | U- E- T- C4 | brutto respiro | «hanno cancellato l'appello straordinario di maggio per chi lavora» «dieci minuti di compito sul respiro in cortile»
+g0931 | U- E- T5 C1 | problemi | «l'esercizio sul problema delle vecchie ricevute fiscali»
+g0932 | U- E- T4 C2 | problemi | «il compito sul problema del secondo esame arretrato»
+g0933 | U- E- T- C2 | attivita | «attività programmata come compito»
+g0934 | U- E- T- C3 | respiro | «i miei dieci minuti di compito sul respiro in soggiorno»
+g0935 | U4 E2 T2 C3 | nessuno
+g0936 | U- E- T4 C3 | respiro | «dieci minuti in magazzino per il mio esercizio sul respiro»
+g0937 | U3 E- T3 C3 | respiro | «ho fatto il compito sul respiro che dovevo svolgere oggi»
+g0938 | U1 E- T4 C1 | brutto respiro | «Teresa, con cui avevo insegnato per trent'anni, è mancata all'improvviso nella notte» «dieci minuti di esercizio sul respiro in camera»
+g0939 | U- E- T- C- | problemi attivita | «l'esercizio sul problema dei conti fiscali» «passeggiata sul viale messa in agenda come compito»
+g0940 | U4 E- T- C4 | bello respiro | «il vecchio progetto della scuola è stato finalmente approvato e ci affidano tutta la direzione lavori» «dieci minuti alla scrivania per il mio esercizio sul respiro»

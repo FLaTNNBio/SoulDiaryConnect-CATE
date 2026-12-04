@@ -1,0 +1,63 @@
+Analisi dei dataset: mondo principale, 1000 pazienti per dataset (stesso seme nei tre scenari), 1 DS = 1.057 punti
+
+=== dataset randomizzato, estrazione ideale: 6000 settimane di 1000 pazienti
+  profili: ansia 8% · dep_ansia 37% · depressione 7% · neutro 10% · stress 38%
+  tecniche: T0 25% · T1 24% · T2 25% · T3 25%
+  combinazione profilo × tecnica più rara: depressione + T3, 93 settimane
+  propensity score: minimo 0.163, 1° percentile 0.187, settimane con una tecnica sotto 0,05: 0%; peso massimo (tetto 40) 6; campione efficace: T0 1499/1507 · T1 1451/1462 · T2 1508/1524 · T3 1492/1507
+  squilibrio (SMD, il peggiore tra le tecniche contro il colloquio): tensione prima 0.08→0.00 · umore prima 0.07→0.00 · giorni positivi prima 0.06→0.00 · media 0.05→0.00 · covariate sopra 0,10 dopo la pesatura: 0
+  esito: media +0.10 DS, deviazione 1.25 DS; differenza naive contro il colloquio (DS): T1 +0.04 · T2 +0.34 · T3 +0.33
+  celle settimanali senza nessuna giornata utile (imputate): 0%
+
+=== dataset randomizzato, estrazione realistica: 6000 settimane di 1000 pazienti
+  profili: ansia 8% · dep_ansia 42% · depressione 12% · neutro 9% · stress 28% · uguali all'estrazione ideale 72%
+  tecniche: T0 25% · T1 24% · T2 25% · T3 25%
+  combinazione profilo × tecnica più rara: ansia + T3, 111 settimane
+  propensity score: minimo 0.167, 1° percentile 0.187, settimane con una tecnica sotto 0,05: 0%; peso massimo (tetto 40) 6; campione efficace: T0 1499/1507 · T1 1449/1462 · T2 1512/1524 · T3 1496/1507
+  squilibrio (SMD, il peggiore tra le tecniche contro il colloquio): giorni positivi prima 0.08→0.00 · umore prima 0.08→0.00 · tensione prima 0.07→0.00 · media 0.05→0.00 · covariate sopra 0,10 dopo la pesatura: 0
+  esito: media +0.07 DS, deviazione 1.06 DS; differenza naive contro il colloquio (DS): T1 +0.05 · T2 +0.26 · T3 +0.21
+  celle settimanali senza nessuna giornata utile (imputate): 30%
+  contro l'estrazione ideale, stati della settimana prima (scarto medio in livelli; correlazione): U 0.50; 0.79 · E 0.78; 0.68 · T 0.49; 0.81 · C 0.33; 0.87
+  contro l'estrazione ideale, eventi della settimana prima uguali: negativi 67% · risolvibili 79% · positivi 82% · ritiri 73% · esito: scarto medio 0.67 DS, correlazione 0.73
+
+=== dataset randomizzato, estrazione sfavorevole: 6000 settimane di 1000 pazienti
+  profili: ansia 7% · dep_ansia 60% · depressione 11% · neutro 4% · stress 18% · uguali all'estrazione ideale 57%
+  tecniche: T0 25% · T1 24% · T2 25% · T3 25%
+  combinazione profilo × tecnica più rara: neutro + T1, 59 settimane
+  propensity score: minimo 0.162, 1° percentile 0.188, settimane con una tecnica sotto 0,05: 0%; peso massimo (tetto 40) 6; campione efficace: T0 1495/1507 · T1 1454/1462 · T2 1508/1524 · T3 1493/1507
+  squilibrio (SMD, il peggiore tra le tecniche contro il colloquio): profilo ansia 0.08→0.00 · tensione prima 0.08→0.00 · giorni di ritiro prima 0.07→0.00 · media 0.04→0.00 · covariate sopra 0,10 dopo la pesatura: 0
+  esito: media +0.08 DS, deviazione 0.75 DS; differenza naive contro il colloquio (DS): T1 -0.00 · T2 +0.12 · T3 +0.09
+  celle settimanali senza nessuna giornata utile (imputate): 62%
+  contro l'estrazione ideale, stati della settimana prima (scarto medio in livelli; correlazione): U 0.75; 0.56 · E 0.99; 0.50 · T 0.72; 0.62 · C 0.62; 0.72
+  contro l'estrazione ideale, eventi della settimana prima uguali: negativi 46% · risolvibili 65% · positivi 69% · ritiri 53% · esito: scarto medio 0.89 DS, correlazione 0.46
+
+=== dataset osservazionale, estrazione ideale: 6000 settimane di 1000 pazienti
+  profili: ansia 8% · dep_ansia 36% · depressione 7% · neutro 10% · stress 39%
+  tecniche: T0 14% · T1 40% · T2 28% · T3 18%
+  combinazione profilo × tecnica più rara: depressione + T1, 39 settimane
+  propensity score: minimo 0.010, 1° percentile 0.021, settimane con una tecnica sotto 0,05: 16%; peso massimo (tetto 40) 40; campione efficace: T0 617/819 · T1 1379/2395 · T2 1274/1690 · T3 585/1096
+  squilibrio (SMD, il peggiore tra le tecniche contro il colloquio): tensione prima 1.01→0.06 · energia prima 0.71→0.13 · controllo prima 0.70→0.01 · media 0.37→0.04 · covariate sopra 0,10 dopo la pesatura: 1
+  esito: media +0.09 DS, deviazione 1.27 DS; differenza naive contro il colloquio (DS): T1 +0.59 · T2 +0.54 · T3 +0.53
+  celle settimanali senza nessuna giornata utile (imputate): 0%
+
+=== dataset osservazionale, estrazione realistica: 6000 settimane di 1000 pazienti
+  profili: ansia 7% · dep_ansia 41% · depressione 12% · neutro 9% · stress 30% · uguali all'estrazione ideale 73%
+  tecniche: T0 14% · T1 40% · T2 28% · T3 18%
+  combinazione profilo × tecnica più rara: ansia + T3, 60 settimane
+  propensity score: minimo 0.027, 1° percentile 0.041, settimane con una tecnica sotto 0,05: 4%; peso massimo (tetto 40) 32; campione efficace: T0 660/819 · T1 1646/2395 · T2 1394/1690 · T3 794/1096
+  squilibrio (SMD, il peggiore tra le tecniche contro il colloquio): tensione prima 0.81→0.03 · controllo prima 0.56→0.04 · energia prima 0.45→0.08 · media 0.30→0.04 · covariate sopra 0,10 dopo la pesatura: 0
+  esito: media +0.07 DS, deviazione 1.10 DS; differenza naive contro il colloquio (DS): T1 +0.32 · T2 +0.29 · T3 +0.28
+  celle settimanali senza nessuna giornata utile (imputate): 30%
+  contro l'estrazione ideale, stati della settimana prima (scarto medio in livelli; correlazione): U 0.50; 0.79 · E 0.78; 0.68 · T 0.48; 0.82 · C 0.34; 0.87
+  contro l'estrazione ideale, eventi della settimana prima uguali: negativi 66% · risolvibili 80% · positivi 81% · ritiri 72% · esito: scarto medio 0.65 DS, correlazione 0.75
+
+=== dataset osservazionale, estrazione sfavorevole: 6000 settimane di 1000 pazienti
+  profili: ansia 7% · dep_ansia 58% · depressione 11% · neutro 4% · stress 19% · uguali all'estrazione ideale 57%
+  tecniche: T0 14% · T1 40% · T2 28% · T3 18%
+  combinazione profilo × tecnica più rara: neutro + T1, 41 settimane
+  propensity score: minimo 0.029, 1° percentile 0.049, settimane con una tecnica sotto 0,05: 1%; peso massimo (tetto 40) 23; campione efficace: T0 699/819 · T1 1761/2395 · T2 1425/1690 · T3 932/1096
+  squilibrio (SMD, il peggiore tra le tecniche contro il colloquio): tensione prima 0.70→0.03 · controllo prima 0.56→0.03 · energia prima 0.29→0.01 · media 0.26→0.02 · covariate sopra 0,10 dopo la pesatura: 0
+  esito: media +0.07 DS, deviazione 0.74 DS; differenza naive contro il colloquio (DS): T1 +0.15 · T2 +0.20 · T3 +0.20
+  celle settimanali senza nessuna giornata utile (imputate): 63%
+  contro l'estrazione ideale, stati della settimana prima (scarto medio in livelli; correlazione): U 0.74; 0.57 · E 0.99; 0.49 · T 0.71; 0.64 · C 0.63; 0.70
+  contro l'estrazione ideale, eventi della settimana prima uguali: negativi 45% · risolvibili 66% · positivi 69% · ritiri 52% · esito: scarto medio 0.90 DS, correlazione 0.47

@@ -1,0 +1,19 @@
+g1498 | U2 E- T- C2 | brutto cambiabile respiro | «ho mandato per sbaglio un allegato sbagliato a un contribuente» «domani mattina devo chiamarlo subito e reinviare il modulo giusto» «dieci minuti dell'esercizio sul respiro»
+g1499 | U- E- T1 C5 | problemi | «l'esercizio sul problema»
+g1500 | U- E- T4 C2 | nessuno
+g1501 | U2 E- T- C2 | brutto cambiabile | «ho caricato un aggiornamento sbagliato sul sito di un cliente» «Domattina posso rimettere la versione precedente»
+g1502 | U2 E- T- C- | ritirata | «ho inventato una scusa per evitare tutti»
+g1503 | U2 E5 T4 C- | brutto cambiabile | «ho bruciato la giacca che mi aveva prestato Matteo» «lunedì la porto subito in lavanderia per vedere se riescono a sistemarla»
+g1504 | U5 E- T- C- | problemi | «il compito sul problema passo dopo passo»
+g1505 | U4 E- T2 C4 | respiro problemi attivita | «dieci minuti di esercizio sul respiro» «l'esercizio passo dopo passo sul trasloco» «la camminata al parco che avevo programmato come attività»
+g1506 | U- E- T4 C3 | ritirata respiro | «ho inventato una scusa per tornare a casa ed evitare chiunque» «l'esercizio sul respiro»
+g1507 | U2 E- T5 C- | respiro | «l'esercizio sul respiro»
+g1508 | U- E- T4 C2 | attivita | «il compito di attività che avevo segnato»
+g1509 | U2 E- T4 C2 | nessuno
+g1510 | U4 E- T4 C3 | nessuno
+g1511 | U1 E- T4 C- | ritirata brutto respiro | «non ho voluto vedere nessuno fino a sera» «ha chiuso la collaborazione e ha già affidato tutto a un'agenzia» «l'esercizio sul respiro»
+g1512 | U- E- T3 C3 | nessuno
+g1513 | U- E- T4 C3 | attivita | «il compito di attività disegnando all'aperto»
+g1514 | U1 E- T- C3 | ritirata | «ho inventato una scusa per andarmene subito»
+g1515 | U5 E- T- C- | bello ritirata | «uno studio importante per offrirmi un tirocinio retribuito subito dopo la laurea» «volevo proprio stare lontana da chiunque»
+g1516 | U4 E- T- C- | brutto bello problemi | «hanno già scelto un altro fornitore» «le hanno confermato il premio produzione a lavoro» «l'esercizio sul problema»

@@ -1,0 +1,30 @@
+g0561 | U- E- T- C- | brutto bello respiro | «si è rotto il meccanismo interno» «mi hanno chiamata dalla concessionaria per dirmi che è passato lo sconto speciale sull'auto nuova» «ho fatto l'esercizio sul respiro in camera»
+g0562 | U- E- T- C2 | attivita | «ho fatto il compito dell'attività messa in calendario»
+g0563 | U- E- T2 C2 | nessuno
+g0564 | U- E- T- C2 | nessuno
+g0565 | U2 E- T4 C2 | ritirata | «evitando anche la chiamata di Federico perché non sopportavo la compagnia di nessuno»
+g0566 | U1 E- T- C2 | attivita | «ho comunque fatto il compito dell'attività programmata»
+g0567 | U- E- T4 C- | nessuno
+g0568 | U- E- T2 C2 | attivita | «ho svolto il compito dell'attività messa in calendario»
+g0569 | U2 E- T4 C2 | nessuno
+g0570 | U2 E2 T4 C3 | nessuno
+g0571 | U4 E- T2 C2 | attivita | «ho comunque svolto l'esercizio dell'attività messa in agenda»
+g0572 | U- E5 T2 C1 | attivita | «ho svolto il compito dell'attività messa in calendario»
+g0573 | U2 E- T4 C2 | ritirata | «ho inventato una scusa per evitare tutti e restare a casa»
+g0574 | U5 E5 T1 C4 | problemi | «mi sono messo sul compito pratico per l'elaborato di laurea, scomponendo l'indice passo dopo passo»
+g0575 | U1 E- T5 C2 | brutto cambiabile problemi attivita | «ho lasciato il fascicolo di udienza in sala avvocati» «domattina passo a riprenderlo» «ho fatto i passi del compito pratico sulle spese del trasloco» «l'attività programmata, cioè un film al cinema con Silvia»
+g0576 | U2 E- T4 C4 | attivita | «ho svolto il compito dell'attività messa in agenda»
+g0577 | U2 E- T- C3 | nessuno
+g0578 | U- E- T- C4 | nessuno
+g0579 | U- E- T4 C2 | nessuno
+g0580 | U3 E- T4 C3 | problemi | «lavoravo al mio esercizio a tappe sulle spese della casa nuova»
+g0581 | U4 E- T- C2 | attivita | «il compito dell'attività messa in calendario»
+g0582 | U2 E- T- C3 | problemi ritirata | «ho completato il compito pratico a tappe per l'anticipo pensionistico» «ho trovato una scusa pur di evitare visite e compagnie»
+g0583 | U- E- T2 C2 | attivita | «ho svolto l'esercizio dell'attività programmata»
+g0584 | U- E- T- C- | brutto cambiabile | «Ho versato il tè sui documenti della pensione» «domani devo farne copia nuova»
+g0585 | U4 E- T4 C- | brutto cambiabile bello | «ho fatto cadere l'olio sul tappeto buono del salotto» «lunedì devo portarlo subito in lavanderia per farlo smacchiare» «Valentina mi ha chiamata per dirmi che aspetta il secondo bambino»
+g0586 | U1 E2 T4 C2 | attivita | «ho comunque svolto il compito dell'attività messa in agenda»
+g0587 | U- E5 T4 C4 | problemi | «ho completato il compito pratico a tappe sulle bollette»
+g0588 | U1 E1 T- C- | nessuno
+g0589 | U2 E2 T- C3 | nessuno
+g0590 | U1 E- T5 C2 | brutto problemi ritirata | «si sono spaccati in mille pezzi irrecuperabili» «ho segnato i passi del compito pratico sulle spese» «ho rifiutato la visita di mia sorella per evitare chiunque»

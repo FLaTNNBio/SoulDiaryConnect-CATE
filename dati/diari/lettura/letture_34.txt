@@ -1,0 +1,30 @@
+g0971 | U- E1 T- C2 | ritirata | «restando chiuso in sala tutto il giorno pur di evitare compagnie»
+g0972 | U- E- T5 C1 | brutto cambiabile respiro | «si è rovesciata l'acqua proprio sopra il quaderno di analisi» «stasera devo stendere i fogli ad asciugare e domani riscrivere le pagine che si sono macchiate» «ho fatto per un quarto d'ora l'esercizio sul respiro in camera»
+g0973 | U4 E- T- C2 | brutto cambiabile attivita | «si è allagata mezza aiuola» «domani devo scavare un piccolo solco di scolo e controllare la guarnizione del tubo» «l'esercizio che mi ero programmato per stare meglio»
+g0974 | U2 E- T4 C2 | attivita | «l'attività che avevo segnato come compito per staccare un po'»
+g0975 | U2 E- T4 C3 | respiro | «i miei dieci minuti di esercizio sul respiro in soggiorno»
+g0976 | U4 E4 T- C- | problemi | «l'esercizio sul problema dell'esame di analisi»
+g0977 | U- E- T5 C3 | nessuno
+g0978 | U- E- T4 C2 | respiro | «ho fatto l'esercizio sul respiro in camera»
+g0979 | U4 E- T2 C4 | brutto cambiabile respiro attivita | «ho strisciato il montante della portiera» «sabato compro il kit per i ritocchi e lo sistemo subito» «ho fatto anche il compito sulla respirazione» «quell'ora di lavori sulle piante in giardino che avevo messo in programma come esercizio per staccare»
+g0980 | U4 E- T4 C3 | bello | «gli hanno confermato il mutuo per l'appartamento nuovo»
+g0981 | U- E- T- C- | attivita | «attività segnata in agenda per me»
+g0982 | U2 E- T- C4 | brutto cambiabile | «il portone basculante non chiude più a filo perché si è piegata la guida destra» «Domani mattina smonto il binario con Matteo e lo raddrizziamo in morsa»
+g0983 | U2 E- T5 C4 | brutto cambiabile | «hanno respinto la pratica di via Manzoni perché mancava una firma del proprietario sull'allegato» «Domani mattina chiamo subito il geometra del cliente e me la faccio mandare via pec così la ricarico prima di mezzogiorno»
+g0984 | U4 E- T4 C- | brutto bello respiro | «il nostro vecchio grossista di materiale elettrico ha chiuso definitivamente i battenti» «l'esito positivo della borsa regionale per il corso serale che avevo chiesto a gennaio» «dieci minuti di esercizio sul respiro»
+g0985 | U- E- T4 C2 | brutto bello | «il comune ha annullato definitivamente il torneo di basket di quartiere per mancanza di fondi» «Sofia è passata a portarmi a sorpresa due biglietti per la partita di domenica prossima»
+g0986 | U- E- T4 C2 | brutto cambiabile problemi | «si è piegata la targa davanti della macchina» «domani mattina la smonto e la raddrizzo in morsa» «ho svolto il compito sul problema della rete dell'orto da cambiare»
+g0987 | U- E- T4 C4 | brutto respiro | «da domani chiudono il campetto di basket per sei mesi per rifare il fondo» «dieci minuti di esercizio sul respiro in camera»
+g0988 | U1 E4 T5 C2 | brutto respiro attivita | «nostro zio Carlo, a cui ero legatissimo fin da ragazzo, è mancato all'improvviso nella notte» «dieci minuti di esercizio sul respiro» «quel giro lento al parco che avevo segnato come attività di esercizio»
+g0989 | U1 E- T5 C2 | respiro ritirata | «dieci minuti di compito sul respiro in camera» «pur di chiudermi in casa e non vedere anima viva per tutta la domenica»
+g0990 | U- E5 T- C3 | brutto cambiabile | «mi si è allentato il cavo del deragliatore della bici» «stasera scendo in garage con le chiavi a brugola e lo registro io prima che si rovini»
+g0991 | U- E- T4 C1 | ritirata | «le ho risposto di no perché preferivo restare chiusa in casa senza nessuno intorno»
+g0992 | U- E- T4 C3 | respiro | «dieci minuti in camera per fare il compito sul respiro»
+g0993 | U- E- T4 C2 | attivita | «ho rispettato l'esercizio programmato che mi ero segnato per ritagliarmi un'ora di svago»
+g0994 | U5 E- T- C2 | bello | «ho visto un ventotto accanto alla mia matricola, quando ero convinto di doverlo rifare a settembre»
+g0995 | U- E- T4 C4 | brutto | «hanno venduto il terreno e il progetto salta definitivamente»
+g0996 | U2 E- T5 C- | brutto bello | «la mia moto ha spaccato la biella e il motore è da buttare senza nulla da fare» «da maggio passo al contratto fisso»
+g0997 | U- E- T4 C2 | nessuno
+g0998 | U5 E- T- C4 | brutto cambiabile attivita | «ho rovesciato la tazza del caffè sui disegni stampati per l'impresa» «mi tocca ristamparli e rilegarli domattina presto prima della riunione» «ho tenuto fede al mio esercizio programmato per stare meglio»
+g0999 | U- E- T4 C2 | respiro ritirata | «dieci minuti sul letto a fare il mio esercizio sul respiro» «ho evitato proprio tutti»
+g1000 | U4 E- T4 C- | bello problemi | «le hanno finalmente dato il posto fisso nella segreteria della scuola» «l'esercizio pratico sul problema della tettoia da riparare»

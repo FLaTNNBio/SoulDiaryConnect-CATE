@@ -1,0 +1,30 @@
+g1577 | U- E- T3 C3 | problemi | «fare il compito pratico sulle tappe dei prossimi lavori»
+g1578 | U2 E- T- C3 | nessuno
+g1579 | U2 E4 T- C3 | problemi respiro | «i passi ordinati sul problema del contratto d'affitto del capannone» «dieci minuti sul respiro»
+g1580 | U2 E1 T- C1 | brutto ritirata respiro | «passano il cliente più grande su cui avevo lavorato mesi a un altro ufficio» «A pranzo ho evitato Giorgio» «ho fatto il compito sul respiro»
+g1581 | U- E- T4 C2 | nessuno
+g1582 | U- E- T- C2 | ritirata | «gli ho detto che ero occupato pur di restare chiuso dentro»
+g1583 | U2 E- T- C1 | brutto bello | «il comune ha annullato la gara d'appalto su cui lavoravamo da ottobre» «stasera mi ha chiamato Laura che ha passato il concorso pubblico»
+g1584 | U- E- T2 C4 | problemi | «ho fatto l'esercizio passo dopo passo sul problema dell'affitto»
+g1585 | U- E- T- C3 | problemi | «ho svolto il compito sui passaggi pratici per organizzare i documenti fiscali dell'anno»
+g1586 | U4 E- T3 C3 | attivita | «ho fatto l'esercizio dell'attività programmata per me»
+g1587 | U- E- T- C1 | respiro | «l'esercizio sul respiro»
+g1588 | U- E1 T- C3 | brutto cambiabile ritirata respiro | «si è crepato il vetrino protettivo» «domani mattina passo subito al negozio a sostituirlo» «ho evitato Filippo in corridoio per stare da solo» «il compito sul respiro»
+g1589 | U2 E- T4 C2 | brutto attivita bello | «si ripete solo a marzo» «ho fatto l'esercizio andando al parco come avevo programmato per farmi bene» «Davide mi ha portato a sorpresa una felpa che cercavo»
+g1590 | U2 E- T4 C2 | nessuno
+g1591 | U- E- T2 C2 | ritirata | «ho mangiato un panino da solo in macchina per evitare i colleghi»
+g1592 | U- E- T4 C3 | attivita | «il compito dell'attività che avevo messo in programma per svagarmi»
+g1593 | U4 E- T- C3 | problemi | «fatto l'esercizio passo per passo sul problema del preventivo lungo per l'architetto»
+g1594 | U2 E- T4 C3 | brutto cambiabile bello respiro | «ho rotto la cerniera dello zaino» «domani lo porto dalla sarta sotto casa a farla cambiare» «Simone mi ha regalato un biglietto» «ho fatto l'esercizio sul respiro»
+g1595 | U- E- T2 C2 | nessuno
+g1596 | U- E- T- C3 | nessuno
+g1597 | U1 E- T- C2 | brutto ritirata | «ha disdetto l'incarico perché ha scelto un altro tecnico» «ho declinato per stare da solo»
+g1598 | U4 E- T2 C4 | nessuno
+g1599 | U4 E- T- C- | attivita | «ho fatto il compito piacevole segnato in agenda»
+g1600 | U- E- T- C3 | ritirata | «ho inventato una scusa e ho saltato anche l'uscita del pomeriggio con Davide»
+g1601 | U- E- T4 C4 | ritirata | «ho detto di no a tutti perché non volevo compagnia»
+g1602 | U5 E- T2 C5 | problemi attivita | «il compito pratico passo dopo passo sul problema della manutenzione del furgone» «l'attività pianificata per svagarmi»
+g1603 | U- E- T- C4 | brutto cambiabile ritirata | «ho forato la ruota dietro della bici su un coccio di vetro» «domani mattina dovrò smontarla e mettere una toppa alla camera d'aria» «ho inventato che avevo febbre per evitarla»
+g1604 | U- E- T4 C3 | ritirata respiro | «ho declinato entrambi per starmene solo in camera mia» «ho fatto il compito sul respiro»
+g1605 | U1 E- T- C1 | bello | «a pranzo è arrivata la mail che ho vinto il buono libri dell'università»
+g1606 | U2 E- T2 C1 | nessuno

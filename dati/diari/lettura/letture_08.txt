@@ -1,0 +1,30 @@
+g0202 | U4 E- T- C4 | brutto problemi | «è stato annullato definitivamente» «il compito a passi sul problema degli orari dell'impresa»
+g0203 | U5 E- T2 C3 | respiro | «i miei dieci minuti di esercizio di respirazione in camera»
+g0204 | U3 E- T- C3 | nessuno
+g0205 | U- E5 T4 C- | brutto cambiabile | «rovesciato il barattolo del caffè sul tappeto della cucina» «devo passarlo con acqua e sapone per togliere l'alone»
+g0206 | U2 E- T5 C2 | brutto | «mi ha rifiutato i due giorni liberi per il ponte»
+g0207 | U- E- T4 C2 | brutto cambiabile problemi | «ho rovesciato la bottiglia dell'olio sul tappeto del salotto» «devo scendere a prendere lo smacchiatore giusto per provare a salvarlo» «l'esercizio a passi sul problema dei turni in pizzeria»
+g0208 | U- E- T4 C- | brutto attivita | «Il concerto di stasera è stato annullato per pioggia» «fatto comunque l'esercizio previsto della palestra»
+g0209 | U2 E- T4 C3 | respiro | «il compito dei respiri profondi»
+g0210 | U- E- T- C2 | attivita | «l'esercizio della passeggiata programmata»
+g0211 | U5 E- T1 C4 | problemi | «il compito a passi sul piano di studio per l'appello»
+g0212 | U- E- T5 C2 | bello ritirata | «ha preso trenta all'esame di chimica» «ho inventato una scusa perché non avevo voglia di vedere nessuno»
+g0213 | U- E- T- C4 | nessuno
+g0214 | U1 E- T5 C1 | brutto | «ho sbagliato due registri»
+g0215 | U4 E- T- C- | bello | «mi ha chiamato il gestore di una trattoria»
+g0216 | U- E- T4 C- | problemi attivita | «passi sulle spese» «passeggiata prevista»
+g0217 | U- E- T4 C3 | ritirata problemi | «ho preferito evitare tutti» «il compito a passi sul problema della ricerca di un nuovo lavoro per il weekend»
+g0218 | U- E- T4 C2 | ritirata | «me ne sono andato via da solo»
+g0219 | U- E4 T- C4 | problemi | «l'esercizio sul mio problema delle spese di casa»
+g0220 | U- E1 T4 C4 | attivita problemi | «l'attività programmata di ascoltare un po' di chitarra sul divano» «l'esercizio a passi sulle spese»
+g0221 | U- E5 T- C2 | attivita | «passeggiata lunga fino al parco con Andrea»
+g0222 | U- E2 T- C4 | attivita respiro | «l'attività programmata di leggere un fumetto sul balcone» «gli esercizi di respirazione seduto sulla sedia»
+g0223 | U- E- T4 C3 | attivita | «il compito programmato di fare due passi lenti lungo i viali del parco»
+g0224 | U2 E- T3 C2 | nessuno
+g0225 | U- E- T- C4 | brutto cambiabile attivita | «pagato due volte per sbaglio la bolletta della luce» «domattina devo chiamare l'ufficio clienti per chiedere lo storno» «l'attività prevista come compito: ascoltare musica in salotto»
+g0226 | U- E- T- C4 | brutto problemi | «Chiuso per sempre il forno qui sotto» «il compito a passi sui conti»
+g0227 | U- E- T5 C2 | ritirata | «ho evitato Franco cambiando corridoio»
+g0228 | U2 E- T4 C3 | attivita problemi | «il compito dell'attività che avevo segnato» «i passi dell'esercizio sul problema degli esami arretrati»
+g0229 | U- E- T- C- | brutto problemi | «Saltato il giro con Filippo per il temporale» «l'esercizio a passi sul portfolio»
+g0230 | U- E- T2 C4 | problemi | «l'esercizio a passi sul problema pratico della spesa mensile»
+g0231 | U2 E- T5 C2 | bello brutto cambiabile problemi attivita | «portandomi due vecchi pialletti da legno di suo padre» «ho inviato il bonifico dell'affitto con l'importo sbagliato» «devo fare subito l'integrazione stasera prima che scada il termine» «i passi sul problema del box» «l'attività prevista di passeggiare al parco»

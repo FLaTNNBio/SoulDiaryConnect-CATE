@@ -1,0 +1,30 @@
+g0941 | U2 E5 T4 C3 | nessuno
+g0942 | U5 E- T- C- | brutto bello respiro | «il furgone aziendale vecchio ha bruciato la testata in tangenziale» «abbiamo vinto l'appalto per il palazzetto dello sport» «dieci minuti di esercizio sul respiro in camera»
+g0943 | U- E- T- C2 | nessuno
+g0944 | U- E- T2 C- | nessuno
+g0945 | U- E- T4 C3 | respiro | «ho fatto il mio compito sul respiro seduto in furgone»
+g0946 | U5 E5 T- C4 | attivita | «per rispettare l'attività che avevo programmato come esercizio in agenda»
+g0947 | U- E- T- C3 | ritirata | «pur di non uscire e non vedere nessuno»
+g0948 | U4 E- T- C4 | brutto cambiabile respiro attivita | «ho dimenticato la firma digitale su un allegato» «domani alle otto ritiro l'invio prima che lo protocollino e lo ricarico firmato» «dieci minuti di esercizio sul respiro» «rispettato l'attività che avevo segnato come compito per me»
+g0949 | U2 E- T4 C2 | attivita | «come compito programmato che avevo in agenda per me»
+g0950 | U2 E4 T4 C2 | nessuno
+g0951 | U2 E- T- C3 | attivita | «quel compito che mi ero messo in programma per prendermi un po' di svago»
+g0952 | U- E- T- C2 | ritirata | «pur di tornare subito a chiudermi in camera ed evitare chiunque»
+g0953 | U- E- T4 C4 | nessuno
+g0954 | U- E- T4 C- | brutto respiro | «il laboratorio pratico del lunedì è stato soppresso fino all'anno prossimo per mancanza di iscritti» «a fare il mio compito sul respiro»
+g0955 | U4 E- T4 C2 | nessuno
+g0956 | U4 E1 T- C4 | problemi | «il compito sul problema delle carte catastali»
+g0957 | U- E- T- C4 | problemi | «l'esercizio pratico sul problema della stufa a legna in collina»
+g0958 | U- E- T5 C1 | brutto cambiabile ritirata | «ho strappato di netto un pezzo di orlo in basso» «domani dovrò tirar fuori ago e filo dalla scatola e ricucirla io prima che si sfili ancora di più» «pur di non uscire e non vedere anima viva»
+g0959 | U- E- T- C4 | brutto cambiabile attivita | «ho spanato la vite del registro» «domani passo dal ciclista a prendere una vite nuova e la sistemo io» «rispettando il compito programmato che avevo segnato per stare meglio»
+g0960 | U- E- T4 C4 | attivita | «l'attività che mi ero programmato come esercizio per stare meglio»
+g0961 | U- E- T4 C- | respiro | «dieci minuti al tavolo di cucina per il compito sul respiro»
+g0962 | U2 E- T4 C3 | nessuno
+g0963 | U- E- T- C4 | respiro | «dieci minuti vicino alla finestra per fare l'esercizio sul respiro»
+g0964 | U- E- T4 C3 | nessuno
+g0965 | U5 E- T5 C2 | respiro | «un quarto d'ora per fare l'esercizio sul respiro»
+g0966 | U2 E- T4 C2 | respiro | «il mio esercizio sul respiro sulla poltrona del salotto»
+g0967 | U- E- T- C3 | problemi | «l'esercizio sul problema dei vecchi documenti dell'appartamento»
+g0968 | U4 E- T- C4 | attivita | «il mio compito di svago che avevo segnato in agenda»
+g0969 | U- E- T- C- | brutto bello | «Il cliente di Verona ha chiuso l'agenzia per sempre» «Valeria mi ha passato un bel lavoro nuovo»
+g0970 | U- E- T4 C3 | problemi ritirata | «l'esercizio sul problema della cantina da riordinare» «ho detto no a entrambe per restare da sola fino a sera»

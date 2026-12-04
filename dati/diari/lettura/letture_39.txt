@@ -1,0 +1,30 @@
+g1102 | U2 E2 T3 C- | nessuno
+g1103 | U- E- T4 C- | brutto attivita | «hanno forzato il vecchio capanno in fondo all'orto e rubato tutti gli attrezzi storici» «ho fatto un'ora di camminata veloce lungo l'argine per il compito segnato in agenda»
+g1104 | U- E2 T4 C2 | attivita | «ho comunque fatto l'esercizio fissato in agenda»
+g1105 | U1 E- T- C- | ritirata | «Non voglio vedere nessuno»
+g1106 | U4 E- T4 C2 | bello ritirata | «ci affidano la fornitura fissa di tutti i loro corsi annuali» «ho inventato una scusa con Paola per pranzare da sola in retrobottega»
+g1107 | U2 E- T- C- | attivita | «sono andata in libreria a sfogliare i fumetti come compito programmato per oggi»
+g1108 | U2 E- T4 C- | nessuno
+g1109 | U- E4 T4 C2 | nessuno
+g1110 | U- E4 T4 C3 | nessuno
+g1111 | U- E- T4 C2 | nessuno
+g1112 | U4 E1 T1 C4 | bello problemi | «ha confermato di volerle pubblicare sul numero di giugno» «svolto l'esercizio sul problema dell'archivio clienti»
+g1113 | U- E- T4 C3 | nessuno
+g1114 | U- E4 T4 C4 | problemi respiro | «lavorato all'esercizio sul problema degli appunti arretrati di chimica» «ho poi eseguito i dieci minuti di esercizio di respirazione»
+g1115 | U- E4 T- C2 | nessuno
+g1116 | U- E1 T4 C- | respiro | «ho fatto l'esercizio sul respiro lento»
+g1117 | U- E- T4 C2 | nessuno
+g1118 | U2 E1 T5 C2 | nessuno
+g1119 | U5 E5 T- C- | bello | «Superato l'esame del patentino per le cabine»
+g1120 | U- E1 T2 C3 | respiro | «ho fatto comunque l'esercizio di respirazione lenta per un quarto d'ora»
+g1121 | U- E- T4 C- | problemi | «Fatto l'esercizio sul problema dell'umidità»
+g1122 | U- E1 T- C4 | respiro | «a fare per dieci minuti l'esercizio di respirazione lenta»
+g1123 | U- E- T4 C3 | nessuno
+g1124 | U4 E- T- C- | bello | «mi ha assegnato esattamente il laboratorio di genetica che avevo chiesto come prima scelta»
+g1125 | U2 E4 T4 C- | bello respiro | «cerimonia di premiazione dei vecchi capistazione con una targa ricordo in mio onore» «ho svolto per dieci minuti l'esercizio di respirazione lenta»
+g1126 | U- E- T4 C- | attivita | «ho svolto l'esercizio in programma: un'ora a leggere sul balcone senza telefono»
+g1127 | U- E4 T- C3 | attivita | «sono uscita a camminare lungo il canale a passo svelto per il compito in lista oggi»
+g1128 | U- E- T4 C3 | nessuno
+g1129 | U- E- T4 C- | attivita | «Uscito a camminare lungo l'argine per l'esercizio segnato»
+g1130 | U2 E- T4 C2 | nessuno
+g1131 | U2 E- T4 C1 | attivita | «sono andato comunque al bar del circolo a prendere un caffè con Ettore come compito segnato in agenda»

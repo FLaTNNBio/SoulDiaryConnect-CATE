@@ -1,0 +1,30 @@
+g0061 | U- E- T1 C3 | attivita | «come impegno piacevole per l'esercizio di oggi»
+g0062 | U3 E- T3 C- | attivita respiro | «l'uscita piacevole che avevo programmato come esercizio di oggi» «dieci minuti all'esercizio sul respiro»
+g0063 | U2 E- T2 C2 | attivita | «ho fatto l'esercizio dell'attività che avevo messo in calendario»
+g0064 | U2 E- T- C3 | brutto cambiabile problemi | «gocciolare acqua torbida sotto il lavello» «domani alle otto chiamo l'idraulico del palazzo per farlo sistemare subito» «mi sono dedicata al compito di scomporre una faccenda pratica»
+g0065 | U4 E- T- C- | brutto cambiabile attivita | «i panni sono usciti pieni di pelucchi» «devo sbatterli fuori al terrazzo e fare subito un altro risciacquo» «visita messa in calendario come compito sull'attività»
+g0066 | U- E- T4 C3 | attivita | «per il compito sull'attività che avevo messo in programma»
+g0067 | U4 E- T1 C- | brutto cambiabile attivita respiro | «mi si è scollata la suola della scarpa sinistra» «gliela porto subito a farla incollare» «attività segnata in agenda come esercizio» «dieci minuti di compito sul respiro»
+g0068 | U- E- T- C4 | nessuno
+g0069 | U2 E1 T- C- | ritirata | «ho inventato che avevo già mangiato e mi sono chiusa in camera»
+g0070 | U2 E- T2 C3 | ritirata | «non avevo voglia di vedere nessuno»
+g0071 | U- E- T4 C1 | problemi | «ho fatto il compito di smontare una questione concreta»
+g0072 | U3 E- T3 C4 | attivita | «cosa programmata in calendario come compito di oggi»
+g0073 | U3 E- T3 C2 | nessuno
+g0074 | U2 E- T5 C1 | brutto | «da giugno chiude definitivamente la sala di lettura del pomeriggio»
+g0075 | U4 E- T- C4 | brutto cambiabile | «mi è scivolata una cornice vecchia e si è crepato il vetro» «domani mattina passo dal corniciaio sotto i portici a farlo sostituire subito»
+g0076 | U3 E- T3 C2 | attivita | «l'attività che avevo messo in programma per l'esercizio di oggi»
+g0077 | U2 E- T- C3 | nessuno
+g0078 | U- E1 T- C1 | nessuno
+g0079 | U2 E- T- C3 | ritirata | «ho inventato di avere la febbre per non uscire e evitare tutti fino a notte»
+g0080 | U- E- T- C4 | nessuno
+g0081 | U- E- T4 C2 | problemi | «ho svolto il compito di ordinare in sequenza le bollette dell'appartamento»
+g0082 | U4 E5 T- C- | nessuno
+g0083 | U3 E- T3 C- | nessuno
+g0084 | U- E- T4 C- | bello ritirata | «Lorenzo ha vinto la finale del torneo oggi» «ho evitato le visite»
+g0085 | U4 E- T- C5 | brutto attivita | «lo vende con l'alloggio e non me lo affitta più, affare chiuso» «passeggiata al parco come compito piacevole programmato»
+g0086 | U2 E- T- C2 | brutto cambiabile | «ho rovesciato un bicchiere d'acqua proprio sulle prove di stampa di un catalogo» «domani mattina posso passare in copisteria a far ristampare tutto prima del fine settimana»
+g0087 | U- E- T- C- | brutto cambiabile ritirata | «Perso il tesserino del parcheggio» «domani chiedo il duplicato allo sportello» «Ho evitato il bar con Fabio»
+g0088 | U- E- T- C- | brutto ritirata | «Ha chiuso per sempre il vecchio forno in piazza» «non volevo vedere nessuno»
+g0089 | U- E- T4 C3 | brutto | «è stato assegnato a un'altra ditta, gara chiusa»
+g0090 | U1 E- T- C4 | brutto ritirata | «mille euro di spesa straordinaria già approvata dall'assemblea per il tetto, niente da fare» «ho disdetto la cena con Luca e ho tolto la suoneria al telefono»
